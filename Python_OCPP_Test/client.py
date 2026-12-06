@@ -101,7 +101,9 @@ class Wallbox(ChargePoint):
              for n in range(3)]
         p = [U * x if (n < PHASES and i_load) else random.uniform(-0.3, 0.2)
              for n, x in enumerate(i)]
-        self.energy += sum(p) * dt / 3600
+        # Rauschen im Leerlauf darf den Importzähler nicht vor- oder zurückdrehen.
+        if i_load:
+            self.energy += max(0.0, sum(p)) * dt / 3600
         return [
             *(sv("Current.Import", "A", x, f"L{n + 1}") for n, x in enumerate(i)),
             sv("Current.Offered", "A", i_off),

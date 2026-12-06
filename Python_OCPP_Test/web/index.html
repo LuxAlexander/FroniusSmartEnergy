@@ -11,6 +11,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wattpilot Energiemonitor</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="departure-planner.js"></script>
 <style>
   :root { --bg:#f4f5f7; --card:#fff; --text:#1d2330; --muted:#6b7280; --line:#e2e5ea;
           --pv:#e8a400; --grid:#5b6b80; --load:#2f7dd1; --evcs:#2a9d6a; --bad:#c43c3c; }
@@ -44,6 +45,8 @@
   th { color:var(--muted); font-weight:500; }
   td.num { font-variant-numeric:tabular-nums; white-space:nowrap; }
   .scroll { max-height:320px; overflow-y:auto; overflow-x:hidden; }
+  .sessions-scroll { overflow-x:auto; }
+  .sessions-scroll table { min-width:690px; }
   table.fixed { table-layout:fixed; }                 /* Spaltenbreiten fest, lange Werte brechen um */
   table.fixed td { overflow-wrap:anywhere; }
   .desc { color:var(--muted); font-size:12px; margin-top:2px; }
@@ -94,13 +97,25 @@
     <h2 style="margin-top:16px">Ladung steuern</h2>
     <div class="row">
       <label>Laden erlaubt<select id="c-enabled"><option value="true">ja</option><option value="false">nein</option></select></label>
-      <label>Lademodus<select id="c-mode"><option value="EXCESS_POWER">PV-Überschuss</option><option value="FORCE_CHARGE">Erzwungen</option></select></label>
-      <label>Mindestleistung Überschuss [W]<input id="c-min" type="number" step="10" min="0"></label>
-      <label>Leistung erzwungen [W je Phase]<input id="c-force" type="number" step="10" min="0"></label>
+      <label>Lademodus<select id="c-mode" aria-describedby="c-mode-help"><option value="FORCE_CHARGE">Sofortladen</option><option value="EXCESS_POWER">PV-unterstützt</option></select></label>
+      <label>PV-Mindestleistung [W gesamt]<input id="c-min" type="number" step="10" min="0"></label>
+      <label>Sofortladen [W je Phase]<input id="c-force" type="number" step="10" min="0"></label>
       <label>Energielimit je Ladung [Wh, 0 = aus]<input id="c-limit" type="number" step="100" min="0"></label>
       <button id="c-save">Übernehmen</button>
     </div>
-    <p class="muted" id="c-msg"></p>
+    <p class="muted" id="c-mode-help">Sofortladen: Startet mit der gewählten Leistung, sofern Fahrzeug und Wallbox bereit sind.</p>
+    <p class="muted" id="c-active">OpenEMS: warte auf Konfiguration.</p>
+    <p class="muted" id="c-msg" role="status"></p>
+    <h2 style="margin-top:16px">Zielladen bis Abfahrt</h2>
+    <p class="muted">Nur für den Simulator. Das Ziel ist ein Mindestwert, kein Ladestopp. Dieses Fenster geöffnet lassen: Beim Schließen oder Neuladen bleibt die letzte OpenEMS-Vorgabe bestehen. Zum Beenden zuerst den Plan aufheben.</p>
+    <div class="row">
+      <label>Zusätzlich laden [kWh]<input id="d-target" type="number" min="0.01" max="100" step="0.01" value="1"></label>
+      <label>Abfahrt (Ortszeit)<input id="d-deadline" type="datetime-local"></label>
+      <label>Simulierte PV-Prognose (Minute:Watt)<input id="d-forecast" value="0:0, 30:800, 60:0"></label>
+      <button id="d-start" type="button">Plan starten</button>
+      <button id="d-stop" type="button" class="flat" disabled>Plan aufheben</button>
+    </div>
+    <p class="muted" id="d-status" role="status">Kein Abfahrtsplan aktiv. Verwendet die konfigurierte Leistung für Sofortladen.</p>
   </section>
 
   <section>
@@ -159,6 +174,17 @@
     </div>
     <p class="muted">Energiewerte aus den gespeicherten Leistungsverläufen berechnet.</p>
   </section>
+  <section>
+    <h2>Ladevorgänge</h2>
+    <p class="muted" id="sessions-state" role="status">Lade gespeicherte Ladevorgänge …</p>
+    <div class="sessions-scroll" tabindex="0" role="region" aria-label="Tabelle der Ladevorgänge">
+      <table>
+        <thead><tr><th>Start</th><th>Dauer</th><th>Status</th><th>Geladen</th><th>PV geschätzt</th><th>Netz geschätzt</th><th>Nicht zugeordnet</th><th>Abdeckung</th></tr></thead>
+        <tbody id="sessions-rows"></tbody>
+      </table>
+    </div>
+    <p class="muted">PV-Quelle: OpenEMS-Simulation. Aufteilung gilt für den Testaufbau ohne Speicher oder weitere Verbraucher. Abdeckung = Anteil der Ladedauer mit zuordenbaren Messintervallen.</p>
+  </section>
 </main>
 
 <script>
@@ -175,6 +201,8 @@ const LIVE = ["_sum/State", "_sum/ProductionActivePower", "_sum/GridActivePower"
 const HISTORY = ["_sum/ProductionActivePower", "_sum/GridActivePower", "_sum/ConsumptionActivePower", `${EVCS}/ActivePower`];
 const STATUS = { "-1": "unbekannt", 0: "startet", 1: "kein Auto", 2: "bereit", 3: "lädt", 4: "Fehler",
   5: "abgelehnt", 6: "Energielimit erreicht", 7: "fertig" };
+const CHARGE_MODE = { FORCE_CHARGE: "Sofortladen", EXCESS_POWER: "PV-unterstützt" };
+const PV_ASSISTED_MIN_W = 1380; // 6 A × 230 V im einphasigen Testaufbau
 
 let ws, pending = {}, live = {}, chart, configShown = false;
 const $ = id => document.getElementById(id);
@@ -185,13 +213,19 @@ const uuid = () => crypto.randomUUID ? crypto.randomUUID() : String(Math.random(
 
 function rpc(method, params) {
   return new Promise((resolve, reject) => {
+    if (ws?.readyState !== 1) { reject(new Error("OpenEMS nicht verbunden")); return; }
     const id = uuid();
-    pending[id] = { resolve, reject };
+    const timer = setTimeout(() => {
+      delete pending[id];
+      reject(new Error("Zeitüberschreitung bei OpenEMS"));
+    }, 10000);
+    pending[id] = { resolve, reject, timer };
     ws.send(JSON.stringify({ jsonrpc: "2.0", id, method, params }));
   });
 }
 async function edgeRpc(method, params) {
   const res = await rpc("edgeRpc", { edgeId: EDGE, payload: { jsonrpc: "2.0", id: uuid(), method, params } });
+  if (res.payload.error) throw res.payload.error;
   return res.payload.result;
 }
 
@@ -210,13 +244,22 @@ function connect() {
     const msg = JSON.parse(ev.data);
     if (msg.id && pending[msg.id]) {                           // Antwort auf eine eigene Anfrage
       const p = pending[msg.id]; delete pending[msg.id];
+      clearTimeout(p.timer);
       msg.error ? p.reject(msg.error) : p.resolve(msg.result);
     } else if (msg.method === "edgeRpc" && msg.params.payload.method === "currentData") {
       Object.assign(live, msg.params.payload.params);
       showLive();
     }
   };
-  ws.onclose = () => { setConn(false, "getrennt – neuer Versuch in 5 s"); setTimeout(() => ws.readyState === 3 && connect(), 5000); };
+  ws.onclose = () => {
+    setConn(false, "getrennt – neuer Versuch in 5 s");
+    $("c-active").textContent = "OpenEMS getrennt: aktiver Modus unbekannt.";
+    if (departure) {
+      departure.applied = null;
+      departureStatus("OpenEMS getrennt; die letzte Vorgabe kann weiterhin wirksam sein.");
+    }
+    setTimeout(() => ws.readyState === 3 && connect(), 5000);
+  };
 }
 function setConn(on, text) { $("dot").className = on ? "dot on" : "dot"; $("conn").textContent = text; }
 
@@ -244,26 +287,54 @@ function showLive() {
   $("e-session").textContent = kWh(live[`${EVCS}/EnergySession`]);
   $("e-comm").textContent = live[`${EVCS}/ChargingstationCommunicationFailed`] ? "⚠ Keine Verbindung zur Ladestation (OCPP-Server läuft?)" : "";
 
-  if (!configShown && live[`${CTRL}/_PropertyChargeMode`] != null) {   // Formular einmalig mit aktuellen Werten füllen
+  const activeMode = CHARGE_MODE[live[`${CTRL}/_PropertyChargeMode`]];
+  $("c-active").textContent = activeMode
+    ? `OpenEMS: ${activeMode} · Laden ${live[`${CTRL}/_PropertyEnabledCharging`] == 1 ? "erlaubt" : "gesperrt"}. Manuelle OCPP-Vorgaben haben Vorrang.`
+    : "OpenEMS: warte auf Konfiguration.";
+  if (!configShown && activeMode) {   // Formular einmalig mit aktuellen Werten füllen
     configShown = true;
     $("c-enabled").value = String(live[`${CTRL}/_PropertyEnabledCharging`] == 1);
     $("c-mode").value = live[`${CTRL}/_PropertyChargeMode`];
     $("c-min").value = live[`${CTRL}/_PropertyDefaultChargeMinPower`];
     $("c-force").value = live[`${CTRL}/_PropertyForceChargeMinPower`];
     $("c-limit").value = live[`${CTRL}/_PropertyEnergySessionLimit`];
+    showModeHelp();
   }
 }
 
 // --- Ladung steuern: Konfiguration des Controllers ctrlEvcs0 ändern --------
+function showModeHelp() {
+  const pvAssisted = $("c-mode").value === "EXCESS_POWER";
+  $("c-mode-help").textContent = pvAssisted
+    ? "PV-unterstützt: Nutzt verfügbaren Überschuss. Unter der Mindestleistung ergänzt das Netz, auch wenn keine PV verfügbar ist."
+    : "Sofortladen: Startet mit der gewählten Leistung, sofern Fahrzeug und Wallbox bereit sind.";
+}
+$("c-mode").onchange = showModeHelp;
 $("c-save").onclick = async () => {
+  if (departure) {
+    $("c-msg").textContent = "Zuerst den Abfahrtsplan aufheben.";
+    return;
+  }
+  const mode = $("c-mode").value;
+  const minimum = Number($("c-min").value);
+  const force = Number($("c-force").value);
+  const energyLimit = Number($("c-limit").value);
+  if (!Object.hasOwn(CHARGE_MODE, mode) || ![minimum, force, energyLimit].every(v => Number.isSafeInteger(v) && v >= 0)) {
+    $("c-msg").textContent = "Bitte gültige, nichtnegative ganze Werte eingeben.";
+    return;
+  }
+  if (mode === "EXCESS_POWER" && minimum < PV_ASSISTED_MIN_W) {
+    $("c-msg").textContent = `PV-unterstützt benötigt für diesen Aufbau mindestens ${PV_ASSISTED_MIN_W} W.`;
+    return;
+  }
   try {
     await edgeRpc("updateComponentConfig", { componentId: CTRL, properties: [
       { name: "enabledCharging", value: $("c-enabled").value === "true" },
-      { name: "chargeMode", value: $("c-mode").value },
-      { name: "defaultChargeMinPower", value: Number($("c-min").value) },
-      { name: "forceChargeMinPower", value: Number($("c-force").value) },
-      { name: "energySessionLimit", value: Number($("c-limit").value) }] });
-    $("c-msg").textContent = "Übernommen " + new Date().toLocaleTimeString();
+      { name: "chargeMode", value: mode },
+      { name: "defaultChargeMinPower", value: minimum },
+      { name: "forceChargeMinPower", value: force },
+      { name: "energySessionLimit", value: energyLimit }] });
+    $("c-msg").textContent = "OpenEMS hat die Einstellungen bestätigt. Die Reaktion der Wallbox steht unten im OCPP-Bereich.";
   } catch (e) { $("c-msg").textContent = "Fehler: " + (e.message || JSON.stringify(e)); }
 };
 
@@ -366,6 +437,101 @@ const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&
 
 const serverUrl = path => `http://${$("host").value.split(":")[0]}:8081${path}`;
 
+// Zielladen: Entscheidungen gehen über den EVCS-Controller, nicht direkt an OCPP.
+let lastWallbox, departure, departureBusy = false;
+const departureReasons = {
+  "wait-for-pv": "Wartet auf ein sonnigeres Zeitfenster.",
+  "solar-window": "Lädt im prognostizierten PV-Zeitfenster.",
+  "charge-now": "Lädt jetzt, damit das Ziel nicht verfehlt wird; Netzbezug möglich.",
+  "unreachable": "Ziel mit verbleibender Zeit und eingestellter Leistung voraussichtlich nicht erreichbar. Laden bleibt freigegeben.",
+  "deadline-missed": "Abfahrt erreicht, Energieziel noch nicht bestätigt. Laden bleibt freigegeben.",
+  "target-reached": "Mindestziel erreicht. Das Fahrzeug darf weiterladen, solange es Strom annimmt.",
+};
+const departureStatus = text => { $("d-status").textContent = text; };
+const configValues = values => edgeRpc("updateComponentConfig", { componentId: CTRL,
+  properties: Object.entries(values).map(([name, value]) => ({ name, value })) });
+function simSession(w) {
+  return w?.connected?.length === 1 && w.info?.firmware_version === "sim" ? w.live_session : null;
+}
+function freshSession(session) {
+  return session && Math.abs(Date.now() - Date.parse(session.metered_at)) <= 75000;
+}
+
+$("d-start").onclick = async () => {
+  if (departure || departureBusy) return;
+  const session = simSession(lastWallbox);
+  if (!freshSession(session) || lastWallbox.manual_limit != null) {
+    departureStatus("Eine aktive Simulatorladung mit aktuellem Zählerstand und ohne manuelles OCPP-Limit ist erforderlich.");
+    return;
+  }
+  try {
+    const targetWh = Number($("d-target").value) * 1000;
+    const deadline = new Date($("d-deadline").value).getTime();
+    const start = Date.now();
+    const trace = DeparturePlanner.parseForecast($("d-forecast").value);
+    if (!(targetWh >= 10 && targetWh <= 100000 && deadline > start)) {
+      throw new Error("Ein Ziel von 0,01–100 kWh und eine zukünftige Abfahrtszeit angeben.");
+    }
+    const prop = name => live[`${CTRL}/_Property${name}`];
+    const powerW = prop("ForceChargeMinPower");
+    const original = { chargeMode: prop("ChargeMode"), enabledCharging: prop("EnabledCharging") == 1,
+      energySessionLimit: prop("EnergySessionLimit") };
+    if (!(Number.isInteger(powerW) && powerW >= 1380 && powerW <= 3680 && original.enabledCharging
+          && Object.hasOwn(CHARGE_MODE, original.chargeMode) && Number.isInteger(original.energySessionLimit))) {
+      throw new Error("OpenEMS muss Laden erlauben und eine Sofortladeleistung von 1380–3680 W je Phase melden.");
+    }
+    departure = { station: session.station, id: session.transaction_id, initialWh: session.delivered_wh,
+      start, deadline, targetWh, powerW: Math.min(powerW, 3450), trace, original, applied: null };
+    $("d-start").disabled = true;
+    $("d-stop").disabled = false;
+    await updateDeparture(lastWallbox);
+  } catch (e) { departureStatus(e.message || "Abfahrtsplan konnte nicht gestartet werden."); }
+};
+
+async function stopDeparture(message = "Plan aufgehoben; vorherige OpenEMS-Einstellungen wiederhergestellt.") {
+  if (!departure || departureBusy) return;
+  departureBusy = true;
+  try {
+    await configValues(departure.original);
+    departure = null;
+    $("d-start").disabled = false;
+    $("d-stop").disabled = true;
+    departureStatus(message);
+  } catch (e) { departureStatus(`Plan nicht aufgehoben: ${e.message || "OpenEMS nicht erreichbar"}. Erneut versuchen.`); }
+  finally { departureBusy = false; }
+}
+$("d-stop").onclick = () => stopDeparture();
+
+async function updateDeparture(w) {
+  if (!departure || departureBusy) return;
+  const session = simSession(w);
+  if (w && (!session || session.station !== departure.station || session.transaction_id !== departure.id)) {
+    await stopDeparture("Simulatorladung beendet oder getrennt; vorherige OpenEMS-Einstellungen wiederhergestellt.");
+    return;
+  }
+  if (!w || w.manual_limit != null) {
+    departureStatus(w ? "Manuelle OCPP-Vorgabe hat Vorrang; Plan wartet auf Automatik." : "OCPP-Server getrennt; keine neue Planvorgabe.");
+    return;
+  }
+  const deliveredWh = Math.max(0, session.delivered_wh - departure.initialWh);
+  const decision = freshSession(session) ? DeparturePlanner.decide({ ...departure, deliveredWh,
+    elapsedSeconds: (Date.now() - departure.start) / 1000, deadlineSeconds: (departure.deadline - departure.start) / 1000,
+  }) : { enabled: true, reason: "stale" };
+  departureBusy = true;
+  try {
+    if (departure.applied !== decision.enabled) {
+      await configValues({ chargeMode: "FORCE_CHARGE", enabledCharging: decision.enabled, energySessionLimit: 0 });
+      departure.applied = decision.enabled;
+    }
+    const reason = departureReasons[decision.reason] ?? "Zählerstand veraltet; Laden ist freigegeben, statt den Zeitplan weiter zu verzögern.";
+    departureStatus(`${kWh(deliveredWh)} / ${kWh(departure.targetWh)} · ${reason}`);
+  } catch (e) { departureStatus(`Keine Bestätigung von OpenEMS: ${e.message || "Verbindung prüfen"}.`); }
+  finally { departureBusy = false; }
+}
+addEventListener("beforeunload", event => {
+  if (departure) { event.preventDefault(); event.returnValue = ""; }
+});
+
 // Ladestrom begrenzen: Server schickt SetChargingProfile (TxDefaultProfile, A). Manuell hat Vorrang vor OpenEMS.
 const setLimit = a => loadWallbox(`/limit?a=${a}`, { method: "POST" });
 let sliderMoved = false;                       // Regler verschoben, aber noch nicht übernommen
@@ -392,7 +558,9 @@ function showControl(w) {
 async function loadWallbox(path = "/wallbox", options) {
   let w;
   try { w = await (await fetch(serverUrl(path), options)).json(); }
-  catch { $("w-dot").className = "dot"; $("w-conn").textContent = "OCPP-Server nicht erreichbar"; return; }
+  catch { lastWallbox = null; updateDeparture(null); $("w-dot").className = "dot"; $("w-conn").textContent = "OCPP-Server nicht erreichbar"; return; }
+  lastWallbox = w;
+  updateDeparture(w);
   showControl(w);
   const s = w.state, last = w.recent.find(r => r.charge_point_id !== "openems");
   const age = last ? (Date.now() - new Date(last.timestamp)) / 1000 : Infinity;
@@ -420,6 +588,40 @@ async function loadWallbox(path = "/wallbox", options) {
 }
 setInterval(loadWallbox, 5000);
 loadWallbox();
+
+// Die Sitzungsdatenbank gehört zum lokalen OCPP-Server, nicht zur offenen OpenEMS-Verbindung.
+let lastSessionRows;
+const sessionWh = new Intl.NumberFormat("de", { maximumFractionDigits: 2 });
+const sessionEnergy = wh => wh > 0 && wh < 10 ? `${sessionWh.format(wh)} Wh` : kWh(wh);
+async function loadSessions() {
+  try {
+    const response = await fetch("http://127.0.0.1:8081/sessions", { signal: AbortSignal.timeout(5000) });
+    if (!response.ok) throw new Error(response.status);
+    const { sessions } = await response.json();
+    const labels = { active: "Läuft", interrupted: "Unterbrochen", completed: "Beendet" };
+    const rows = sessions.map(s => {
+      const duration = s.duration_seconds;
+      const minutes = duration == null ? null : Math.floor(duration / 60);
+      const elapsed = duration == null ? "–" : `${minutes} min ${Math.floor(duration % 60)} s`;
+      const coverage = duration > 0 ? `${Math.floor(100 * s.coverage_seconds / duration)} %` : "–";
+      const details = `<details><summary>Details</summary>${esc(s.station)} · Anschluss ${esc(s.connector)} · OCPP #${esc(s.transaction_id)}</details>`;
+      return `<tr><td class="num">${new Date(s.started_at).toLocaleString("de")}${details}</td>` +
+        `<td>${elapsed}</td><td>${labels[s.status] ?? "–"}</td><td class="num">${sessionEnergy(s.delivered_wh)}</td>` +
+        `<td class="num">${sessionEnergy(s.pv_wh)}</td><td class="num">${sessionEnergy(s.grid_wh)}</td>` +
+        `<td class="num">${sessionEnergy(s.unattributed_wh)}</td><td>${coverage}</td></tr>`;
+    }).join("");
+    if (rows !== lastSessionRows) {
+      $("sessions-rows").innerHTML = rows;
+      lastSessionRows = rows;
+    }
+    $("sessions-state").textContent = sessions.length === 1 ? "1 gespeicherter Ladevorgang"
+      : sessions.length ? `Letzte ${sessions.length} Ladevorgänge` : "Noch keine Ladevorgänge gespeichert.";
+  } catch {
+    $("sessions-state").textContent = "Ladevorgänge nicht abrufbar. Starte den lokalen OCPP-Server mit Sitzungsverlauf.";
+  }
+}
+setInterval(loadSessions, 15000);
+loadSessions();
 
 $("connect").onclick = connect;
 connect();

@@ -34,6 +34,9 @@ from ocpp.v16 import call, call_result
 from ocpp.v16.enums import (Action, AuthorizationStatus, ChargingProfileKindType,
                             ChargingProfilePurposeType, ChargingRateUnitType, RegistrationStatus)
 
+from charging_sessions import SessionStore, timestamp_seconds
+from openems_pv import OpenEmsPvReader
+
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("wattpilot-ocpp")
 
@@ -47,6 +50,10 @@ METER_VALUE_SAMPLE_INTERVAL = 10   # s, Messintervall, das der Server bei jeder 
 # Jeder Serverstart schreibt in eine eigene Datei, z.B. logs/wattpilot_daten_20261119_101500.csv
 LOG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs")
 CSV_FILE = os.path.join(LOG_DIR, f"wattpilot_daten_{datetime.now():%Y%m%d_%H%M%S}.csv")
+SESSION_DB = os.path.join(LOG_DIR, "charging_sessions.sqlite3")
+SESSIONS = None
+PV_READER = OpenEmsPvReader(os.getenv("OPENEMS_PV_WS", "ws://127.0.0.1:8075"),
+                            os.getenv("OPENEMS_PV_PASSWORD", "user"))
 
 CSV_FIELDS = [
     "timestamp",
@@ -93,6 +100,7 @@ async def log_row(**kwargs):
 STATE = {"status": "Available", "meter_start": 0.0, "energy": 0.0, "offered": 0.0,
          "current": [0.0, 0.0, 0.0], "power": [0.0, 0.0, 0.0], "power_sum": 0.0,
          "frequency": None, "power_offered": None}
+LIVE_TRANSACTION = None
 # Zusätzlich für die Weboberfläche (GET /wallbox): Daten, die OpenEMS nicht kennt
 INFO = {}                                      # Hersteller, Modell, Seriennummer, Firmware
 CONFIG = []                                    # Antwort auf GetConfiguration
@@ -154,6 +162,11 @@ LAST_PROFILE = {}                        # zuletzt gesendetes Profil: Limit, Ant
 def active_limit():
     """Limit, das an die Wallbox gehen soll: manuell vor OpenEMS."""
     return MANUAL_LIMIT if MANUAL_LIMIT is not None else LAST_LIMIT
+
+def live_session():
+    if LIVE_TRANSACTION is not None and LIVE_TRANSACTION[0] in CHARGE_POINTS:
+        return SESSIONS.active_session(*LIVE_TRANSACTION)
+    return None
 
 
 def tx_default_profile(limit_a):
@@ -232,15 +245,29 @@ async def goe_http(reader, writer):
         await handle_goe_command(path)
     if path.startswith("/limit"):                        # Ladestrom aus der Weboberfläche begrenzen
         error = await handle_manual_limit(path)
-    if path.startswith(("/wallbox", "/limit")):          # alles für die eigene Weboberfläche
+    status = b"200 OK"
+    extra_headers = b"Access-Control-Allow-Origin: *\r\n"
+    if path == "/sessions":
+        peer = writer.get_extra_info("peername")
+        extra_headers = b"Access-Control-Allow-Origin: null\r\nCache-Control: no-store\r\n"
+        if not peer or peer[0] not in ("127.0.0.1", "::1"):
+            status, data = b"403 Forbidden", {"error": "Nur lokal verfügbar"}
+        elif request[0] != "GET":
+            status, data = b"405 Method Not Allowed", {"error": "Nur GET verfügbar"}
+        else:
+            data = {"sessions": SESSIONS.recent()}
+    elif path.startswith(("/wallbox", "/limit")):        # alles für die eigene Weboberfläche
         data = {"connected": list(CHARGE_POINTS), "state": STATE, "info": INFO,
                 "config": CONFIG, "recent": list(RECENT), "limit_from_openems": LAST_LIMIT,
-                "manual_limit": MANUAL_LIMIT, "last_profile": LAST_PROFILE, "error": error}
+                "manual_limit": MANUAL_LIMIT, "last_profile": LAST_PROFILE, "error": error,
+                "live_session": live_session()}
     else:
         data = goe_status()
     body = json.dumps(data, default=str).encode()
-    writer.write(b"HTTP/1.1 200 OK\r\nContent-Type: application/json\r\nAccess-Control-Allow-Origin: *\r\n"
-                 b"Content-Length: %d\r\nConnection: close\r\n\r\n" % len(body) + body)
+    crlf = bytes((13, 10))
+    headers = [b"HTTP/1.1 " + status, b"Content-Type: application/json",
+               b"Content-Length: %d" % len(body), b"Connection: close"]
+    writer.write(crlf.join(headers) + crlf + extra_headers + crlf + body)
     await writer.drain()
     writer.close()
 
@@ -347,8 +374,11 @@ class WattpilotChargePoint(CP):
 
     @on(Action.start_transaction)
     async def on_start_transaction(self, connector_id, id_tag, meter_start, timestamp, **kwargs):
-        transaction_id = int(datetime.now().timestamp())  # simple eindeutige ID
-        STATE["meter_start"] = STATE["energy"] = float(meter_start)
+        global LIVE_TRANSACTION
+        transaction_id, created = SESSIONS.start(self.id, connector_id, timestamp, meter_start)
+        if created:
+            LIVE_TRANSACTION = (self.id, transaction_id)
+            STATE["meter_start"] = STATE["energy"] = float(meter_start)
         await log_row(
             charge_point_id=self.id,
             message_type="StartTransaction",
@@ -364,8 +394,11 @@ class WattpilotChargePoint(CP):
 
     @on(Action.stop_transaction)
     async def on_stop_transaction(self, meter_stop, timestamp, transaction_id, **kwargs):
-        # Nach dem Ende kommen keine MeterValues mehr -> Ist-Werte auf 0 setzen
-        STATE.update(energy=float(meter_stop), power_sum=0.0, current=[0.0] * 3, power=[0.0] * 3)
+        global LIVE_TRANSACTION
+        if SESSIONS.stop(self.id, transaction_id, timestamp, meter_stop) and LIVE_TRANSACTION in (None, (self.id, transaction_id)):
+            # Wiederholte oder verspätete Stopps dürfen eine neuere Ladung nicht zurücksetzen.
+            STATE.update(energy=float(meter_stop), power_sum=0.0, current=[0.0] * 3, power=[0.0] * 3)
+            LIVE_TRANSACTION = None
         await log_row(
             charge_point_id=self.id,
             message_type="StopTransaction",
@@ -379,7 +412,16 @@ class WattpilotChargePoint(CP):
     async def on_meter_values(self, connector_id, meter_value, transaction_id=None, **kwargs):
         for mv in meter_value:
             ts = mv.get("timestamp", "")
-            for sample in mv.get("sampled_value", []):
+            samples = mv.get("sampled_value", [])
+            if transaction_id is not None:
+                try:
+                    sampled_at = timestamp_seconds(ts)
+                except (ValueError, OverflowError):
+                    logger.warning("Ungültiger MeterValues-Zeitstempel von '%s'", self.id)
+                else:
+                    SESSIONS.add_sample(self.id, connector_id, transaction_id, sampled_at,
+                                        samples, PV_READER.sample_at(sampled_at))
+            for sample in samples:
                 update_state(sample)
                 await log_row(
                     charge_point_id=self.id,
@@ -422,10 +464,13 @@ async def on_connect(websocket):
     except websockets.exceptions.ConnectionClosed:
         logger.info("Verbindung zu '%s' getrennt", charge_point_id)
     finally:
-        CHARGE_POINTS.pop(charge_point_id, None)
+        if CHARGE_POINTS.get(charge_point_id) is cp:
+            CHARGE_POINTS.pop(charge_point_id)
+            SESSIONS.interrupt(charge_point_id)
 
 
 async def main():
+    global SESSIONS
     _ensure_csv_header()
     logger.info("Starte OCPP-Server auf %s:%s ...", HOST, PORT)
     logger.info("CSV-Datei: %s", CSV_FILE)
@@ -436,13 +481,14 @@ async def main():
 
     logger.info("go-e-Schnittstelle für OpenEMS: http://<IP-dieses-Rechners>:%s/status", GOE_PORT)
 
-    async with websockets.serve(
-        on_connect,
-        HOST,
-        PORT,
-        subprotocols=["ocpp1.6"],
-    ), await asyncio.start_server(goe_http, HOST, GOE_PORT):
-        await asyncio.Future()  # läuft für immer
+    with SessionStore(SESSION_DB) as SESSIONS:
+        async with websockets.serve(
+            on_connect,
+            HOST,
+            PORT,
+            subprotocols=["ocpp1.6"],
+        ), await asyncio.start_server(goe_http, HOST, GOE_PORT):
+            await PV_READER.run()   # läuft für immer, auch wenn OpenEMS noch nicht bereit ist
 
 
 if __name__ == "__main__":

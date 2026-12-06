@@ -54,7 +54,33 @@ Die eigene Weboberfläche (Schritt 4) braucht keinen eigenen Server: `web\index.
 | Alles vom OCPP-Server für die Oberfläche (Gerät, Einstellungen, letzte Nachrichten) | http://localhost:8081/wallbox |
 | Alle OCPP-Nachrichten | `logs/wattpilot_daten_<Datum>_<Uhrzeit>.csv` (je Serverstart eine Datei) |
 
+### Ladevorgänge und PV-Aufteilung
+
+Unter „Ladevorgänge“ zeigt `web/index.html` die letzten 50 OCPP-Transaktionen des lokalen Servers an. Neue Ladevorgänge werden in `logs/charging_sessions.sqlite3` gespeichert und bleiben nach einem Neustart erhalten. Alte CSV-Dateien werden nicht importiert. Die OpenEMS-Verlaufskurven und die Ladeeinstellungen bleiben unverändert.
+
+- **Geladen** ist die Differenz zwischen Start- und Endzählerstand, sofern beide gültig sind. Ohne bestätigtes Ende bleibt ein unterbrochener Vorgang als solcher markiert.
+- **PV/Netz geschätzt:** Der Python-Server liest den simulierten Zähler `meter1/ActivePower` von OpenEMS nur lesend aus. Zwischen zwei gültigen OCPP-Messpunkten wird das Zählerdelta anhand des PV-Anteils an der gemessenen Ladeleistung aufgeteilt. Die Berechnung setzt voraus, dass keine weiteren Lasten und kein Speicher beteiligt sind.
+- **Abdeckung:** Zeitanteil mit gültigen Intervallen. PV-Werte müssen innerhalb von 5 s zum Wallbox-Zeitstempel liegen; Intervalle über 75 s werden nicht aufgeteilt. Nicht zuordenbare Energie wird separat ausgewiesen und nicht als Netzbezug gezählt.
+
+Die Session-API `GET http://127.0.0.1:8081/sessions` ist nur lokal verfügbar. Falls OpenEMS anders erreichbar konfiguriert ist, können `OPENEMS_PV_WS` (Standard `ws://127.0.0.1:8075`) und `OPENEMS_PV_PASSWORD` (standardmäßig der OpenEMS-Gastzugang `user`) gesetzt werden. Tests im Ordner `Python_OCPP_Test`: `python -m unittest discover -v`.
+
 ## Einstellen
+
+Unter **Ladung steuern** in der eigenen Oberfläche stehen zwei OpenEMS-Modi zur Verfügung:
+
+- **Sofortladen (`FORCE_CHARGE`):** lädt bei Freigabe mit der gewählten Leistung pro aktiver Phase, soweit Fahrzeug und Wallbox sie zulassen. Der Standardwert ist 2.300 W je Phase (10 A bei 230 V).
+- **PV-unterstützt (`EXCESS_POWER`):** richtet sich nach dem verfügbaren PV-Überschuss, lädt bei Freigabe aber mindestens mit der eingestellten Gesamtleistung (für diesen einphasigen Aufbau mindestens 1.380 W). Das Netz ergänzt die fehlende Leistung – auch bei 0 W PV. Das ist kein reines Überschussladen.
+
+**Übernehmen** ändert die Konfiguration in OpenEMS. Ob die Wallbox ein daraufhin gesendetes Profil annimmt und was das Fahrzeug tatsächlich zieht, steht separat im Bereich **Wallbox (OCPP)**. Ein manueller Grenzwert oder eine manuelle Pause hat Vorrang, bis **Automatik (OpenEMS)** gewählt wird. Die UI-Logik lässt sich mit `node --test test_charging_modes.cjs` prüfen (Node.js nur für diesen Test erforderlich).
+
+### Zielladen bis Abfahrt (Simulationsmodus)
+
+1. Nach Beginn einer Simulatorladung **Zusätzlich laden [kWh]** und die Abfahrtszeit eingeben. Das Ziel zählt ab Start des Plans; zuvor geladene Energie zählt nicht dazu.
+2. Eine Testprognose eingeben, etwa `0:0, 30:800, 60:0`: ab Start 0 W, ab Minute 30 800 W, ab Minute 60 wieder 0 W. Die Prognose ist ein Planungsinput, keine Änderung der aktuellen PV-Simulation.
+3. **Plan starten**. Der Plan kann auf bessere PV-Fenster warten, solange die Zeit bei der konfigurierten Sofortladeleistung noch ausreicht. Sonst lädt er jetzt, bei Bedarf aus dem Netz. Die Zielerreichung basiert auf OCPP-Zählerwerten; die erreichbare Energiemenge bleibt eine Schätzung.
+4. Nach Erreichen des Mindestziels bleibt das Laden freigegeben, solange das Fahrzeug Strom annimmt. Ein manuelles OCPP-Limit hat weiterhin Vorrang. **Plan aufheben** stellt die vorherigen Einstellungen des OpenEMS-Controllers wieder her.
+
+Der Prototyp braucht eine geöffnete, aktive Dashboard-Seite und speichert den Plan nicht. Steht die letzte Vorgabe auf Pause, wird sie beim Schließen oder Neuladen **nicht** automatisch aufgehoben. Vorher **Plan aufheben** wählen; nach einem unbeabsichtigten Abbruch kann **Laden erlaubt → ja → Übernehmen** die Freigabe wiederherstellen. Kein Einsatz mit der physischen Wattpilot. Der reproduzierbare A/B-Test vergleicht Netzenergie bei Erreichen desselben Mindestziels: `node --test test_departure_planner.cjs`.
 
 | Was | Wo |
 |---|---|
