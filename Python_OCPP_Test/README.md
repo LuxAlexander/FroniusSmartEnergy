@@ -6,8 +6,9 @@ client.py ──OCPP 1.6──► OCPP.py ──HTTP (go-e-Format)──► Open
 ```
 
 - `client.py` simuliert die Fronius Wattpilot Flex (später ersetzt durch die echte Box).
-- `OCPP.py` ist der OCPP-Server. Er schreibt alles in `logs/` und gibt den Zustand an OpenEMS weiter. Ladelimits von OpenEMS schickt er als `SetChargingProfile` an die Wallbox.
-- OpenEMS regelt das Laden. PV (500 W) ist simuliert, der Netzbezug wird als Wallbox − PV berechnet.
+- `OCPP.py` ist der OCPP-Server. Er schreibt alles in `logs/`, gibt den Zustand an OpenEMS weiter und schickt den Ladestrom als `SetChargingProfile` an die Wallbox.
+- `regler.py` bestimmt den Ladestrom (Lademodi, Zeitplan, Fallback) und speichert Verlauf und Ladevorgänge. PV und Netz liest er aus OpenEMS.
+- In der Simulation ist die PV fest 500 W, der Netzbezug wird als Wallbox − PV berechnet.
 
 ## Voraussetzungen
 
@@ -16,12 +17,24 @@ client.py ──OCPP 1.6──► OCPP.py ──HTTP (go-e-Format)──► Open
 
 ## Starten
 
+### Echtbetrieb (echte Wallbox, keine Simulatoren)
+
+```powershell
+.\start.ps1                                          # noch ohne PV-Messung
+.\start.ps1 -Pv fronius -PvIp <IP>                   # oder: opendtu, shelly (Plus Plug S)
+.\start.ps1 -Netz fronius -NetzIp <IP>               # oder: shelly (Pro 3EM), berechnet
+```
+
+`start.ps1` startet OCPP-Server, OpenEMS und Weboberfläche. OpenEMS bekommt eine eigene Konfiguration ohne Simulator (`openems/config-echt`). Angegebene Geräte bleiben darin gespeichert. Die Daten liegen getrennt von der Simulation in `logs/echt`. Andere Messgeräte lassen sich in der OpenEMS-Konfiguration (Port 8080) anlegen. Für Fronius muss Modbus TCP am Wechselrichter aktiviert sein. Die Geräteanbindung ist noch nicht an echter Hardware getestet.
+
+### Simulation
+
 **Alles auf einmal** (im Ordner `Python_OCPP_Test`):
 
 ```powershell
 .\start_all.ps1              # Ladevorgang 15 Minuten
 .\start_all.ps1 -Minuten 60  # andere Ladedauer
-.\start_all.ps1 -Echt        # echte Wattpilot statt Simulator
+.\start_all.ps1 -Echt        # echte Wattpilot, aber mit simulierter PV
 ```
 
 Mit der **echten Wattpilot** muss der Rechner im Netz der Box sein und die Adresse haben, die in der Box als `CentralSystemAddress` eingetragen ist (derzeit `ws://192.168.88.242:9000/api/91136223`). Port 9000 muss in der Windows-Firewall freigegeben sein. Simulator und echte Box nie gleichzeitig verbinden.
@@ -39,15 +52,24 @@ python client.py ws://localhost:9000/TESTCP01 15      # 3. Wallbox-Simulator, 15
 start web\index.html                                  # 4. Eigene Weboberfläche im Browser öffnen
 ```
 
-Beim ersten Start lädt `start.ps1` OpenEMS (`openems-edge.jar`) und die UI herunter.
+Beim ersten Start lädt `openems/start.ps1` OpenEMS (`openems-edge.jar`) und die UI herunter.
 
-Die eigene Weboberfläche (Schritt 4) braucht keinen eigenen Server: `web\index.html` einfach im Browser öffnen (auch per Doppelklick). Sie verbindet sich selbst mit OpenEMS (`localhost:8075`) und meldet sich mit dem Passwort `owner` an. Oben rechts zeigt ein grüner Punkt die Verbindung an. Ist OpenEMS noch nicht fertig gestartet, versucht sie es alle 5 Sekunden erneut. Für das Diagramm im Verlauf braucht der Browser Internet (Chart.js wird nachgeladen).
+Die eigene Weboberfläche (Schritt 4) braucht keinen eigenen Server: `web\index.html` einfach im Browser öffnen. Sie verbindet sich mit OpenEMS (`localhost:8075`, Passwort `owner`) und mit dem OCPP-Server (`localhost:8081`). Beide Adressen sind im Reiter „Verbindung“ änderbar. Für die Diagramme braucht der Browser Internet (Chart.js wird nachgeladen).
+
+## Anderes OpenEMS anbinden (noch nicht getestet)
+
+1. Im anderen OpenEMS die Komponente `Evcs.Goe.ChargerHome` anlegen, `ip` = `<IP des Rechners mit OCPP.py>:8081`. Port 8081 in der Firewall freigeben.
+2. `.\start.ps1 -OpenEms <IP>:8075` startet Server und Oberfläche ohne lokales OpenEMS.
+3. In der Oberfläche unter „Verbindung“ Adresse, Edge-ID und Komponenten-IDs eintragen.
+4. Weichen Passwort oder IDs ab, vor dem Start setzen: `$env:OPENEMS_PASSWORD`, `$env:OPENEMS_EDGE`, `$env:OPENEMS_EVCS`.
+
+Gedacht für den direkten Zugriff auf eine OpenEMS Edge, nicht über ein OpenEMS Backend. Der OCPP-Server hat keine Anmeldung: Wer ihn im Netz erreicht, kann die Ladeeinstellungen ändern.
 
 ## Ansehen
 
 | Was | Adresse |
 |---|---|
-| **Eigene Weboberfläche** (Energiefluss, Ladestation steuern, Verlauf) | `web/index.html` im Browser öffnen, Passwort `owner` |
+| **Eigene Weboberfläche** (Übersicht, Laden, Verlauf, Wallbox, Verbindung) | `web/index.html` im Browser öffnen |
 | OpenEMS-UI (Energiemonitor, Ladestation) | http://localhost:4200, Passwort `user` |
 | OpenEMS-Konfiguration | http://localhost:8080/system/console/configMgr, `admin` / `admin` |
 | Zustand der Wallbox, wie OpenEMS ihn liest | http://localhost:8081/status |
@@ -58,8 +80,9 @@ Die eigene Weboberfläche (Schritt 4) braucht keinen eigenen Server: `web\index.
 
 | Was | Wo |
 |---|---|
-| Ladestrom direkt begrenzen (hat Vorrang vor OpenEMS) | Weboberfläche, Bereich „Wallbox (OCPP)“: Schieberegler 6–16 A, „Pause“, „Automatik (OpenEMS)“ |
-| Ladeleistung, die OpenEMS vorgibt | `openems/config/Controller/Evcs/ctrlEvcs0.config`: `forceChargeMinPower` (W pro Phase, 2300 = 10 A) |
+| Lademodus, Strom, Zeitplan, Regelparameter | Weboberfläche, Reiter „Laden“ (gespeichert in `logs/einstellungen.json`) |
+| Start / Pause | Weboberfläche, Reiter „Übersicht“ (Pause = 0 A, Ladevorgang bleibt offen) |
+| Ladeleistung, die OpenEMS vorgibt (nur Modus „OpenEMS“) | Weboberfläche, Modus „OpenEMS“, bzw. `ctrlEvcs0.config` |
 | PV-Leistung | `openems/config/Simulator/Datasource/Single/Direct/datasource0.config`: `values` |
 | Messintervall der Wallbox (`MeterValueSampleInterval`) | `METER_VALUE_SAMPLE_INTERVAL` oben in `OCPP.py` (derzeit 10 s); wird bei jeder Anmeldung per `ChangeConfiguration` gesetzt |
 | Ladedauer | zweites Argument von `client.py` (Minuten) |
@@ -71,8 +94,23 @@ OpenEMS liest `openems/config` nur beim Start. Nach Änderungen OpenEMS neu star
 
 In jedem Fenster `Strg+C`. Der Client sendet dabei noch `StopTransaction`.
 
+## Lademodi
+
+| Modus | Verhalten |
+|---|---|
+| PV-optimiert (Standard) | mindestens 6 A, mehr sobald die PV reicht |
+| Sofortladen | fester Strom |
+| Eco | nur bei PV-Überschuss über der Startschwelle. Die Voreinstellung 1400 W liegt über den 800 W der Anlage; zum Testen senken |
+| Zielladen | spätestens so früh mit Maximalstrom, dass das Ziel bis zur Abfahrt erreicht ist, davor wie Eco |
+| OpenEMS | Vorgabe des OpenEMS-Controllers |
+
+Pause und Zeitplan gelten in allen Modi. Kommen 60 s lang keine Daten von OpenEMS, gilt der Fallback-Strom (nicht bei Sofortladen). Fällt der OCPP-Server selbst aus, behält die Wallbox voraussichtlich das letzte Profil (an der echten Box noch zu prüfen).
+
+Noch nicht umgesetzt: Preisgrenze im Eco-Modus (braucht eine Preis-API) und Phasenumschaltung (mit einphasigem Fahrzeug nicht testbar).
+
 ## Zeitverhalten
 
-- Die Wallbox sendet Messwerte alle 60 s, Statusänderungen sofort.
+- Der Server regelt alle 5 s.
+- Die echte Wallbox sendet Messwerte alle 10 s (Simulator: 60 s), Statusänderungen sofort.
 - OpenEMS fragt den Server alle 10 s ab.
-- Ein neues Limit wirkt in der Wallbox nach höchstens 30 s.
+- Ein neues Limit wirkt im Simulator nach höchstens 30 s.

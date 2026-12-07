@@ -25,7 +25,7 @@ import logging
 import os
 from collections import deque
 from datetime import datetime, timezone
-from urllib.parse import unquote
+from urllib.parse import parse_qs, urlsplit, unquote
 
 import websockets
 from ocpp.routing import after, on
@@ -33,6 +33,8 @@ from ocpp.v16 import ChargePoint as CP
 from ocpp.v16 import call, call_result
 from ocpp.v16.enums import (Action, AuthorizationStatus, ChargingProfileKindType,
                             ChargingProfilePurposeType, ChargingRateUnitType, RegistrationStatus)
+
+from regler import DATA_DIR, Regler
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("wattpilot-ocpp")
@@ -44,8 +46,9 @@ HOST = "0.0.0.0"        # auf allen Netzwerk-Interfaces lauschen
 PORT = 9000              # Port, den du auch in der Wattpilot-App einträgst
 GOE_PORT = 8081          # HTTP-Schnittstelle für OpenEMS (Baustein Evcs.Goe.ChargerHome)
 METER_VALUE_SAMPLE_INTERVAL = 10   # s, Messintervall, das der Server bei jeder Anmeldung an der Wallbox einstellt
+CONTROL_INTERVAL = 5     # s zwischen zwei Regelschritten
 # Jeder Serverstart schreibt in eine eigene Datei, z.B. logs/wattpilot_daten_20261119_101500.csv
-LOG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs")
+LOG_DIR = DATA_DIR
 CSV_FILE = os.path.join(LOG_DIR, f"wattpilot_daten_{datetime.now():%Y%m%d_%H%M%S}.csv")
 
 CSV_FIELDS = [
@@ -142,18 +145,14 @@ def goe_status():
 
 
 # ---------------------------------------------------------------------------
-# Steuerung OpenEMS -> Wallbox: go-e-Befehl (amp/alw) -> SetChargingProfile
+# Steuerung: regler.py bestimmt den Ladestrom -> SetChargingProfile.
+# Befehle von OpenEMS (go-e amp/alw) wirken im Lademodus "openems".
 # ---------------------------------------------------------------------------
 CHARGE_POINTS = {}                       # verbundene Wallboxen: ID -> WattpilotChargePoint
 GOE_CMD = {}                             # zuletzt von OpenEMS gesetzte Werte, z.B. {"amp": "10"}
 LAST_LIMIT = None                        # letztes Limit von OpenEMS (A)
-MANUAL_LIMIT = None                      # Limit aus der Weboberfläche (A); hat Vorrang vor OpenEMS
 LAST_PROFILE = {}                        # zuletzt gesendetes Profil: Limit, Antwort, Zeit
-
-
-def active_limit():
-    """Limit, das an die Wallbox gehen soll: manuell vor OpenEMS."""
-    return MANUAL_LIMIT if MANUAL_LIMIT is not None else LAST_LIMIT
+REG = Regler()
 
 
 def tx_default_profile(limit_a):
@@ -194,48 +193,56 @@ async def handle_goe_command(path):
         limit = float(GOE_CMD["amp"])
     else:
         return
-    if limit != LAST_LIMIT:
-        LAST_LIMIT = limit
-        if MANUAL_LIMIT is None:                         # manuelles Limit hat Vorrang
-            asyncio.create_task(send_limit(limit))       # HTTP-Antwort nicht blockieren
+    LAST_LIMIT = limit
 
 
-async def handle_manual_limit(path):
-    """'/limit?a=10' setzt ein manuelles Limit (0 = Pause, sonst 6-16 A); '/limit?a=auto' gibt an OpenEMS zurück."""
-    global MANUAL_LIMIT
-    value = path.partition("a=")[2]
-    if value == "auto":
-        MANUAL_LIMIT = None
-    else:
+async def control_loop():
+    """Regelschritt ausführen und ein geändertes Limit an die Wallbox senden."""
+    while True:
         try:
-            limit = float(value)
-        except ValueError:
-            return "Ungültiger Wert"
-        if not (limit == 0 or 6 <= limit <= 16):         # MinChargingCurrent 6, Station-MaxCurrent 16
-            return "Erlaubt sind 0 A (Pause) oder 6 bis 16 A"
-        MANUAL_LIMIT = limit
-    await log_row(charge_point_id="web", message_type="Manuelles Limit", raw_payload=value)
-    if active_limit() is not None:
-        asyncio.create_task(send_limit(active_limit()))
-    return None
+            target = REG.tick(datetime.now(), STATE, LAST_LIMIT)
+            ready = any(getattr(cp, "booted", False) for cp in CHARGE_POINTS.values())
+            if target is not None and ready:
+                sent = LAST_PROFILE.get("time")
+                age = (datetime.now(timezone.utc) - datetime.fromisoformat(sent)).total_seconds() if sent else 0
+                retry = LAST_PROFILE.get("status") != "Accepted" and age >= 30
+                if LAST_PROFILE.get("limit") != target or retry:
+                    await send_limit(target)
+        except Exception:                      # Regelung darf nicht stillschweigend enden
+            logger.exception("Fehler im Regelschritt")
+        await asyncio.sleep(CONTROL_INTERVAL)
+
+
+def web_data(path):
+    """Antworten für die eigene Weboberfläche."""
+    url = urlsplit(path)
+    query = parse_qs(url.query)
+    if url.path == "/history":
+        return REG.history(int(query.get("min", ["60"])[0]))
+    if url.path == "/sessions":
+        return {"sessions": REG.sessions, "current": REG.session}
+    error = None
+    if url.path == "/settings" and "d" in query:
+        try:
+            error = REG.update_settings(json.loads(query["d"][0]))
+        except (ValueError, AttributeError):
+            error = "Ungültige Eingabe"
+    return {"connected": list(CHARGE_POINTS), "state": STATE, "info": INFO, "config": CONFIG,
+            "recent": list(RECENT), "limit_from_openems": LAST_LIMIT, "last_profile": LAST_PROFILE,
+            "settings": REG.settings, "target": REG.target, "reason": REG.reason, "session": REG.session,
+            "openems_ok": REG.ems_ok(datetime.now()), "error": error}
 
 
 async def goe_http(reader, writer):
-    """Minimaler HTTP-Server: jede Anfrage bekommt den aktuellen Status.
-    Befehle von OpenEMS (/mqtt?payload=amp=10) gehen als Ladeprofil an die Wallbox."""
+    """Minimaler HTTP-Server: go-e-Schnittstelle für OpenEMS und Daten für die Weboberfläche."""
     request = (await reader.readline()).decode(errors="ignore").split()
     while (await reader.readline()) not in (b"\r\n", b"\n", b""):
-        pass                                             # Header überspringen
-    path = unquote(request[1]) if len(request) > 1 else "/"
-    error = None
+        pass                                            # Header überspringen
+    path = request[1] if len(request) > 1 else "/"
     if path.startswith("/mqtt"):
-        await handle_goe_command(path)
-    if path.startswith("/limit"):                        # Ladestrom aus der Weboberfläche begrenzen
-        error = await handle_manual_limit(path)
-    if path.startswith(("/wallbox", "/limit")):          # alles für die eigene Weboberfläche
-        data = {"connected": list(CHARGE_POINTS), "state": STATE, "info": INFO,
-                "config": CONFIG, "recent": list(RECENT), "limit_from_openems": LAST_LIMIT,
-                "manual_limit": MANUAL_LIMIT, "last_profile": LAST_PROFILE, "error": error}
+        await handle_goe_command(unquote(path))
+    if path.startswith(("/wallbox", "/settings", "/history", "/sessions")):
+        data = web_data(path)
     else:
         data = goe_status()
     body = json.dumps(data, default=str).encode()
@@ -275,8 +282,7 @@ class WattpilotChargePoint(CP):
         if getattr(self, "booted", False):
             return
         self.booted = True
-        if active_limit() is not None:   # Vorgabe nach (Neu-)Verbindung nachsenden
-            await send_limit(active_limit())
+        LAST_PROFILE.clear()             # Limit nach (Neu-)Verbindung erneut senden
         await self.change_configuration("MeterValueSampleInterval", str(METER_VALUE_SAMPLE_INTERVAL))
         await self.read_configuration()
 
@@ -349,6 +355,7 @@ class WattpilotChargePoint(CP):
     async def on_start_transaction(self, connector_id, id_tag, meter_start, timestamp, **kwargs):
         transaction_id = int(datetime.now().timestamp())  # simple eindeutige ID
         STATE["meter_start"] = STATE["energy"] = float(meter_start)
+        REG.session_start(transaction_id, meter_start, id_tag)
         await log_row(
             charge_point_id=self.id,
             message_type="StartTransaction",
@@ -366,6 +373,7 @@ class WattpilotChargePoint(CP):
     async def on_stop_transaction(self, meter_stop, timestamp, transaction_id, **kwargs):
         # Nach dem Ende kommen keine MeterValues mehr -> Ist-Werte auf 0 setzen
         STATE.update(energy=float(meter_stop), power_sum=0.0, current=[0.0] * 3, power=[0.0] * 3)
+        REG.session_stop(meter_stop)
         await log_row(
             charge_point_id=self.id,
             message_type="StopTransaction",
@@ -442,7 +450,7 @@ async def main():
         PORT,
         subprotocols=["ocpp1.6"],
     ), await asyncio.start_server(goe_http, HOST, GOE_PORT):
-        await asyncio.Future()  # läuft für immer
+        await asyncio.gather(REG.read_openems(), control_loop())  # läuft für immer
 
 
 if __name__ == "__main__":

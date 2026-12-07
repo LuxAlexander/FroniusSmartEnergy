@@ -8,6 +8,8 @@
 #   UI:          http://localhost:4200        (Passwort: user  oder  admin)
 #   Konfiguration: http://localhost:8080/system/console/configMgr  (admin / admin)
 # Voraussetzung: Java 21 oder neuer, Python (für den UI-Webserver).
+# -Config/-Data: anderer Konfigurations- bzw. Datenordner (start.ps1 nutzt config-echt/data-echt).
+param([string]$Config = "config", [string]$Data = "data")
 $ErrorActionPreference = "Stop"
 $release = "https://github.com/OpenEMS/openems/releases/download/2026.11.0"
 $jar = Join-Path $PSScriptRoot "openems-edge.jar"
@@ -29,7 +31,7 @@ if (-not (Test-Path $ui)) {
 $web = Start-Process python -ArgumentList "-m", "http.server", "4200", "--bind", "127.0.0.1", "--directory", "`"$ui`"" -NoNewWindow -PassThru
 Write-Host "OpenEMS-UI: http://localhost:4200"
 try {
-    java "-Dfelix.cm.dir=$PSScriptRoot\config" "-Dopenems.data.dir=$PSScriptRoot\data" -jar $jar
+    java "-Dfelix.cm.dir=$PSScriptRoot\$Config" "-Dopenems.data.dir=$PSScriptRoot\$Data" -jar $jar
 } finally {
     Stop-Process -Id $web.Id -ErrorAction SilentlyContinue
 }

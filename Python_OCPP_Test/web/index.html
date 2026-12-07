@@ -1,9 +1,9 @@
 <!doctype html>
 <!--
-  Eigene Weboberfläche für OpenEMS Edge (Wallbox, PV, Netz).
-  Holt alle Daten über die Websocket-Schnittstelle von OpenEMS (ws://<host>:8075, JSON-RPC).
-  Öffnen: Datei im Browser öffnen, OpenEMS muss laufen.
-  Stand: Funktionen der OpenEMS-UI für diesen Aufbau (Live, Ladestation steuern, Verlauf).
+  Eigene Weboberfläche für Wallbox, PV und Netz.
+  Datenquellen: OpenEMS (Websocket JSON-RPC, Port 8075) für Energiefluss und Ladestation,
+  OCPP-Server (HTTP, Port 8081) für Lademodi, Verlauf, Ladevorgänge und OCPP-Details.
+  Öffnen: Datei im Browser öffnen. Adressen unter "Verbindung" einstellbar.
 -->
 <html lang="de">
 <head>
@@ -13,121 +13,227 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
   :root { --bg:#f4f5f7; --card:#fff; --text:#1d2330; --muted:#6b7280; --line:#e2e5ea;
-          --pv:#e8a400; --grid:#5b6b80; --load:#2f7dd1; --evcs:#2a9d6a; --bad:#c43c3c; }
+          --pv:#e8a400; --grid:#5b6b80; --load:#2f7dd1; --evcs:#2a9d6a; --bad:#c43c3c;
+          --field:#fff; --selected:#eef5fc; color-scheme:light; }
+  :root[data-theme=dark] { --bg:#14171d; --card:#1d222b; --text:#e6e9ef; --muted:#9aa3b2; --line:#323946;
+          --grid:#93a4bd; --load:#4a94e0; --evcs:#38b980; --bad:#e06060;
+          --field:#262c37; --selected:#22354b; color-scheme:dark; }
   * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
   body { margin:0; font:15px/1.4 system-ui, sans-serif; background:var(--bg); color:var(--text); }
-  header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px 16px; background:var(--card); border-bottom:1px solid var(--line); }
+  header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px 16px 0; background:var(--card); border-bottom:1px solid var(--line); }
   header h1 { font-size:18px; margin:0 auto 0 0; }
-  main { max-width:1100px; margin:0 auto; padding:16px; display:grid; grid-template-columns:minmax(0, 1fr); gap:16px; }
+  nav { display:flex; flex-wrap:wrap; width:100%; gap:4px; }
+  nav button { background:none; border:0; border-bottom:3px solid transparent; border-radius:0; color:var(--muted); }
+  nav button.on { color:var(--text); border-bottom-color:var(--load); font-weight:600; }
+  main { max-width:1000px; margin:0 auto; padding:16px; }
+  .page { display:grid; grid-template-columns:minmax(0, 1fr); gap:16px; }
   section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
   h2 { font-size:16px; margin:0 0 12px; }
-  .row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .row { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; }
   .tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:12px; }
   .tile { border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
   .tile .k { color:var(--muted); font-size:13px; }
-  .tile .v { font-size:22px; font-weight:600; font-variant-numeric:tabular-nums; }
-  .flow { display:grid; grid-template-columns:1fr auto 1fr auto 1fr; gap:8px; align-items:center; text-align:center; }
-  .node { border:2px solid; border-radius:10px; padding:10px; }
+  .tile .v { font-size:21px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .node { border:2px solid; border-radius:10px; padding:10px; text-align:center; }
   .node .v { font-size:20px; font-weight:600; font-variant-numeric:tabular-nums; }
-  .arrow { font-size:26px; color:var(--muted); }
   .pv { border-color:var(--pv); } .grid { border-color:var(--grid); } .load { border-color:var(--load); } .evcs { border-color:var(--evcs); }
+  .flows { margin:12px 0 0; padding:0; list-style:none; }
+  .flows li { display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums; }
   .dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--bad); margin-right:6px; }
   .dot.on { background:var(--evcs); }
   label { display:flex; flex-direction:column; gap:4px; font-size:13px; color:var(--muted); }
-  input, select, button { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--text); }
+  label.check { flex-direction:row; align-items:center; gap:6px; }
+  input, select, button { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--field); color:var(--text); }
+  input[type=number] { width:120px; }
   button { cursor:pointer; background:var(--load); color:#fff; border-color:var(--load); }
-  button.flat { background:#fff; color:var(--text); border-color:var(--line); }
+  button.flat { background:var(--field); color:var(--text); border-color:var(--line); }
   .muted { color:var(--muted); font-size:13px; }
   .chart { position:relative; height:320px; }
-  table { width:100%; border-collapse:collapse; font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums; }
   th, td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
   th { color:var(--muted); font-weight:500; }
-  td.num { font-variant-numeric:tabular-nums; white-space:nowrap; }
-  .scroll { max-height:320px; overflow-y:auto; overflow-x:hidden; }
+  .scroll { max-height:320px; overflow:auto; }
   table.fixed { table-layout:fixed; }                 /* Spaltenbreiten fest, lange Werte brechen um */
   table.fixed td { overflow-wrap:anywhere; }
   .desc { color:var(--muted); font-size:12px; margin-top:2px; }
-  .phase { display:grid; grid-template-columns:auto repeat(4, 1fr); gap:4px 12px; font-variant-numeric:tabular-nums; }
-  .phase div:nth-child(-n+5) { color:var(--muted); font-size:13px; }
-  details summary { cursor:pointer; margin:12px 0 8px; font-weight:600; }
-  @media (max-width:640px) { .flow { grid-template-columns:1fr; } .arrow { transform:rotate(90deg); } }
+  .modes { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:8px; margin-bottom:12px; }
+  .modes label { border:1px solid var(--line); border-radius:8px; padding:10px; cursor:pointer; }
+  .modes label:has(input:checked) { border-color:var(--load); background:var(--selected); }
+  .modes b { color:var(--text); font-size:15px; }
+  details summary { cursor:pointer; font-weight:600; margin-bottom:8px; }
 </style>
 </head>
 <body>
 <header>
   <h1>Wattpilot Energiemonitor</h1>
-  <span><span id="dot" class="dot"></span><span id="conn">getrennt</span></span>
-  <input id="host" value="localhost:8075" size="14" title="OpenEMS-Websocket">
-  <input id="pw" type="password" value="owner" size="8" title="Passwort (owner darf Einstellungen ändern)">
-  <button id="connect">Verbinden</button>
+  <span><span id="dot" class="dot"></span>OpenEMS <span id="conn" class="muted">getrennt</span></span>
+  <span><span id="s-dot" class="dot"></span>OCPP-Server</span>
+  <span><span id="w-dot" class="dot"></span>Wallbox</span>
+  <button class="flat" id="theme"></button>
+  <nav>
+    <button data-tab="overview" class="on">Übersicht</button>
+    <button data-tab="charge">Laden</button>
+    <button data-tab="history">Verlauf</button>
+    <button data-tab="wallbox">Wallbox</button>
+    <button data-tab="setup">Verbindung</button>
+  </nav>
 </header>
 
 <main>
+<!-- ===================== Übersicht ===================== -->
+<div class="page" id="overview">
   <section>
     <h2>Energiefluss (live)</h2>
-    <div class="flow">
+    <div class="tiles">
       <div class="node pv"><div class="muted">PV-Erzeugung</div><div class="v" id="f-pv">–</div></div>
-      <div class="arrow">→</div>
-      <div class="node load"><div class="muted">Verbrauch</div><div class="v" id="f-load">–</div>
-        <div class="muted" id="f-evcs">Wallbox –</div></div>
-      <div class="arrow" id="f-garrow">←</div>
+      <div class="node evcs"><div class="muted">Wallbox</div><div class="v" id="f-car">–</div></div>
+      <div class="node load"><div class="muted">Übriger Verbrauch</div><div class="v" id="f-house">–</div></div>
       <div class="node grid"><div class="muted" id="f-gk">Netz</div><div class="v" id="f-grid">–</div></div>
     </div>
-    <div class="tiles" style="margin-top:12px">
-      <div class="tile"><div class="k">Autarkie</div><div class="v" id="t-aut">–</div></div>
-      <div class="tile"><div class="k">Eigenverbrauch</div><div class="v" id="t-self">–</div></div>
-      <div class="tile"><div class="k">System-Zustand</div><div class="v" id="t-state">–</div></div>
+    <ul class="flows" id="f-list"></ul>
+    <p class="muted">Autarkie <b id="t-aut">–</b> · Eigenverbrauch <b id="t-self">–</b> · System-Zustand <b id="t-state">–</b></p>
+  </section>
+
+  <section>
+    <h2>Ladevorgang</h2>
+    <div class="tiles">
+      <div class="tile"><div class="k">Status</div><div class="v" id="o-status">–</div></div>
+      <div class="tile"><div class="k">Ladeleistung</div><div class="v" id="o-power">–</div></div>
+      <div class="tile"><div class="k">Ladezeit</div><div class="v" id="o-time">–</div></div>
+      <div class="tile"><div class="k">Geladene Energie</div><div class="v" id="o-energy">–</div></div>
+      <div class="tile"><div class="k">Solaranteil</div><div class="v" id="o-solar">–</div></div>
+    </div>
+    <p><b id="o-mode">–</b> · <span id="o-reason">–</span></p>
+    <div class="row"><button id="o-pause">Pause</button><span class="muted" id="o-msg"></span></div>
+  </section>
+
+  <section>
+    <h2>Phasen</h2>
+    <div class="scroll"><table>
+      <thead><tr><th></th><th>L1</th><th>L2</th><th>L3</th><th>Summe</th></tr></thead>
+      <tbody>
+        <tr><td>Strom bezogen</td><td id="p-i1">–</td><td id="p-i2">–</td><td id="p-i3">–</td><td></td></tr>
+        <tr><td>Leistung</td><td id="p-p1">–</td><td id="p-p2">–</td><td id="p-p3">–</td><td id="p-psum">–</td></tr>
+        <tr><td>Spannung (≈ P / I)</td><td id="p-u1">–</td><td id="p-u2">–</td><td id="p-u3">–</td><td></td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted">Angeboten von der Box: <b id="p-offered">–</b> · Vorgabe: <b id="p-target">–</b> · Netzfrequenz: <b id="p-freq">–</b></p>
+  </section>
+</div>
+
+<!-- ===================== Laden ===================== -->
+<div class="page" id="charge" hidden>
+  <section>
+    <h2>Lademodus</h2>
+    <div class="modes">
+      <label><b>PV-optimiert</b>Mindestens 6 A, mehr sobald die PV reicht<input type="radio" name="mode" value="pv"></label>
+      <label><b>Sofortladen</b>Fester Strom, lädt sofort<input type="radio" name="mode" value="sofort"></label>
+      <label><b>Eco</b>Nur bei PV-Überschuss<input type="radio" name="mode" value="eco"></label>
+      <label><b>Zielladen</b>Energie oder km bis zur Abfahrt<input type="radio" name="mode" value="trip"></label>
+      <label><b>OpenEMS</b>Vorgabe kommt von OpenEMS<input type="radio" name="mode" value="openems"></label>
+    </div>
+
+    <div data-mode="sofort">
+      <div class="row">
+        <span id="c-steps" class="row"></span>
+        <label>Ladestrom [A]<input data-k="current" type="number" min="6" max="16" step="1"></label>
+      </div>
+    </div>
+
+    <div data-mode="trip">
+      <div class="row">
+        <label>Ziel<input data-k="trip_target" type="number" min="0" step="1"></label>
+        <label>Einheit<select data-k="trip_unit"><option value="kwh">kWh</option><option value="km">km</option></select></label>
+        <label>Verbrauch [kWh/100 km]<input data-k="trip_consumption" type="number" min="1" step="0.5"></label>
+        <label>Abfahrt<input data-k="trip_departure" type="time"></label>
+        <label class="check"><input data-k="trip_continue" type="checkbox">danach weiterladen</label>
+      </div>
+      <p class="muted">Das Ziel zählt ab Beginn des laufenden Ladevorgangs. Vor dem spätesten Startzeitpunkt wird wie im Eco-Modus geladen.</p>
     </div>
   </section>
 
   <section>
-    <h2>Ladestation</h2>
-    <div class="tiles">
-      <div class="tile"><div class="k">Status</div><div class="v" id="e-status">–</div></div>
-      <div class="tile"><div class="k">Ladeleistung</div><div class="v" id="e-power">–</div></div>
-      <div class="tile"><div class="k">Vorgabe OpenEMS</div><div class="v" id="e-limit">–</div></div>
-      <div class="tile"><div class="k">Strom L1 / L2 / L3</div><div class="v" id="e-cur">–</div></div>
-      <div class="tile"><div class="k">Phasen</div><div class="v" id="e-phases">–</div></div>
-      <div class="tile"><div class="k">Energie dieser Ladung</div><div class="v" id="e-session">–</div></div>
-    </div>
-    <p class="muted" id="e-comm"></p>
-    <h2 style="margin-top:16px">Ladung steuern</h2>
-    <div class="row">
-      <label>Laden erlaubt<select id="c-enabled"><option value="true">ja</option><option value="false">nein</option></select></label>
-      <label>Lademodus<select id="c-mode"><option value="EXCESS_POWER">PV-Überschuss</option><option value="FORCE_CHARGE">Erzwungen</option></select></label>
-      <label>Mindestleistung Überschuss [W]<input id="c-min" type="number" step="10" min="0"></label>
-      <label>Leistung erzwungen [W je Phase]<input id="c-force" type="number" step="10" min="0"></label>
-      <label>Energielimit je Ladung [Wh, 0 = aus]<input id="c-limit" type="number" step="100" min="0"></label>
-      <button id="c-save">Übernehmen</button>
-    </div>
-    <p class="muted" id="c-msg"></p>
+    <h2>Zeitplan</h2>
+    <label class="check"><input data-k="schedule_on" type="checkbox">Nur in diesen Zeiten laden (gilt für alle Lademodi)</label>
+    <div id="c-windows"></div>
+    <button class="flat" id="c-add">+ Ladefenster</button>
   </section>
 
   <section>
-    <h2>Wallbox (OCPP, direkt vom Server)</h2>
-    <p class="muted"><span id="w-dot" class="dot"></span><span id="w-conn">keine Daten vom OCPP-Server</span> · <span id="w-dev"></span></p>
-    <div class="tiles">
-      <div class="tile"><div class="k">OCPP-Status</div><div class="v" id="w-status">–</div></div>
-      <div class="tile"><div class="k">Vorgabe von OpenEMS</div><div class="v" id="w-limit">–</div></div>
-      <div class="tile"><div class="k">Angeboten (Box)</div><div class="v" id="w-offered">–</div></div>
-      <div class="tile"><div class="k">Frequenz</div><div class="v" id="w-freq">–</div></div>
-      <div class="tile"><div class="k">Zählerstand</div><div class="v" id="w-energy">–</div></div>
-    </div>
-    <div class="phase" style="margin-top:12px">
-      <div></div><div>L1</div><div>L2</div><div>L3</div><div>Summe</div>
-      <div class="muted">Strom</div><div id="w-i1">–</div><div id="w-i2">–</div><div id="w-i3">–</div><div></div>
-      <div class="muted">Leistung</div><div id="w-p1">–</div><div id="w-p2">–</div><div id="w-p3">–</div><div id="w-psum">–</div>
-    </div>
-    <h2 style="margin-top:16px">Ladestrom begrenzen (direkt per OCPP)</h2>
+    <details>
+      <summary>Anschluss und Regelparameter</summary>
+      <div class="row">
+        <label>Maximaler Ladestrom [A]<input data-k="max_current" type="number" min="6" max="16"></label>
+        <label>Fallback-Strom bei Ausfall [A]<input data-k="fallback_current" type="number" min="0" max="16"></label>
+        <label>Phasen des Fahrzeugs<select data-k="phases" data-number><option value="1">1</option><option value="3">3</option></select></label>
+      </div>
+      <p class="muted">Ab hier: Eco- und Zielladen. Glättung und Hysterese gelten auch für PV-optimiert.</p>
+      <div class="row">
+        <label>Startschwelle [W]<input data-k="start_w" type="number" min="0" step="50"></label>
+        <label>Stoppschwelle [W]<input data-k="stop_w" type="number" min="0" step="50"></label>
+        <label>Hysterese [A]<input data-k="hysteresis_a" type="number" min="0" max="5"></label>
+        <label>Glättungszeit [s]<input data-k="smoothing_s" type="number" min="0" step="10"></label>
+        <label>Mindestladedauer [s]<input data-k="min_charge_s" type="number" min="0" step="30"></label>
+        <label>Mindestpause [s]<input data-k="min_pause_s" type="number" min="0" step="30"></label>
+      </div>
+    </details>
+  </section>
+
+  <div class="row"><button id="c-save">Übernehmen</button><span class="muted" id="c-msg">Änderungen gelten erst nach „Übernehmen“.</span></div>
+
+  <section id="ems-ctrl" data-mode="openems">
+    <h2>Ladesteuerung in OpenEMS</h2>
     <div class="row">
-      <label style="flex:1; min-width:220px">Ladestrom: <b id="w-setval" style="color:var(--text)">10 A</b>
-        <input id="w-set" type="range" min="6" max="16" step="1" value="10" list="w-ticks"></label>
-      <datalist id="w-ticks"><option value="6"><option value="8"><option value="10"><option value="12"><option value="14"><option value="16"></datalist>
-      <button id="w-setbtn">Übernehmen</button>
-      <button class="flat" data-a="0">Pause (0 A)</button>
-      <button class="flat" data-a="auto">Automatik (OpenEMS)</button>
+      <label>Laden erlaubt<select id="e-enabled"><option value="true">ja</option><option value="false">nein</option></select></label>
+      <label>Lademodus<select id="e-mode"><option value="EXCESS_POWER">PV-Überschuss</option><option value="FORCE_CHARGE">Erzwungen</option></select></label>
+      <label>Mindestleistung Überschuss [W]<input id="e-min" type="number" step="10" min="0"></label>
+      <label>Leistung erzwungen [W je Phase]<input id="e-force" type="number" step="10" min="0"></label>
+      <label>Energielimit je Ladung [Wh, 0 = aus]<input id="e-limit" type="number" step="100" min="0"></label>
+      <button id="e-save">In OpenEMS speichern</button>
     </div>
+    <p class="muted" id="e-msg"></p>
+  </section>
+</div>
+
+<!-- ===================== Verlauf ===================== -->
+<div class="page" id="history" hidden>
+  <section>
+    <h2>Verlauf</h2>
+    <div class="row">
+      <label>Diagramm<select id="h-view">
+        <option value="power">PV, Ladeleistung, Sollwert</option><option value="current">Strom je Phase und angeboten</option>
+        <option value="phase">Leistung je Phase</option><option value="freq">Netzfrequenz</option></select></label>
+      <label>Zeitraum<select id="h-span">
+        <option value="15">letzte 15 min</option><option value="60" selected>letzte Stunde</option>
+        <option value="360">letzte 6 h</option><option value="1440">letzte 24 h</option></select></label>
+      <span class="muted" id="h-range">–</span>
+    </div>
+    <div class="chart" style="margin-top:12px"><canvas id="h-chart"></canvas></div>
+    <p class="muted">PV <b id="s-pv">–</b> · Netzbezug <b id="s-buy">–</b> · Einspeisung <b id="s-sell">–</b> · Wallbox <b id="s-car">–</b></p>
+  </section>
+
+  <section>
+    <h2>Ladevorgänge</h2>
+    <div class="row">
+      <label>Von<input id="l-from" type="date"></label>
+      <label>Bis<input id="l-to" type="date"></label>
+    </div>
+    <p id="l-sum" class="muted"></p>
+    <div class="scroll"><table>
+      <thead><tr><th>Start</th><th>Ende</th><th>Dauer</th><th>Energie</th><th>Solar</th><th>Netz</th><th>max. Leistung</th></tr></thead>
+      <tbody id="l-rows"></tbody></table></div>
+  </section>
+</div>
+
+<!-- ===================== Wallbox ===================== -->
+<div class="page" id="wallbox" hidden>
+  <section>
+    <h2>Wallbox (OCPP)</h2>
+    <p class="muted" id="w-conn">keine Daten vom OCPP-Server</p>
+    <p class="muted" id="w-dev"></p>
     <p class="muted" id="w-ctrl"></p>
+    <p class="muted">Zählerstand: <b id="w-energy">–</b> · Ladestation laut OpenEMS: <b id="w-evcs">–</b></p>
     <details><summary>Einstellungen der Wallbox (GetConfiguration)</summary>
       <div class="scroll"><table class="fixed"><colgroup><col style="width:45%"><col><col style="width:80px"></colgroup>
         <thead><tr><th>Einstellung</th><th>Wert</th><th>änderbar</th></tr></thead><tbody id="w-config"></tbody></table></div>
@@ -137,74 +243,114 @@
         <thead><tr><th>Zeit</th><th>Nachricht</th><th>Status</th><th>Wert / Details</th></tr></thead><tbody id="w-log"></tbody></table></div>
     </details>
   </section>
+</div>
 
+<!-- ===================== Verbindung ===================== -->
+<div class="page" id="setup" hidden>
   <section>
-    <h2>Verlauf</h2>
+    <h2>OpenEMS</h2>
     <div class="row">
-      <label>Anzeigen<select id="h-span">
-        <option value="1440">alles (max. 24 h)</option><option value="360">letzte 6 h</option>
-        <option value="60">letzte Stunde</option><option value="15">letzte 15 min</option></select></label>
-      <span class="muted">Zeitraum:</span> <b id="h-range">–</b>
-      <button class="flat" id="h-load">Aktualisieren</button>
+      <label>Adresse (Websocket)<input id="n-ems"></label>
+      <label>Passwort<input id="n-pw" type="password" value="owner"></label>
+      <label>Edge-ID<input id="n-edge" size="4"></label>
+      <label>Ladestation<input id="n-evcs" size="10"></label>
+      <label>Lade-Controller<input id="n-ctrl" size="10"></label>
     </div>
-    <div class="chart" style="margin-top:12px"><canvas id="h-chart"></canvas></div>
-    <div class="tiles" style="margin-top:12px">
-      <div class="tile"><div class="k">PV-Erzeugung</div><div class="v" id="s-pv">–</div></div>
-      <div class="tile"><div class="k">Netzbezug</div><div class="v" id="s-buy">–</div></div>
-      <div class="tile"><div class="k">Einspeisung</div><div class="v" id="s-sell">–</div></div>
-      <div class="tile"><div class="k">Verbrauch</div><div class="v" id="s-load">–</div></div>
-      <div class="tile"><div class="k">Wallbox</div><div class="v" id="s-evcs">–</div></div>
-      <div class="tile"><div class="k">Autarkie</div><div class="v" id="s-aut">–</div></div>
-      <div class="tile"><div class="k">Eigenverbrauch</div><div class="v" id="s-self">–</div></div>
+    <h2 style="margin-top:16px">OCPP-Server</h2>
+    <div class="row">
+      <label>Adresse (HTTP)<input id="n-server"></label>
+      <button id="n-save">Speichern und verbinden</button>
     </div>
-    <p class="muted">Energiewerte aus den gespeicherten Leistungsverläufen berechnet.</p>
+    <p class="muted">Die Adressen merkt sich der Browser, das Passwort nicht. Der OCPP-Server hat eine eigene
+      Verbindung zu OpenEMS (Umgebungsvariablen, siehe README).</p>
   </section>
+</div>
 </main>
 
 <script>
-// ---------------------------------------------------------------------------
-// Verbindung zu OpenEMS Edge: JSON-RPC über Websocket. Anfragen an die Edge
-// werden in "edgeRpc" verpackt; Live-Werte kommen als "currentData"-Benachrichtigung.
-// ---------------------------------------------------------------------------
-const EDGE = "0", EVCS = "evcs0", CTRL = "ctrlEvcs0";
-const LIVE = ["_sum/State", "_sum/ProductionActivePower", "_sum/GridActivePower", "_sum/ConsumptionActivePower",
-  `${EVCS}/Status`, `${EVCS}/ActivePower`, `${EVCS}/SetChargePowerLimit`, `${EVCS}/Phases`, `${EVCS}/EnergySession`,
-  `${EVCS}/CurrentL1`, `${EVCS}/CurrentL2`, `${EVCS}/CurrentL3`, `${EVCS}/ChargingstationCommunicationFailed`,
-  `${CTRL}/_PropertyEnabledCharging`, `${CTRL}/_PropertyChargeMode`, `${CTRL}/_PropertyDefaultChargeMinPower`,
-  `${CTRL}/_PropertyForceChargeMinPower`, `${CTRL}/_PropertyEnergySessionLimit`];
-const HISTORY = ["_sum/ProductionActivePower", "_sum/GridActivePower", "_sum/ConsumptionActivePower", `${EVCS}/ActivePower`];
-const STATUS = { "-1": "unbekannt", 0: "startet", 1: "kein Auto", 2: "bereit", 3: "lädt", 4: "Fehler",
-  5: "abgelehnt", 6: "Energielimit erreicht", 7: "fertig" };
-
-let ws, pending = {}, live = {}, chart, configShown = false;
 const $ = id => document.getElementById(id);
+const $$ = sel => document.querySelectorAll(sel);
 const W = v => v == null ? "–" : Math.abs(v) >= 1000 ? (v / 1000).toFixed(2) + " kW" : Math.round(v) + " W";
 const kWh = v => v == null ? "–" : (v / 1000).toFixed(2) + " kWh";
+const A = v => v == null ? "–" : Number(v).toFixed(1) + " A";
 const pct = v => v == null ? "–" : Math.round(v) + " %";
+const dateTime = t => new Date(t).toLocaleString("de", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+const duration = ms => `${Math.floor(ms / 3600e3)} h ${Math.floor(ms / 60e3) % 60} min`;
+const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 const uuid = () => crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2);
+
+// --- Verbindungseinstellungen ------------------------------------------------
+const NET = { ems: "localhost:8075", server: "localhost:8081", edge: "0", evcs: "evcs0", ctrl: "ctrlEvcs0" };
+try { Object.assign(NET, JSON.parse(localStorage.getItem("wattpilot-net"))); } catch {}
+for (const k in NET) $("n-" + k).value = NET[k];
+$("n-save").onclick = () => {
+  for (const k in NET) NET[k] = $("n-" + k).value.trim() || NET[k];
+  try { localStorage.setItem("wattpilot-net", JSON.stringify(NET)); } catch {}
+  live = {}; formFilled = ctrlFilled = false;
+  connect(); loadServer();
+};
+
+// --- Hell / Dunkel -----------------------------------------------------------
+// Ohne eigene Wahl gilt die Einstellung des Betriebssystems; die Wahl merkt sich der Browser.
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  $("theme").textContent = theme === "dark" ? "☀ Hell" : "☾ Dunkel";
+  if (window.Chart) {                                    // Achsen und Gitter der Diagramme anpassen
+    const style = getComputedStyle(document.documentElement);
+    Chart.defaults.color = style.getPropertyValue("--muted").trim();
+    Chart.defaults.borderColor = style.getPropertyValue("--line").trim();
+  }
+}
+let savedTheme;
+try { savedTheme = localStorage.getItem("wattpilot-theme"); } catch {}
+setTheme(savedTheme ?? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+$("theme").onclick = () => {
+  const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  try { localStorage.setItem("wattpilot-theme", theme); } catch {}
+  setTheme(theme);
+  if (!$("history").hidden) loadHistory();               // Diagramm neu zeichnen
+};
+
+// --- Reiter ------------------------------------------------------------------
+$$("nav button").forEach(b => b.onclick = () => {
+  $$("nav button").forEach(x => x.classList.toggle("on", x === b));
+  $$(".page").forEach(p => p.hidden = p.id !== b.dataset.tab);
+  if (b.dataset.tab === "history") loadHistory();
+});
+
+// ---------------------------------------------------------------------------
+// OpenEMS: JSON-RPC über Websocket. Live-Werte kommen als "currentData".
+// ---------------------------------------------------------------------------
+const STATUS = { "-1": "unbekannt", 0: "startet", 1: "kein Auto", 2: "bereit", 3: "lädt", 4: "Fehler",
+  5: "abgelehnt", 6: "Energielimit erreicht", 7: "fertig" };
+let ws, pending = {}, live = {}, ctrlFilled = false;
 
 function rpc(method, params) {
   return new Promise((resolve, reject) => {
+    if (ws?.readyState !== 1) return reject({ message: "nicht verbunden" });
     const id = uuid();
     pending[id] = { resolve, reject };
     ws.send(JSON.stringify({ jsonrpc: "2.0", id, method, params }));
   });
 }
 async function edgeRpc(method, params) {
-  const res = await rpc("edgeRpc", { edgeId: EDGE, payload: { jsonrpc: "2.0", id: uuid(), method, params } });
+  const res = await rpc("edgeRpc", { edgeId: NET.edge, payload: { jsonrpc: "2.0", id: uuid(), method, params } });
   return res.payload.result;
 }
 
 function connect() {
-  if (ws) ws.close();
-  ws = new WebSocket("ws://" + $("host").value);
+  if (ws) { ws.onclose = null; ws.close(); }
+  setConn(false, "getrennt");
+  ws = new WebSocket("ws://" + NET.ems);
   ws.onopen = async () => {
     try {
-      await rpc("authenticateWithPassword", { password: $("pw").value });
-      setConn(true, "verbunden");
-      await edgeRpc("subscribeChannels", { count: 0, channels: LIVE });
-      loadHistory();
-    } catch (e) { setConn(false, "Anmeldung fehlgeschlagen"); }
+      await rpc("authenticateWithPassword", { password: $("n-pw").value });
+      setConn(true, "");
+      const c = NET.ctrl, e = NET.evcs;
+      await edgeRpc("subscribeChannels", { count: 0, channels: ["_sum/State", "_sum/ProductionActivePower", "_sum/GridActivePower",
+        `${e}/Status`, `${e}/ActivePower`, `${c}/_PropertyEnabledCharging`, `${c}/_PropertyChargeMode`,
+        `${c}/_PropertyDefaultChargeMinPower`, `${c}/_PropertyForceChargeMinPower`, `${c}/_PropertyEnergySessionLimit`] });
+    } catch { setConn(false, "Anmeldung fehlgeschlagen"); }
   };
   ws.onmessage = ev => {
     const msg = JSON.parse(ev.data);
@@ -216,109 +362,120 @@ function connect() {
       showLive();
     }
   };
-  ws.onclose = () => { setConn(false, "getrennt – neuer Versuch in 5 s"); setTimeout(() => ws.readyState === 3 && connect(), 5000); };
+  ws.onclose = () => { setConn(false, "neuer Versuch in 5 s"); live = {}; showLive(); setTimeout(() => ws.readyState === 3 && connect(), 5000); };
 }
 function setConn(on, text) { $("dot").className = on ? "dot on" : "dot"; $("conn").textContent = text; }
 
-// --- Live-Anzeige ----------------------------------------------------------
-function autarky(buy, load) { return load > 0 ? Math.max(0, Math.min(100, (1 - buy / load) * 100)) : null; }
-function selfConsumption(sell, pv) { return pv > 0 ? Math.max(0, Math.min(100, (1 - sell / pv) * 100)) : null; }
-
 function showLive() {
-  const g = live["_sum/GridActivePower"], pv = live["_sum/ProductionActivePower"], load = live["_sum/ConsumptionActivePower"];
+  const pv = live["_sum/ProductionActivePower"], grid = live["_sum/GridActivePower"], car = live[`${NET.evcs}/ActivePower`];
+  const buy = Math.max(grid ?? 0, 0), sell = Math.max(-(grid ?? 0), 0);
+  const house = grid == null ? null : Math.max(0, (pv ?? 0) + grid - (car ?? 0));
+  // Netzbezug wird zuerst der Wallbox zugerechnet, so wie beim Solaranteil im Server
+  const netCar = Math.min(buy, car ?? 0), pvCar = Math.min(pv ?? 0, (car ?? 0) - netCar);
+  const pvHouse = Math.max(0, (pv ?? 0) - sell - pvCar), netHouse = Math.max(0, buy - netCar);
   $("f-pv").textContent = W(pv);
-  $("f-load").textContent = W(load);
-  $("f-evcs").textContent = "davon Wallbox " + W(live[`${EVCS}/ActivePower`]);
-  $("f-grid").textContent = W(g == null ? null : Math.abs(g));
-  $("f-gk").textContent = g < 0 ? "Netz (Einspeisung)" : "Netz (Bezug)";
-  $("f-garrow").textContent = g < 0 ? "→" : "←";
-  $("t-aut").textContent = pct(autarky(Math.max(g, 0), load));
-  $("t-self").textContent = pct(selfConsumption(Math.max(-g, 0), pv));
+  $("f-car").textContent = W(car);
+  $("f-house").textContent = W(house);
+  $("f-grid").textContent = W(grid == null ? null : Math.abs(grid));
+  $("f-gk").textContent = grid < 0 ? "Netz (Einspeisung)" : "Netz (Bezug)";
+  const flows = [["PV → Wallbox", pvCar], ["Netz → Wallbox", netCar], ["PV → Netz (Einspeisung)", sell]];
+  if (pvHouse > 20) flows.push(["PV → übriger Verbrauch", pvHouse]);
+  if (netHouse > 20) flows.push(["Netz → übriger Verbrauch", netHouse]);
+  $("f-list").innerHTML = flows.map(([k, v]) => `<li><span>${k}</span><b>${grid == null ? "–" : W(v)}</b></li>`).join("");
+  const load = (car ?? 0) + (house ?? 0);
+  $("t-aut").textContent = pct(grid != null && load > 0 ? Math.max(0, Math.min(100, (1 - buy / load) * 100)) : null);
+  $("t-self").textContent = pct(grid != null && pv > 0 ? Math.max(0, Math.min(100, (1 - sell / pv) * 100)) : null);
   $("t-state").textContent = ["OK", "Info", "Warnung", "Fehler"][live["_sum/State"]] ?? "–";
+  $("w-evcs").textContent = STATUS[live[`${NET.evcs}/Status`]] ?? "–";
 
-  $("e-status").textContent = STATUS[live[`${EVCS}/Status`]] ?? "–";
-  $("e-power").textContent = W(live[`${EVCS}/ActivePower`]);
-  $("e-limit").textContent = W(live[`${EVCS}/SetChargePowerLimit`]);
-  $("e-cur").textContent = [1, 2, 3].map(n => ((live[`${EVCS}/CurrentL${n}`] ?? 0) / 1000).toFixed(1)).join(" / ") + " A";
-  $("e-phases").textContent = live[`${EVCS}/Phases`] ?? "–";
-  $("e-session").textContent = kWh(live[`${EVCS}/EnergySession`]);
-  $("e-comm").textContent = live[`${EVCS}/ChargingstationCommunicationFailed`] ? "⚠ Keine Verbindung zur Ladestation (OCPP-Server läuft?)" : "";
-
-  if (!configShown && live[`${CTRL}/_PropertyChargeMode`] != null) {   // Formular einmalig mit aktuellen Werten füllen
-    configShown = true;
-    $("c-enabled").value = String(live[`${CTRL}/_PropertyEnabledCharging`] == 1);
-    $("c-mode").value = live[`${CTRL}/_PropertyChargeMode`];
-    $("c-min").value = live[`${CTRL}/_PropertyDefaultChargeMinPower`];
-    $("c-force").value = live[`${CTRL}/_PropertyForceChargeMinPower`];
-    $("c-limit").value = live[`${CTRL}/_PropertyEnergySessionLimit`];
+  const c = NET.ctrl;
+  if (!ctrlFilled && live[`${c}/_PropertyChargeMode`] != null) {   // Formular einmalig mit aktuellen Werten füllen
+    ctrlFilled = true;
+    $("e-enabled").value = String(live[`${c}/_PropertyEnabledCharging`] == 1);
+    $("e-mode").value = live[`${c}/_PropertyChargeMode`];
+    $("e-min").value = live[`${c}/_PropertyDefaultChargeMinPower`];
+    $("e-force").value = live[`${c}/_PropertyForceChargeMinPower`];
+    $("e-limit").value = live[`${c}/_PropertyEnergySessionLimit`];
   }
 }
 
-// --- Ladung steuern: Konfiguration des Controllers ctrlEvcs0 ändern --------
-$("c-save").onclick = async () => {
+$("e-save").onclick = async () => {
   try {
-    await edgeRpc("updateComponentConfig", { componentId: CTRL, properties: [
-      { name: "enabledCharging", value: $("c-enabled").value === "true" },
-      { name: "chargeMode", value: $("c-mode").value },
-      { name: "defaultChargeMinPower", value: Number($("c-min").value) },
-      { name: "forceChargeMinPower", value: Number($("c-force").value) },
-      { name: "energySessionLimit", value: Number($("c-limit").value) }] });
-    $("c-msg").textContent = "Übernommen " + new Date().toLocaleTimeString();
-  } catch (e) { $("c-msg").textContent = "Fehler: " + (e.message || JSON.stringify(e)); }
+    await edgeRpc("updateComponentConfig", { componentId: NET.ctrl, properties: [
+      { name: "enabledCharging", value: $("e-enabled").value === "true" },
+      { name: "chargeMode", value: $("e-mode").value },
+      { name: "defaultChargeMinPower", value: Number($("e-min").value) },
+      { name: "forceChargeMinPower", value: Number($("e-force").value) },
+      { name: "energySessionLimit", value: Number($("e-limit").value) }] });
+    $("e-msg").textContent = "Übernommen " + new Date().toLocaleTimeString("de");
+  } catch (e) { $("e-msg").textContent = "Fehler: " + (e.message || JSON.stringify(e)); }
 };
 
-// --- Verlauf -----------------------------------------------------------------
-// Zeigt nur den Zeitraum, in dem Daten aufgezeichnet wurden – höchstens die letzten 24 h.
-const DAY_MS = 24 * 3600e3;
-$("h-load").onclick = () => loadHistory();
-$("h-span").onchange = () => loadHistory();
-setInterval(() => ws?.readyState === 1 && loadHistory().catch(() => {}), 60000);   // jede Minute neu
+// ---------------------------------------------------------------------------
+// Laden: Einstellungen liegen im OCPP-Server (die Regelung läuft auch ohne Browser)
+// ---------------------------------------------------------------------------
+const MODES = { pv: "PV-optimiert", sofort: "Sofortladen", eco: "Eco", trip: "Zielladen", openems: "OpenEMS" };
+const DAYS = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
+let settings = null, formFilled = false;
 
-async function loadHistory() {
-  const now = new Date(), date = x => x.toLocaleDateString("sv");                    // YYYY-MM-DD in Ortszeit
-  const r = await edgeRpc("queryHistoricTimeseriesData", { fromDate: date(new Date(now - DAY_MS)), toDate: date(now),
-    channels: HISTORY, timezone: Intl.DateTimeFormat().resolvedOptions().timeZone, resolution: { value: 1, unit: "MINUTES" } });
-  const all = r.timestamps.map(s => new Date(s));
-  const since = now - Number($("h-span").value) * 60e3;                              // gewählter Bereich, max. 24 h
-  const withData = all.map((x, i) => i).filter(i => all[i] >= since && all[i] <= now
-                                                   && HISTORY.some(ch => r.data[ch][i] != null));
-  if (!withData.length) {
-    $("h-range").textContent = "keine Daten im gewählten Bereich";
-    if (chart) { chart.destroy(); chart = null; }
-    return;
-  }
-  const from = withData[0], to = withData[withData.length - 1] + 1;                   // erster bis letzter Messpunkt
-  const t = all.slice(from, to), d = Object.fromEntries(HISTORY.map(ch => [ch, r.data[ch].slice(from, to)]));
-  const multiDay = t[0].toDateString() !== t[t.length - 1].toDateString();
-  const label = x => multiDay ? x.toLocaleString("de", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })
-                              : x.toLocaleTimeString("de", { hour: "2-digit", minute: "2-digit" });
-  const mins = Math.round((t[t.length - 1] - t[0]) / 60000);
-  $("h-range").textContent = `${label(t[0])} – ${label(t[t.length - 1])} (${Math.floor(mins / 60)} h ${mins % 60} min)`;
-  const labels = t.map(label);
-  const series = [["PV", HISTORY[0], "--pv"], ["Netz", HISTORY[1], "--grid"], ["Verbrauch", HISTORY[2], "--load"], ["Wallbox", HISTORY[3], "--evcs"]];
-  const css = getComputedStyle(document.documentElement);
-  if (chart) chart.destroy();
-  chart = new Chart($("h-chart"), { type: "line",
-    data: { labels, datasets: series.map(([label, ch, c]) => ({ label, data: d[ch], borderColor: css.getPropertyValue(c),
-      backgroundColor: css.getPropertyValue(c), pointRadius: 0, borderWidth: 2, spanGaps: false })) },
-    options: { maintainAspectRatio: false, animation: false, interaction: { mode: "index", intersect: false },
-      scales: { y: { title: { display: true, text: "Leistung [W]" } }, x: { ticks: { maxTicksLimit: 12 } } } } });
+function showModeFields() {
+  const mode = document.querySelector("input[name=mode]:checked")?.value;
+  $$("[data-mode]").forEach(e => e.hidden = e.dataset.mode !== mode);
+}
+$$("input[name=mode]").forEach(r => r.onchange = showModeFields);
+showModeFields();
 
-  // Energie [Wh] = Summe Leistung × Zeitschritt
-  const energy = (ch, f = v => v) => d[ch].reduce((sum, v, i) =>
-    v == null || i === 0 ? sum : sum + f(v) * (t[i] - t[i - 1]) / 3.6e6, 0);
-  const pv = energy(HISTORY[0]), buy = energy(HISTORY[1], v => Math.max(v, 0)), sell = energy(HISTORY[1], v => Math.max(-v, 0));
-  const load = energy(HISTORY[2]);
-  $("s-pv").textContent = kWh(pv); $("s-buy").textContent = kWh(buy); $("s-sell").textContent = kWh(sell);
-  $("s-load").textContent = kWh(load); $("s-evcs").textContent = kWh(energy(HISTORY[3]));
-  $("s-aut").textContent = pct(autarky(buy, load)); $("s-self").textContent = pct(selfConsumption(sell, pv));
+for (const amps of [6, 8, 10, 13, 16]) {                       // fünf Stromstufen
+  const b = document.createElement("button");
+  b.className = "flat"; b.textContent = amps + " A";
+  b.onclick = () => document.querySelector("[data-k=current]").value = amps;
+  $("c-steps").append(b);
 }
 
-// --- Wallbox-Details direkt vom OCPP-Server (GET /wallbox, Port 8081) ---------
-// Werte, die OpenEMS nicht kennt: angebotener Strom, Frequenz, Gerät, Einstellungen, Nachrichten.
+function addWindow(w = { from: "22:00", to: "06:00", days: [0, 1, 2, 3, 4, 5, 6] }) {
+  const row = document.createElement("div");
+  row.className = "row window"; row.style.margin = "8px 0";
+  row.innerHTML = `<label>von<input type="time" class="from"></label><label>bis<input type="time" class="to"></label>` +
+    DAYS.map((d, i) => `<label class="check"><input type="checkbox" value="${i}">${d}</label>`).join("") +
+    `<button class="flat">Entfernen</button>`;
+  row.querySelector(".from").value = w.from;
+  row.querySelector(".to").value = w.to;
+  row.querySelectorAll("[type=checkbox]").forEach(c => c.checked = w.days.includes(Number(c.value)));
+  row.querySelector("button").onclick = () => row.remove();
+  $("c-windows").append(row);
+}
+$("c-add").onclick = () => addWindow();
+
+function fillForm(s) {
+  $$("[data-k]").forEach(e => e.type === "checkbox" ? e.checked = s[e.dataset.k] : e.value = s[e.dataset.k]);
+  document.querySelector(`input[name=mode][value=${s.mode}]`).checked = true;
+  $("c-windows").innerHTML = "";
+  s.windows.forEach(addWindow);
+  showModeFields();
+}
+
+function readForm() {
+  const s = { mode: document.querySelector("input[name=mode]:checked").value };
+  $$("[data-k]").forEach(e => s[e.dataset.k] = e.type === "checkbox" ? e.checked
+    : e.type === "number" || "number" in e.dataset ? Number(e.value) : e.value);
+  s.windows = [...$$(".window")].map(row => ({ from: row.querySelector(".from").value, to: row.querySelector(".to").value,
+    days: [...row.querySelectorAll("[type=checkbox]:checked")].map(c => Number(c.value)) }));
+  return s;
+}
+
+async function saveSettings(changes, msg) {
+  const w = await loadServer(`/settings?d=${encodeURIComponent(JSON.stringify(changes))}`, { method: "POST" });
+  $(msg).textContent = !w ? "⚠ OCPP-Server nicht erreichbar" : w.error ? "⚠ " + w.error : "Übernommen " + new Date().toLocaleTimeString("de");
+  return w && !w.error;
+}
+$("c-save").onclick = async () => { if (await saveSettings(readForm(), "c-msg")) fillForm(settings); };
+$("o-pause").onclick = () => settings && saveSettings({ paused: !settings.paused }, "o-msg");
+
+// ---------------------------------------------------------------------------
+// OCPP-Server: Zustand der Wallbox, Regelung, Nachrichten (alle 5 s)
+// ---------------------------------------------------------------------------
 const OCPP_STATUS = { Available: "frei", Preparing: "Auto angesteckt", Charging: "lädt", SuspendedEV: "Pause (Auto)",
   SuspendedEVSE: "Pause (Wallbox)", Finishing: "beendet", Reserved: "reserviert", Unavailable: "nicht verfügbar", Faulted: "Fehler" };
-const A = v => v == null ? "–" : Number(v).toFixed(2) + " A";
 const has = v => v != null && v !== "";
 
 // Kurzbeschreibung der Einstellungen (OCPP 1.6; „Fronius“ = herstellerspezifisch, Bedeutung aus Name/Wert abgeleitet)
@@ -362,66 +519,129 @@ const CONFIG_INFO = {
   UnlockConnectorOnEVSideDisconnect: "Kabel entriegeln, wenn es am Auto abgezogen wird",
   WebSocketPingInterval: "Abstand der Websocket-Pings in s",
 };
-const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 
-const serverUrl = path => `http://${$("host").value.split(":")[0]}:8081${path}`;
+const solarShare = s => s && s.solar_wh + s.grid_wh > 0 ? s.solar_wh / (s.solar_wh + s.grid_wh) * 100 : null;
 
-// Ladestrom begrenzen: Server schickt SetChargingProfile (TxDefaultProfile, A). Manuell hat Vorrang vor OpenEMS.
-const setLimit = a => loadWallbox(`/limit?a=${a}`, { method: "POST" });
-let sliderMoved = false;                       // Regler verschoben, aber noch nicht übernommen
-$("w-set").oninput = () => { sliderMoved = true; $("w-setval").textContent = $("w-set").value + " A (noch nicht übernommen)"; };
-$("w-setbtn").onclick = () => { sliderMoved = false; setLimit($("w-set").value); };   // senden erst mit „Übernehmen“
-document.querySelectorAll?.("button[data-a]").forEach(b => b.onclick = () => setLimit(b.dataset.a));
-
-function showControl(w) {
-  const time = t => new Date(t).toLocaleTimeString("de"), p = w.last_profile;
-  const target = w.manual_limit ?? w.limit_from_openems;
-  let text = "Modus: " + (w.manual_limit == null
-    ? `Automatik (OpenEMS: ${w.limit_from_openems == null ? "noch keine Vorgabe" : A(w.limit_from_openems)})`
-    : `manuell ${A(w.manual_limit)}`);
-  if (p.limit != null) text += ` · zuletzt gesendet ${A(p.limit)} um ${time(p.time)}, Antwort: ${p.status}`;
-  if (target != null && p.status === "Accepted")      // bestätigt, wenn die Box den Strom auch anbietet
-    text += Number(w.state.offered) === target ? ` · ✓ Box bietet ${A(target)} an` : " · warte auf nächsten Messwert der Box (bis 60 s)";
-  if (w.error) text += " · ⚠ " + w.error;
-  $("w-ctrl").textContent = text;
-  if (w.manual_limit >= 6 && !sliderMoved) {                           // Regler zeigt das gesetzte Limit
-    $("w-set").value = w.manual_limit; $("w-setval").textContent = w.manual_limit + " A";
-  }
-}
-
-async function loadWallbox(path = "/wallbox", options) {
+async function loadServer(path = "/wallbox", options) {
   let w;
-  try { w = await (await fetch(serverUrl(path), options)).json(); }
-  catch { $("w-dot").className = "dot"; $("w-conn").textContent = "OCPP-Server nicht erreichbar"; return; }
-  showControl(w);
-  const s = w.state, last = w.recent.find(r => r.charge_point_id !== "openems");
+  try { w = await (await fetch(`http://${NET.server}${path}`, options)).json(); }
+  catch {
+    $("s-dot").className = $("w-dot").className = "dot";
+    $("w-conn").textContent = $("o-reason").textContent = "OCPP-Server nicht erreichbar";
+    return null;
+  }
+  const s = w.state, session = w.session, last = w.recent.find(r => !["openems", "web"].includes(r.charge_point_id));
   const age = last ? (Date.now() - new Date(last.timestamp)) / 1000 : Infinity;
   const online = w.connected.length > 0 && age < 90;
-  $("w-dot").className = online ? "dot on" : "dot";
-  $("w-conn").textContent = w.connected.length ? `verbunden (${w.connected.join(", ")}), letzte Nachricht vor ${Math.round(age)} s` : "keine Wallbox verbunden";
-  const i = w.info;
-  $("w-dev").textContent = i.vendor ? `${i.vendor} ${i.model} · Seriennr. ${i.charge_point_serial_number ?? "–"} · Firmware ${i.firmware_version ?? "–"}` : "";
-  $("w-status").textContent = OCPP_STATUS[s.status] ?? s.status;
-  $("w-limit").textContent = w.limit_from_openems == null ? "keine" : A(w.limit_from_openems);
-  $("w-offered").textContent = `${A(s.offered)} · ${W(s.power_offered)}`;
-  $("w-freq").textContent = s.frequency == null ? "–" : s.frequency.toFixed(2) + " Hz";
-  $("w-energy").textContent = kWh(s.energy);
-  s.current.forEach((v, n) => $(`w-i${n + 1}`).textContent = A(v));
-  s.power.forEach((v, n) => $(`w-p${n + 1}`).textContent = W(Math.max(v, 0)));   // kleine negative Werte = Messrauschen
-  $("w-psum").textContent = W(Math.max(s.power_sum, 0));
+  settings = w.settings;
+  if (!formFilled) { fillForm(settings); formFilled = true; }
 
+  $("s-dot").className = "dot on";
+  $("w-dot").className = online ? "dot on" : "dot";
+  $("o-status").textContent = w.connected.length ? OCPP_STATUS[s.status] ?? s.status : "nicht verbunden";
+  $("o-power").textContent = W(Math.max(s.power_sum, 0));
+  $("o-time").textContent = session ? duration(Date.now() - new Date(session.start)) : "–";
+  $("o-energy").textContent = session ? kWh(session.energy_wh) : "–";
+  const share = solarShare(session);
+  $("o-solar").textContent = share == null ? "–" : `${pct(share)} · ${kWh(session.energy_wh * share / 100)}`;
+  $("o-mode").textContent = MODES[settings.mode];
+  $("o-reason").textContent = w.reason + (w.openems_ok ? "" : " · ⚠ Server hat keine Daten von OpenEMS");
+  $("o-pause").textContent = settings.paused ? "Start (Pause aufheben)" : "Pause";
+
+  s.current.forEach((i, n) => {
+    $(`p-i${n + 1}`).textContent = A(i);
+    $(`p-p${n + 1}`).textContent = W(Math.max(s.power[n], 0));       // kleine negative Werte = Messrauschen
+    $(`p-u${n + 1}`).textContent = i > 1 ? Math.round(s.power[n] / i) + " V" : "–";
+  });
+  $("p-psum").textContent = W(Math.max(s.power_sum, 0));
+  $("p-offered").textContent = `${A(s.offered)} · ${W(s.power_offered)}`;
+  $("p-target").textContent = A(w.target);
+  $("p-freq").textContent = s.frequency == null ? "–" : s.frequency.toFixed(2) + " Hz";
+
+  const i = w.info, p = w.last_profile;
+  $("w-conn").textContent = w.connected.length ? `verbunden (${w.connected.join(", ")}), letzte Nachricht vor ${Math.round(age)} s` : "keine Wallbox verbunden";
+  $("w-dev").textContent = i.vendor ? `${i.vendor} ${i.model} · Seriennr. ${i.charge_point_serial_number ?? "–"} · Firmware ${i.firmware_version ?? "–"}` : "";
+  $("w-ctrl").textContent = p.limit == null ? "Noch kein Ladeprofil gesendet."
+    : `Zuletzt gesendet: ${A(p.limit)} um ${new Date(p.time).toLocaleTimeString("de")}, Antwort: ${p.status}. ` +
+      `Vorgabe von OpenEMS: ${w.limit_from_openems == null ? "keine" : A(w.limit_from_openems)}`;
+  $("w-energy").textContent = kWh(s.energy);
   $("w-config").innerHTML = w.config.map(k =>
     `<tr><td>${esc(k.key)}<div class="desc">${esc(CONFIG_INFO[k.key] ?? "")}</div></td>` +
     `<td>${esc(String(k.value ?? "").replaceAll(",", ", "))}</td><td>${k.readonly ? "nein" : "ja"}</td></tr>`).join("");
   $("w-log").innerHTML = w.recent.filter(r => !["MeterValues", "GetConfiguration"].includes(r.message_type)).slice(0, 40).map(r =>
-    `<tr><td class="num">${new Date(r.timestamp).toLocaleTimeString("de")}</td><td>${esc(r.message_type)}${has(r.connector_id) ? " #" + r.connector_id : ""}</td>` +
+    `<tr><td>${new Date(r.timestamp).toLocaleTimeString("de")}</td><td>${esc(r.message_type)}${has(r.connector_id) ? " #" + esc(r.connector_id) : ""}</td>` +
     `<td>${esc(OCPP_STATUS[r.status] ?? r.status)}</td><td>${esc(has(r.meter_value) ? r.meter_value
       : String(r.raw_payload ?? "").startsWith("{") ? (r.error_code && r.error_code !== "NoError" ? r.error_code : "") : r.raw_payload)}</td></tr>`).join("");
+  return w;
 }
-setInterval(loadWallbox, 5000);
-loadWallbox();
 
-$("connect").onclick = connect;
+// ---------------------------------------------------------------------------
+// Verlauf und Ladevorgänge (vom OCPP-Server gespeichert)
+// ---------------------------------------------------------------------------
+const css = name => getComputedStyle(document.documentElement).getPropertyValue(name);
+const VIEWS = {
+  power:   ["Leistung [W]", [["PV", r => r.pv, "--pv"], ["Ladeleistung", r => r.car, "--evcs"],
+            ["Sollwert", (r, volts) => r.target == null ? null : r.target * volts, "--load"]]],
+  current: ["Strom [A]", [["L1", r => r.i[0], "--evcs"], ["L2", r => r.i[1], "--pv"], ["L3", r => r.i[2], "--grid"],
+            ["angeboten", r => r.offered, "--load"], ["Sollwert", r => r.target, "--bad"]]],
+  phase:   ["Leistung [W]", [["L1", r => r.p[0], "--evcs"], ["L2", r => r.p[1], "--pv"], ["L3", r => r.p[2], "--grid"],
+            ["Summe", r => r.car, "--load"]]],
+  freq:    ["Frequenz [Hz]", [["Netzfrequenz", r => r.f, "--load"]]],
+};
+let chart, sessions = [];
+
+async function loadHistory() {
+  let rows, data;
+  try {
+    rows = await (await fetch(`http://${NET.server}/history?min=${$("h-span").value}`)).json();
+    data = await (await fetch(`http://${NET.server}/sessions`)).json();
+  } catch { $("h-range").textContent = "OCPP-Server nicht erreichbar"; return; }
+  sessions = data.current ? [...data.sessions, data.current] : data.sessions;
+  showSessions();
+
+  $("h-range").textContent = rows.length ? `${dateTime(rows[0].t)} – ${dateTime(rows[rows.length - 1].t)}` : "keine Daten im Zeitraum";
+  const volts = 230 * (settings?.phases ?? 1);
+  const [unit, series] = VIEWS[$("h-view").value];
+  if (window.Chart) {
+    chart?.destroy();
+    chart = new Chart($("h-chart"), { type: "line",
+      data: { labels: rows.map(r => dateTime(r.t)), datasets: series.map(([label, value, color]) => ({ label,
+        data: rows.map(r => value(r, volts)), borderColor: css(color), backgroundColor: css(color), pointRadius: 0, borderWidth: 2 })) },
+      options: { maintainAspectRatio: false, animation: false, interaction: { mode: "index", intersect: false },
+        scales: { y: { title: { display: true, text: unit } }, x: { ticks: { maxTicksLimit: 8 } } } } });
+  } else $("h-range").textContent = "Diagramm braucht Internet (Chart.js)";
+
+  // Energie [Wh] = Leistung × Zeitschritt; Lücken (Server aus) nicht mitzählen
+  const dt = rows.map((r, i) => i ? new Date(r.t) - new Date(rows[i - 1].t) : 0);
+  const typical = [...dt].sort((a, b) => a - b)[Math.floor(dt.length / 2)] || 0;
+  const energy = value => rows.reduce((sum, r, i) => dt[i] > 3 * typical ? sum : sum + (value(r) ?? 0) * dt[i] / 3.6e6, 0);
+  $("s-pv").textContent = kWh(energy(r => r.pv));
+  $("s-buy").textContent = kWh(energy(r => Math.max(r.grid ?? 0, 0)));
+  $("s-sell").textContent = kWh(energy(r => Math.max(-(r.grid ?? 0), 0)));
+  $("s-car").textContent = kWh(energy(r => r.car));
+}
+
+function showSessions() {
+  const day = t => new Date(t).toLocaleDateString("sv");                    // YYYY-MM-DD in Ortszeit
+  const list = sessions.filter(s => (!$("l-from").value || day(s.start) >= $("l-from").value)
+    && (!$("l-to").value || day(s.start) <= $("l-to").value)).reverse();
+  const total = list.reduce((sum, s) => sum + s.energy_wh, 0);
+  $("l-sum").textContent = `${list.length} Ladevorgänge, gesamt ${kWh(total)}`;
+  $("l-rows").innerHTML = list.map(s => {
+    const share = solarShare(s), solar = share == null ? null : s.energy_wh * share / 100;
+    return `<tr><td>${dateTime(s.start)}</td><td>${s.end ? dateTime(s.end) : "läuft"}</td>` +
+      `<td>${duration((s.end ? new Date(s.end) : Date.now()) - new Date(s.start))}</td><td>${kWh(s.energy_wh)}</td>` +
+      `<td>${solar == null ? "–" : `${kWh(solar)} (${pct(share)})`}</td><td>${solar == null ? "–" : kWh(s.energy_wh - solar)}</td>` +
+      `<td>${W(s.max_w)}</td></tr>`;
+  }).join("");
+}
+$("h-view").onchange = $("h-span").onchange = loadHistory;
+$("l-from").onchange = $("l-to").onchange = showSessions;
+
+setInterval(loadServer, 5000);
+setInterval(() => !$("history").hidden && loadHistory(), 30000);
+loadServer();
+showLive();
 connect();
 </script>
 </body>

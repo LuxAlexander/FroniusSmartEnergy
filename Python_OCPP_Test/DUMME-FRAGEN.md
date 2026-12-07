@@ -56,7 +56,7 @@ Die Wallbox ist gemessen und zeigt nur das, was ins Auto geht. Der Verbrauch ist
 ## Weboberfläche und Code
 
 **Wann kommt die Weboberfläche, und wie aufwändig ist eine eigene?**
-Sie ist fertig: `web/index.html`, eine Datei. Die Daten kommen per Websocket von OpenEMS (Port 8075). Werte, die nur über OCPP ankommen, liefert der Server über `/wallbox` (Port 8081).
+Sie ist da: `web/index.html`, eine Datei. Live-Energiefluss kommt per Websocket von OpenEMS (Port 8075). Lademodi, Verlauf, Ladevorgänge und OCPP-Details liefert der Server (Port 8081).
 
-**Wie funktioniert `handle_manual_limit()`?**
-Sie liest den Wert aus `/limit?a=…` und prüft ihn: 0 oder 6–16 A. Dann merkt sie ihn sich als `MANUAL_LIMIT`, das Vorrang vor OpenEMS hat, und schickt ihn per `SetChargingProfile` an die Wallbox. `a=auto` gibt die Steuerung an OpenEMS zurück.
+**Wer bestimmt den Ladestrom?**
+`regler.py` im OCPP-Server. Alle 5 s liest die Funktion `decide()` Einstellungen, PV- und Netzwerte und liefert einen Strom in Ampere (0 = Pause). Hat er sich geändert, schickt `OCPP.py` ihn per `SetChargingProfile` an die Wallbox. Der OpenEMS-Controller wirkt nur im Lademodus „OpenEMS“.
