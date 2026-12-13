@@ -483,3 +483,6 @@ Desktop.ini
 *.nav
 *.snm
 *.vrb
+
+# Chatprotokolle (enthalten Netzwerkadressen) nicht veröffentlichen
+saved_chats/

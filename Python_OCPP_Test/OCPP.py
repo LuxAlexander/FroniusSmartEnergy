@@ -23,6 +23,7 @@ import csv
 import json
 import logging
 import os
+import time
 from collections import deque
 from datetime import datetime, timezone
 from urllib.parse import parse_qs, urlsplit, unquote
@@ -34,6 +35,7 @@ from ocpp.v16 import call, call_result
 from ocpp.v16.enums import (Action, AuthorizationStatus, ChargingProfileKindType,
                             ChargingProfilePurposeType, ChargingRateUnitType, RegistrationStatus)
 
+from charging_sessions import SessionStore, timestamp_seconds
 from regler import DATA_DIR, Regler
 
 logging.basicConfig(level=logging.INFO)
@@ -50,6 +52,10 @@ CONTROL_INTERVAL = 5     # s zwischen zwei Regelschritten
 # Jeder Serverstart schreibt in eine eigene Datei, z.B. logs/wattpilot_daten_20261119_101500.csv
 LOG_DIR = DATA_DIR
 CSV_FILE = os.path.join(LOG_DIR, f"wattpilot_daten_{datetime.now():%Y%m%d_%H%M%S}.csv")
+
+SESSION_DB = os.path.join(LOG_DIR, "charging_sessions.sqlite3")
+SESSIONS = None                # SessionStore, wird in main() geöffnet
+LIVE_TRANSACTION = None        # (Charge Point, Transaktion) der laufenden Ladung
 
 CSV_FIELDS = [
     "timestamp",
@@ -196,11 +202,23 @@ async def handle_goe_command(path):
     LAST_LIMIT = limit
 
 
+def live_session():
+    """Die laufende Ladung der verbundenen Wallbox oder None."""
+    if LIVE_TRANSACTION is not None and LIVE_TRANSACTION[0] in CHARGE_POINTS:
+        return SESSIONS.get(LIVE_TRANSACTION[1])
+    return None
+
+
 async def control_loop():
     """Regelschritt ausführen und ein geändertes Limit an die Wallbox senden."""
     while True:
         try:
-            target = REG.tick(datetime.now(), STATE, LAST_LIMIT)
+            session = live_session()
+            while REG.log:                       # Meldungen mitloggen (Server-Fenster und CSV)
+                text = REG.log.pop(0)
+                logger.warning("Meldung: %s", text)
+                await log_row(charge_point_id="server", message_type="Meldung", raw_payload=text)
+            target = REG.tick(datetime.now(), STATE, LAST_LIMIT, (session.get("delivered_wh") or 0) if session else None)
             ready = any(getattr(cp, "booted", False) for cp in CHARGE_POINTS.values())
             if target is not None and ready:
                 sent = LAST_PROFILE.get("time")
@@ -220,17 +238,26 @@ def web_data(path):
     if url.path == "/history":
         return REG.history(int(query.get("min", ["60"])[0]))
     if url.path == "/sessions":
-        return {"sessions": REG.sessions, "current": REG.session}
+        return {"sessions": SESSIONS.recent()}
+    if url.path == "/dismiss":                 # Meldung weggeklickt
+        REG.dismiss(query.get("id", [""])[0])
     error = None
     if url.path == "/settings" and "d" in query:
         try:
-            error = REG.update_settings(json.loads(query["d"][0]))
+            old = dict(REG.settings)
+            changes = json.loads(query["d"][0])
+            error = REG.update_settings(changes)
+            changed = ", ".join(f"{k}={v}" for k, v in REG.settings.items() if old.get(k) != v)
+            if error:
+                REG.log.append(f"Einstellungen abgelehnt: {error}")
+            elif changed:
+                REG.log.append(f"Einstellungen übernommen: {changed}")
         except (ValueError, AttributeError):
             error = "Ungültige Eingabe"
     return {"connected": list(CHARGE_POINTS), "state": STATE, "info": INFO, "config": CONFIG,
             "recent": list(RECENT), "limit_from_openems": LAST_LIMIT, "last_profile": LAST_PROFILE,
-            "settings": REG.settings, "target": REG.target, "reason": REG.reason, "session": REG.session,
-            "openems_ok": REG.ems_ok(datetime.now()), "error": error}
+            "settings": REG.settings, "target": REG.target, "reason": REG.reason, "session": live_session(),
+            "openems_ok": REG.ems_ok(datetime.now()), "message": REG.current_message(), "error": error}
 
 
 async def goe_http(reader, writer):
@@ -241,7 +268,7 @@ async def goe_http(reader, writer):
     path = request[1] if len(request) > 1 else "/"
     if path.startswith("/mqtt"):
         await handle_goe_command(unquote(path))
-    if path.startswith(("/wallbox", "/settings", "/history", "/sessions")):
+    if path.startswith(("/wallbox", "/settings", "/history", "/sessions", "/dismiss")):
         data = web_data(path)
     else:
         data = goe_status()
@@ -255,6 +282,22 @@ async def goe_http(reader, writer):
 class WattpilotChargePoint(CP):
     """Repräsentiert die verbundene Wattpilot Flex und verarbeitet alle
     OCPP-1.6-Nachrichten, die sie an das Central System schickt."""
+
+    clock_ahead = 0                      # s, um die die Uhr der Wallbox vorgeht
+
+    def box_time(self, timestamp):
+        """Zeitstempel der Wallbox, korrigiert, falls ihre Uhr vorgeht. Aus der Zukunft kann nichts kommen."""
+        try:
+            seconds = timestamp_seconds(timestamp)
+        except (AttributeError, TypeError, ValueError, OverflowError):
+            return timestamp
+        ahead = round(seconds - time.time())
+        if ahead > max(5, self.clock_ahead + 5):
+            self.clock_ahead = ahead
+            logger.warning("Uhr der Wallbox '%s' geht %d s vor, Zeiten werden korrigiert", self.id, ahead)
+        if not self.clock_ahead:
+            return timestamp
+        return datetime.fromtimestamp(seconds - self.clock_ahead, timezone.utc).isoformat()
 
     # --- Grundlegende Anmeldung ------------------------------------------------
     @on(Action.boot_notification)
@@ -331,6 +374,7 @@ class WattpilotChargePoint(CP):
         logger.info("StatusNotification: connector=%s status=%s error=%s", connector_id, status, error_code)
         if connector_id == 1:
             STATE["status"] = status
+        self.box_time(kwargs.get("timestamp"))      # früh erkennen, ob die Uhr vorgeht
         await log_row(
             charge_point_id=self.id,
             message_type="StatusNotification",
@@ -353,9 +397,12 @@ class WattpilotChargePoint(CP):
 
     @on(Action.start_transaction)
     async def on_start_transaction(self, connector_id, id_tag, meter_start, timestamp, **kwargs):
-        transaction_id = int(datetime.now().timestamp())  # simple eindeutige ID
-        STATE["meter_start"] = STATE["energy"] = float(meter_start)
-        REG.session_start(transaction_id, meter_start, id_tag)
+        global LIVE_TRANSACTION
+        transaction_id, created = SESSIONS.start(self.id, connector_id, self.box_time(timestamp), meter_start)
+        if created:                      # wiederholte Meldungen ändern nichts
+            LIVE_TRANSACTION = (self.id, transaction_id)
+            STATE["meter_start"] = STATE["energy"] = float(meter_start)
+            REG.session_started()
         await log_row(
             charge_point_id=self.id,
             message_type="StartTransaction",
@@ -371,9 +418,14 @@ class WattpilotChargePoint(CP):
 
     @on(Action.stop_transaction)
     async def on_stop_transaction(self, meter_stop, timestamp, transaction_id, **kwargs):
-        # Nach dem Ende kommen keine MeterValues mehr -> Ist-Werte auf 0 setzen
-        STATE.update(energy=float(meter_stop), power_sum=0.0, current=[0.0] * 3, power=[0.0] * 3)
-        REG.session_stop(meter_stop)
+        global LIVE_TRANSACTION
+        # Wiederholte oder verspätete Stopps dürfen eine neuere Ladung nicht zurücksetzen.
+        if SESSIONS.stop(self.id, transaction_id, self.box_time(timestamp), meter_stop) \
+                and LIVE_TRANSACTION in (None, (self.id, transaction_id)):
+            # Nach dem Ende kommen keine MeterValues mehr -> Ist-Werte auf 0 setzen
+            STATE.update(energy=float(meter_stop), power_sum=0.0, current=[0.0] * 3, power=[0.0] * 3)
+            LIVE_TRANSACTION = None
+            REG.session_ended((SESSIONS.get(transaction_id) or {}).get("delivered_wh"))
         await log_row(
             charge_point_id=self.id,
             message_type="StopTransaction",
@@ -385,9 +437,24 @@ class WattpilotChargePoint(CP):
     # --- Messwerte (Leistung, Energie, Spannung, Strom, ...) ----------------
     @on(Action.meter_values)
     async def on_meter_values(self, connector_id, meter_value, transaction_id=None, **kwargs):
+        global LIVE_TRANSACTION
+        if transaction_id is not None and LIVE_TRANSACTION != (self.id, transaction_id):
+            meter_start = SESSIONS.resume(self.id, transaction_id)      # z.B. nach Server-Neustart
+            if meter_start is not None:
+                LIVE_TRANSACTION = (self.id, transaction_id)
+                STATE["meter_start"] = float(meter_start)
         for mv in meter_value:
             ts = mv.get("timestamp", "")
-            for sample in mv.get("sampled_value", []):
+            samples = mv.get("sampled_value", [])
+            if transaction_id is not None:
+                try:
+                    sampled_at = timestamp_seconds(self.box_time(ts))
+                except (ValueError, OverflowError):
+                    logger.warning("Ungültiger MeterValues-Zeitstempel von '%s'", self.id)
+                else:
+                    SESSIONS.add_sample(self.id, connector_id, transaction_id, sampled_at,
+                                        samples, REG.solar_at(sampled_at))
+            for sample in samples:
                 update_state(sample)
                 await log_row(
                     charge_point_id=self.id,
@@ -430,10 +497,13 @@ async def on_connect(websocket):
     except websockets.exceptions.ConnectionClosed:
         logger.info("Verbindung zu '%s' getrennt", charge_point_id)
     finally:
-        CHARGE_POINTS.pop(charge_point_id, None)
+        if CHARGE_POINTS.get(charge_point_id) is cp:     # nicht die neue Verbindung entfernen
+            CHARGE_POINTS.pop(charge_point_id)
+            SESSIONS.interrupt(charge_point_id)
 
 
 async def main():
+    global SESSIONS
     _ensure_csv_header()
     logger.info("Starte OCPP-Server auf %s:%s ...", HOST, PORT)
     logger.info("CSV-Datei: %s", CSV_FILE)
@@ -444,13 +514,14 @@ async def main():
 
     logger.info("go-e-Schnittstelle für OpenEMS: http://<IP-dieses-Rechners>:%s/status", GOE_PORT)
 
-    async with websockets.serve(
-        on_connect,
-        HOST,
-        PORT,
-        subprotocols=["ocpp1.6"],
-    ), await asyncio.start_server(goe_http, HOST, GOE_PORT):
-        await asyncio.gather(REG.read_openems(), control_loop())  # läuft für immer
+    with SessionStore(SESSION_DB) as SESSIONS:
+        async with websockets.serve(
+            on_connect,
+            HOST,
+            PORT,
+            subprotocols=["ocpp1.6"],
+        ), await asyncio.start_server(goe_http, HOST, GOE_PORT):
+            await asyncio.gather(REG.read_openems(), control_loop())  # läuft für immer
 
 
 if __name__ == "__main__":

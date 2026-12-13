@@ -38,5 +38,7 @@ Wait-Port 8075 "OpenEMS" 300
 if ($Echt) { Write-Host "Kein Simulator - warte auf die echte Wattpilot (verbindet sich selbst mit Port 9000)." }
 else { Start-Window "3 Wallbox-Simulator" "python client.py ws://localhost:9000/TESTCP01 $Minuten" }
 
+# Simulation nutzt immer das lokale OpenEMS: Werte aus .env nicht verwenden
+Remove-Item (Join-Path $PSScriptRoot "web\env.js") -ErrorAction SilentlyContinue
 Start-Process (Join-Path $PSScriptRoot "web\index.html")
 Write-Host "Alles gestartet. Eigene Oberflaeche: web\index.html, OpenEMS-UI: http://localhost:4200"

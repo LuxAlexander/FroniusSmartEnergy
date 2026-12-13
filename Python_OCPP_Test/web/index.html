@@ -49,6 +49,8 @@
   button { cursor:pointer; background:var(--load); color:#fff; border-color:var(--load); }
   button.flat { background:var(--field); color:var(--text); border-color:var(--line); }
   .muted { color:var(--muted); font-size:13px; }
+  .warn { display:flex; gap:12px; align-items:center; justify-content:space-between; margin:0 0 16px; padding:10px 14px; border:2px solid var(--bad); border-radius:8px; font-weight:600; }
+  .closable { cursor:pointer; }
   .chart { position:relative; height:320px; }
   table { width:100%; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums; }
   th, td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
@@ -81,6 +83,7 @@
 </header>
 
 <main>
+<div class="warn" id="warn" role="alert" hidden><span id="warn-text"></span><button class="flat" id="warn-close" title="Meldung schließen">✕</button></div>
 <!-- ===================== Übersicht ===================== -->
 <div class="page" id="overview">
   <section>
@@ -92,6 +95,7 @@
       <div class="node grid"><div class="muted" id="f-gk">Netz</div><div class="v" id="f-grid">–</div></div>
     </div>
     <ul class="flows" id="f-list"></ul>
+    <p class="muted">Strompreis: <b id="t-price">–</b> · PV-Prognose: <b id="t-forecast">–</b></p>
     <p class="muted">Autarkie <b id="t-aut">–</b> · Eigenverbrauch <b id="t-self">–</b> · System-Zustand <b id="t-state">–</b></p>
   </section>
 
@@ -149,7 +153,14 @@
         <label>Abfahrt<input data-k="trip_departure" type="time"></label>
         <label class="check"><input data-k="trip_continue" type="checkbox">danach weiterladen</label>
       </div>
-      <p class="muted">Das Ziel zählt ab Beginn des laufenden Ladevorgangs. Vor dem spätesten Startzeitpunkt wird wie im Eco-Modus geladen.</p>
+      <div class="row" style="margin-top:12px">
+        <label style="flex:1">PV-Prognose (optional, Uhrzeit=Watt)<input data-k="trip_forecast" placeholder="08:00=300, 11:00=800, 15:00=0"></label>
+      </div>
+      <p class="muted"><b>So lädt Zielladen:</b> Gezählt wird die Energie des laufenden Ladevorgangs. Spätestens zum nötigen Zeitpunkt
+        startet das Laden mit vollem Strom, damit das Ziel bis zur Abfahrt erreicht ist. Davor wird nur bei genug PV-Überschuss geladen
+        (wie Eco); mit Prognose schon früher in der sonnigsten Zeit.</p>
+      <p class="muted"><b>danach weiterladen:</b> Ist das Ziel erreicht, geht es PV-optimiert weiter. Ist die Abfahrtszeit vorbei und das
+        Ziel noch offen, wird mit vollem Strom bis zum Ziel geladen. Ohne Haken pausiert die Wallbox in beiden Fällen.</p>
     </div>
   </section>
 
@@ -221,7 +232,7 @@
     </div>
     <p id="l-sum" class="muted"></p>
     <div class="scroll"><table>
-      <thead><tr><th>Start</th><th>Ende</th><th>Dauer</th><th>Energie</th><th>Solar</th><th>Netz</th><th>max. Leistung</th></tr></thead>
+      <thead><tr><th>Start</th><th>Ende</th><th>Dauer</th><th>Energie</th><th>Solar</th><th>Netz</th><th>ohne Zuordnung</th><th>max. Leistung</th></tr></thead>
       <tbody id="l-rows"></tbody></table></div>
   </section>
 </div>
@@ -264,9 +275,19 @@
     <p class="muted">Die Adressen merkt sich der Browser, das Passwort nicht. Der OCPP-Server hat eine eigene
       Verbindung zu OpenEMS (Umgebungsvariablen, siehe README).</p>
   </section>
+
+  <section>
+    <h2>Standort für die PV-Prognose</h2>
+    <button id="g-locate">Meinen Standort verwenden</button>
+    <p class="muted" id="g-msg"></p>
+    <p class="muted">Der Browser fragt um Erlaubnis. Der Standort (auf etwa 1 km gerundet) wird in OpenEMS gespeichert und für
+      die Wetterdaten an open-meteo.com gesendet. Dafür ist das Passwort „owner“ oder „admin“ nötig.
+      Verwende die Funktion dort, wo die PV-Anlage steht.</p>
+  </section>
 </div>
 </main>
 
+<script src="env.js"></script>  <!-- erzeugt start.ps1 aus .env; fehlt ohne anderes OpenEMS -->
 <script>
 const $ = id => document.getElementById(id);
 const $$ = sel => document.querySelectorAll(sel);
@@ -275,14 +296,26 @@ const kWh = v => v == null ? "–" : (v / 1000).toFixed(2) + " kWh";
 const A = v => v == null ? "–" : Number(v).toFixed(1) + " A";
 const pct = v => v == null ? "–" : Math.round(v) + " %";
 const dateTime = t => new Date(t).toLocaleString("de", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
-const duration = ms => `${Math.floor(ms / 3600e3)} h ${Math.floor(ms / 60e3) % 60} min`;
+const duration = ms => (ms = Math.max(0, ms), `${Math.floor(ms / 3600e3)} h ${Math.floor(ms / 60e3) % 60} min`);
 const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+// Statusmeldung: per Klick schließen, nach 2 Minuten verschwindet sie von selbst
+const timers = {};
+function showMessage(id, text) {
+  const e = $(id);
+  clearTimeout(timers[id]);
+  const close = () => { e.textContent = ""; e.classList.remove("closable"); e.onclick = null; };
+  e.textContent = text + "  ✕"; e.title = "Zum Schließen klicken";
+  e.classList.add("closable"); e.onclick = close;
+  timers[id] = setTimeout(close, 120000);
+}
 const uuid = () => crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2);
 
 // --- Verbindungseinstellungen ------------------------------------------------
 const NET = { ems: "localhost:8075", server: "localhost:8081", edge: "0", evcs: "evcs0", ctrl: "ctrlEvcs0" };
 try { Object.assign(NET, JSON.parse(localStorage.getItem("wattpilot-net"))); } catch {}
+for (const k of ["ems", "edge", "evcs"]) if (window.ENV?.[k]) NET[k] = window.ENV[k];      // .env geht vor
 for (const k in NET) $("n-" + k).value = NET[k];
+if (window.ENV?.pw) $("n-pw").value = window.ENV.pw;
 $("n-save").onclick = () => {
   for (const k in NET) NET[k] = $("n-" + k).value.trim() || NET[k];
   try { localStorage.setItem("wattpilot-net", JSON.stringify(NET)); } catch {}
@@ -347,9 +380,12 @@ function connect() {
       await rpc("authenticateWithPassword", { password: $("n-pw").value });
       setConn(true, "");
       const c = NET.ctrl, e = NET.evcs;
+      // Nicht vorhandene Prognose-Kanäle nicht abonnieren, sonst warnt OpenEMS jede Sekunde
+      const forecast = (await edgeRpc("getEdgeConfig", {})).components.predictor0 ? FORECAST_HOURS.map(forecastChannel) : [];
       await edgeRpc("subscribeChannels", { count: 0, channels: ["_sum/State", "_sum/ProductionActivePower", "_sum/GridActivePower",
         `${e}/Status`, `${e}/ActivePower`, `${c}/_PropertyEnabledCharging`, `${c}/_PropertyChargeMode`,
-        `${c}/_PropertyDefaultChargeMinPower`, `${c}/_PropertyForceChargeMinPower`, `${c}/_PropertyEnergySessionLimit`] });
+        `${c}/_PropertyDefaultChargeMinPower`, `${c}/_PropertyForceChargeMinPower`, `${c}/_PropertyEnergySessionLimit`,
+        "_sum/GridBuyPrice", ...forecast] });
     } catch { setConn(false, "Anmeldung fehlgeschlagen"); }
   };
   ws.onmessage = ev => {
@@ -366,7 +402,21 @@ function connect() {
 }
 function setConn(on, text) { $("dot").className = on ? "dot on" : "dot"; $("conn").textContent = text; }
 
+// Strompreis und PV-Prognose liefert OpenEMS nur, wenn die Bausteine eingerichtet sind und Daten haben
+const FORECAST_HOURS = [1, 3, 6, 12, 24];
+const forecastChannel = h => `predictor0/PredictorProductionLinearModelPrediction${h}hAhead`;
+
+function showMarket() {
+  const price = live["_sum/GridBuyPrice"];                         // €/MWh
+  $("t-price").textContent = price == null ? "nicht verfügbar"
+    : `${(price / 10).toFixed(1)} ct/kWh (Börsenpreis ohne Netzentgelte und Steuern)`;
+  const forecast = FORECAST_HOURS.filter(h => live[forecastChannel(h)] != null)
+    .map(h => `in ${h} h ${W(live[forecastChannel(h)])}`);
+  $("t-forecast").textContent = forecast.join(", ") || "nicht verfügbar";
+}
+
 function showLive() {
+  showMarket();
   const pv = live["_sum/ProductionActivePower"], grid = live["_sum/GridActivePower"], car = live[`${NET.evcs}/ActivePower`];
   const buy = Math.max(grid ?? 0, 0), sell = Math.max(-(grid ?? 0), 0);
   const house = grid == null ? null : Math.max(0, (pv ?? 0) + grid - (car ?? 0));
@@ -407,9 +457,36 @@ $("e-save").onclick = async () => {
       { name: "defaultChargeMinPower", value: Number($("e-min").value) },
       { name: "forceChargeMinPower", value: Number($("e-force").value) },
       { name: "energySessionLimit", value: Number($("e-limit").value) }] });
-    $("e-msg").textContent = "Übernommen " + new Date().toLocaleTimeString("de");
-  } catch (e) { $("e-msg").textContent = "Fehler: " + (e.message || JSON.stringify(e)); }
+    showMessage("e-msg", "Übernommen " + new Date().toLocaleTimeString("de"));
+  } catch (e) { showMessage("e-msg", "Fehler: " + (e.message || JSON.stringify(e))); }
 };
+
+// ---------------------------------------------------------------------------
+// Standort des Browsers -> OpenEMS: Wetterdaten und PV-Prognose
+// ---------------------------------------------------------------------------
+const LOCATION_ERRORS = { 1: "Zugriff abgelehnt. Im Browser den Standortzugriff erlauben.",
+  2: "Standort nicht ermittelbar. Sind die Windows-Standortdienste eingeschaltet?", 3: "Zeitüberschreitung beim Ermitteln." };
+
+$("g-locate").onclick = () => {
+  if (!navigator.geolocation) return showMessage("g-msg", "⚠ Dieser Browser kann den Standort nicht ermitteln");
+  $("g-msg").textContent = "Warte auf den Standort …";
+  navigator.geolocation.getCurrentPosition(pos => saveLocation(pos.coords),
+    error => showMessage("g-msg", "⚠ " + (LOCATION_ERRORS[error.code] ?? error.message)), { timeout: 15000 });
+};
+
+async function saveLocation({ latitude, longitude }) {
+  const lat = latitude.toFixed(2), lon = longitude.toFixed(2);          // für das Wetter genügt etwa 1 km
+  try {
+    await edgeRpc("updateComponentConfig", { componentId: "_meta", properties: [
+      { name: "latitude", value: lat }, { name: "longitude", value: lon }] });
+    const { components } = await edgeRpc("getEdgeConfig", {});
+    // Wetter- und Prognose-Baustein legen start.ps1 bzw. die Konfiguration an (dafür reichen die Rechte hier nicht)
+    const note = !components.weather0 ? "Der Wetter-Baustein fehlt noch: OpenEMS mit start.ps1 neu starten."
+      : !components.predictor0 ? "Für die PV-Prognose fehlt noch die PV-Messung (start.ps1 -Pv …)."
+      : "Prognosewerte erscheinen, sobald genug PV-Messdaten gesammelt sind.";
+    showMessage("g-msg", `Standort gespeichert (${lat}, ${lon}). ${note}`);
+  } catch (e) { showMessage("g-msg", "⚠ Nicht gespeichert: " + (e.message || JSON.stringify(e))); }
+}
 
 // ---------------------------------------------------------------------------
 // Laden: Einstellungen liegen im OCPP-Server (die Regelung läuft auch ohne Browser)
@@ -465,7 +542,7 @@ function readForm() {
 
 async function saveSettings(changes, msg) {
   const w = await loadServer(`/settings?d=${encodeURIComponent(JSON.stringify(changes))}`, { method: "POST" });
-  $(msg).textContent = !w ? "⚠ OCPP-Server nicht erreichbar" : w.error ? "⚠ " + w.error : "Übernommen " + new Date().toLocaleTimeString("de");
+  showMessage(msg, !w ? "⚠ OCPP-Server nicht erreichbar" : w.error ? "⚠ " + w.error : "Übernommen " + new Date().toLocaleTimeString("de"));
   return w && !w.error;
 }
 $("c-save").onclick = async () => { if (await saveSettings(readForm(), "c-msg")) fillForm(settings); };
@@ -520,7 +597,7 @@ const CONFIG_INFO = {
   WebSocketPingInterval: "Abstand der Websocket-Pings in s",
 };
 
-const solarShare = s => s && s.solar_wh + s.grid_wh > 0 ? s.solar_wh / (s.solar_wh + s.grid_wh) * 100 : null;
+const solarShare = s => s && s.pv_wh + s.grid_wh > 0 ? s.pv_wh / (s.pv_wh + s.grid_wh) * 100 : null;
 
 async function loadServer(path = "/wallbox", options) {
   let w;
@@ -530,7 +607,7 @@ async function loadServer(path = "/wallbox", options) {
     $("w-conn").textContent = $("o-reason").textContent = "OCPP-Server nicht erreichbar";
     return null;
   }
-  const s = w.state, session = w.session, last = w.recent.find(r => !["openems", "web"].includes(r.charge_point_id));
+  const s = w.state, session = w.session, last = w.recent.find(r => !["openems", "web", "server"].includes(r.charge_point_id));
   const age = last ? (Date.now() - new Date(last.timestamp)) / 1000 : Infinity;
   const online = w.connected.length > 0 && age < 90;
   settings = w.settings;
@@ -540,10 +617,15 @@ async function loadServer(path = "/wallbox", options) {
   $("w-dot").className = online ? "dot on" : "dot";
   $("o-status").textContent = w.connected.length ? OCPP_STATUS[s.status] ?? s.status : "nicht verbunden";
   $("o-power").textContent = W(Math.max(s.power_sum, 0));
-  $("o-time").textContent = session ? duration(Date.now() - new Date(session.start)) : "–";
-  $("o-energy").textContent = session ? kWh(session.energy_wh) : "–";
+  $("o-time").textContent = session ? duration(Date.now() - new Date(session.started_at)) : "–";
+  $("o-energy").textContent = session ? kWh(session.delivered_wh) : "–";
   const share = solarShare(session);
-  $("o-solar").textContent = share == null ? "–" : `${pct(share)} · ${kWh(session.energy_wh * share / 100)}`;
+  $("o-solar").textContent = share == null ? "–" : `${pct(share)} · ${kWh(session.pv_wh)}`;
+  $("warn").hidden = !w.message;                  // der Server blendet sie nach 2 Minuten aus
+  if (w.message) {
+    $("warn-text").textContent = "⚠ " + w.message.text;
+    $("warn-close").onclick = () => { $("warn").hidden = true; loadServer(`/dismiss?id=${w.message.id}`, { method: "POST" }); };
+  }
   $("o-mode").textContent = MODES[settings.mode];
   $("o-reason").textContent = w.reason + (w.openems_ok ? "" : " · ⚠ Server hat keine Daten von OpenEMS");
   $("o-pause").textContent = settings.paused ? "Start (Pause aufheben)" : "Pause";
@@ -596,7 +678,7 @@ async function loadHistory() {
     rows = await (await fetch(`http://${NET.server}/history?min=${$("h-span").value}`)).json();
     data = await (await fetch(`http://${NET.server}/sessions`)).json();
   } catch { $("h-range").textContent = "OCPP-Server nicht erreichbar"; return; }
-  sessions = data.current ? [...data.sessions, data.current] : data.sessions;
+  sessions = data.sessions;
   showSessions();
 
   $("h-range").textContent = rows.length ? `${dateTime(rows[0].t)} – ${dateTime(rows[rows.length - 1].t)}` : "keine Daten im Zeitraum";
@@ -623,16 +705,18 @@ async function loadHistory() {
 
 function showSessions() {
   const day = t => new Date(t).toLocaleDateString("sv");                    // YYYY-MM-DD in Ortszeit
-  const list = sessions.filter(s => (!$("l-from").value || day(s.start) >= $("l-from").value)
-    && (!$("l-to").value || day(s.start) <= $("l-to").value)).reverse();
-  const total = list.reduce((sum, s) => sum + s.energy_wh, 0);
+  const list = sessions.filter(s => (!$("l-from").value || day(s.started_at) >= $("l-from").value)
+    && (!$("l-to").value || day(s.started_at) <= $("l-to").value));
+  const total = list.reduce((sum, s) => sum + (s.delivered_wh ?? 0), 0);
   $("l-sum").textContent = `${list.length} Ladevorgänge, gesamt ${kWh(total)}`;
   $("l-rows").innerHTML = list.map(s => {
-    const share = solarShare(s), solar = share == null ? null : s.energy_wh * share / 100;
-    return `<tr><td>${dateTime(s.start)}</td><td>${s.end ? dateTime(s.end) : "läuft"}</td>` +
-      `<td>${duration((s.end ? new Date(s.end) : Date.now()) - new Date(s.start))}</td><td>${kWh(s.energy_wh)}</td>` +
-      `<td>${solar == null ? "–" : `${kWh(solar)} (${pct(share)})`}</td><td>${solar == null ? "–" : kWh(s.energy_wh - solar)}</td>` +
-      `<td>${W(s.max_w)}</td></tr>`;
+    const share = solarShare(s), active = s.status === "active";
+    const ms = active ? Date.now() - new Date(s.started_at) : s.duration_seconds == null ? null : s.duration_seconds * 1000;
+    return `<tr><td>${dateTime(s.started_at)}</td>` +
+      `<td>${s.ended_at ? dateTime(s.ended_at) : active ? "läuft" : "unterbrochen"}</td>` +
+      `<td>${ms == null ? "–" : duration(ms)}</td><td>${kWh(s.delivered_wh)}</td>` +
+      `<td>${share == null ? "–" : `${kWh(s.pv_wh)} (${pct(share)})`}</td><td>${kWh(s.grid_wh)}</td>` +
+      `<td>${kWh(s.unattributed_wh)}</td><td>${W(s.max_w)}</td></tr>`;
   }).join("");
 }
 $("h-view").onchange = $("h-span").onchange = loadHistory;

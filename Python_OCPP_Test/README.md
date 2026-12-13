@@ -7,7 +7,8 @@ client.py ──OCPP 1.6──► OCPP.py ──HTTP (go-e-Format)──► Open
 
 - `client.py` simuliert die Fronius Wattpilot Flex (später ersetzt durch die echte Box).
 - `OCPP.py` ist der OCPP-Server. Er schreibt alles in `logs/`, gibt den Zustand an OpenEMS weiter und schickt den Ladestrom als `SetChargingProfile` an die Wallbox.
-- `regler.py` bestimmt den Ladestrom (Lademodi, Zeitplan, Fallback) und speichert Verlauf und Ladevorgänge. PV und Netz liest er aus OpenEMS.
+- `regler.py` bestimmt den Ladestrom (Lademodi, Zeitplan, Fallback) und speichert den Verlauf. PV und Netz liest er aus OpenEMS.
+- `charging_sessions.py` speichert die Ladevorgänge in `logs/charging_sessions.sqlite3` (aus dem Branch `feature/charging-sessions`).
 - In der Simulation ist die PV fest 500 W, der Netzbezug wird als Wallbox − PV berechnet.
 
 ## Voraussetzungen
@@ -56,12 +57,18 @@ Beim ersten Start lädt `openems/start.ps1` OpenEMS (`openems-edge.jar`) und die
 
 Die eigene Weboberfläche (Schritt 4) braucht keinen eigenen Server: `web\index.html` einfach im Browser öffnen. Sie verbindet sich mit OpenEMS (`localhost:8075`, Passwort `owner`) und mit dem OCPP-Server (`localhost:8081`). Beide Adressen sind im Reiter „Verbindung“ änderbar. Für die Diagramme braucht der Browser Internet (Chart.js wird nachgeladen).
 
+## Strompreis und PV-Prognose (aus OpenEMS)
+
+Beides wird nur angezeigt (Reiter „Übersicht“), die Regelung ändert sich dadurch nicht. Fehlt ein Wert, steht dort „nicht verfügbar“.
+
+- **Strompreis:** OpenEMS holt den stündlichen Börsenpreis von aWATTar Österreich (`TimeOfUseTariff.Awattar`). Braucht Internet.
+- **PV-Prognose:** In der Weboberfläche unter „Verbindung“ → „Meinen Standort verwenden“ klicken und den Zugriff erlauben (Passwort `owner`). Die auf etwa 1 km gerundeten Koordinaten gehen an Open-Meteo. Die Prognose braucht eine PV-Messung; Werte erscheinen erst, wenn OpenEMS genug Messdaten zum Trainieren gesammelt hat.
+
 ## Anderes OpenEMS anbinden (noch nicht getestet)
 
 1. Im anderen OpenEMS die Komponente `Evcs.Goe.ChargerHome` anlegen, `ip` = `<IP des Rechners mit OCPP.py>:8081`. Port 8081 in der Firewall freigeben.
-2. `.\start.ps1 -OpenEms <IP>:8075` startet Server und Oberfläche ohne lokales OpenEMS.
-3. In der Oberfläche unter „Verbindung“ Adresse, Edge-ID und Komponenten-IDs eintragen.
-4. Weichen Passwort oder IDs ab, vor dem Start setzen: `$env:OPENEMS_PASSWORD`, `$env:OPENEMS_EDGE`, `$env:OPENEMS_EVCS`.
+2. In `.env` (Vorlage `.env.example`) `OPENEMS_IP`, `OPENEMS_PORT` und `OPENEMS_PASSWORD` eintragen, bei abweichenden IDs auch `OPENEMS_EVCS` und `OPENEMS_EDGE`.
+3. `.\start.ps1` starten. Server und Oberfläche verwenden die Werte aus `.env`, das lokale OpenEMS startet nicht. Ist `OPENEMS_IP` leer, läuft alles lokal. `start_all.ps1` (Simulation) ignoriert die Datei.
 
 Gedacht für den direkten Zugriff auf eine OpenEMS Edge, nicht über ein OpenEMS Backend. Der OCPP-Server hat keine Anmeldung: Wer ihn im Netz erreicht, kann die Ladeeinstellungen ändern.
 
@@ -101,12 +108,28 @@ In jedem Fenster `Strg+C`. Der Client sendet dabei noch `StopTransaction`.
 | PV-optimiert (Standard) | mindestens 6 A, mehr sobald die PV reicht |
 | Sofortladen | fester Strom |
 | Eco | nur bei PV-Überschuss über der Startschwelle. Die Voreinstellung 1400 W liegt über den 800 W der Anlage; zum Testen senken |
-| Zielladen | spätestens so früh mit Maximalstrom, dass das Ziel bis zur Abfahrt erreicht ist, davor wie Eco |
+| Zielladen | spätestens so früh mit Maximalstrom, dass das Ziel bis zur Abfahrt erreicht ist, davor wie Eco. Mit PV-Prognose lädt es schon früher, sobald später nicht mehr genug sonnigere Zeit bleibt |
 | OpenEMS | Vorgabe des OpenEMS-Controllers |
 
 Pause und Zeitplan gelten in allen Modi. Kommen 60 s lang keine Daten von OpenEMS, gilt der Fallback-Strom (nicht bei Sofortladen). Fällt der OCPP-Server selbst aus, behält die Wallbox voraussichtlich das letzte Profil (an der echten Box noch zu prüfen).
 
 Noch nicht umgesetzt: Preisgrenze im Eco-Modus (braucht eine Preis-API) und Phasenumschaltung (mit einphasigem Fahrzeug nicht testbar).
+
+Mit „danach weiterladen“ wird nach verpasster Abfahrtszeit voll bis zum Ziel geladen, sonst pausiert die Wallbox. Meldungen lassen sich wegklicken, verschwinden nach 2 Minuten und stehen als `Meldung` im CSV-Log. Dort landen auch alle Änderungen an der OpenEMS-Konfiguration (`OpenEMS geändert: …`), egal ob aus der eigenen Oberfläche, der OpenEMS-UI oder der Konfigurationsseite. Änderungen, während der OCPP-Server nicht läuft, werden nicht erfasst. Geht die Uhr der Wallbox vor, korrigiert der Server die Zeiten.
+
+Eine rote Meldung erscheint, wenn das Ladeziel nicht mehr erreichbar ist, bei der Abfahrt nicht erreicht war oder der Ladevorgang vorher endet. Die PV-Prognose wird von Hand eingegeben (`Uhrzeit=Watt`, gilt jeden Tag bis zum nächsten Eintrag).
+
+## Ladevorgänge
+
+Ein laufender Ladevorgang wird nach einem Neustart des Servers mit dem nächsten Messwert fortgesetzt. Wiederholte oder verspätete Start- und Stopp-Meldungen ändern nichts. Die Aufteilung in PV und Netz ist eine Schätzung zwischen zwei Messpunkten; Energie ohne passenden PV- und Messwert (innerhalb von 5 s) steht unter „ohne Zuordnung“.
+
+## Tests
+
+```powershell
+python -m unittest discover -v
+```
+
+Die Tests brauchen keine laufenden Server und schreiben nicht in `logs/`.
 
 ## Zeitverhalten
 
