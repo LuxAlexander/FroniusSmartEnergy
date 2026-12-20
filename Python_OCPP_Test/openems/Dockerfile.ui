@@ -1,0 +1,16 @@
+FROM nginx:alpine
+
+ARG OPENEMS_VERSION=2026.11.0
+
+RUN apk add --no-cache curl tar xz \
+    && curl -fsSL "https://github.com/OpenEMS/openems/releases/download/${OPENEMS_VERSION}/openems-ui.tar.xz" \
+       -o /tmp/openems-ui.tar.xz \
+    && mkdir -p /tmp/ui \
+    && tar -xJf /tmp/openems-ui.tar.xz -C /tmp/ui \
+    && rm -rf /usr/share/nginx/html/* \
+    && cp -r /tmp/ui/openems-ui/* /usr/share/nginx/html/ \
+    && rm -rf /tmp/ui /tmp/openems-ui.tar.xz \
+    && printf 'server {\n    listen 4200;\n    server_name _;\n    root /usr/share/nginx/html;\n    index index.html;\n    location / {\n        try_files $uri $uri/ /index.html;\n    }\n}\n' \
+       > /etc/nginx/conf.d/default.conf
+
+EXPOSE 4200

@@ -1,0 +1,43 @@
+server {
+    listen 80;
+    server_name _;
+
+    root /usr/share/nginx/html;
+    index index.html;
+
+    resolver 127.0.0.11 valid=30s ipv6=off;
+
+    # Statische Weboberflaeche inkl. lokal gebuendeltem Chart.js
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # Explizite Freigabeliste fuer die Weboberflaeche; /mqtt und /status bleiben gesperrt
+    location ~ ^/api/(wallbox|settings|history|sessions|dismiss)$ {
+        rewrite ^/api/(.*)$ /$1 break;
+        set $ocpp_upstream http://ocpp-server:8081;
+        proxy_pass $ocpp_upstream;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_read_timeout 30s;
+    }
+
+    location /api/ {
+        default_type application/json;
+        return 403 '{"error":"Zugriff auf diesen Endpunkt ist gesperrt"}';
+    }
+
+    # OpenEMS Edge WebSocket JSON-RPC Reverse Proxy
+    location /ws {
+        set $openems_upstream http://${OPENEMS_WS_UPSTREAM};
+        proxy_pass $openems_upstream;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_read_timeout 3600s;
+        proxy_send_timeout 3600s;
+    }
+}

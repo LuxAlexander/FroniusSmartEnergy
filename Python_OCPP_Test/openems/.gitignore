@@ -1,5 +1,7 @@
 openems-edge.jar
 data/
+data-docker-sim/
+data-docker-echt/
 ui/
 config-echt/
 data-echt/

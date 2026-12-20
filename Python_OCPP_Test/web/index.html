@@ -1,16 +1,16 @@
 <!doctype html>
 <!--
   Eigene Weboberfläche für Wallbox, PV und Netz.
-  Datenquellen: OpenEMS (Websocket JSON-RPC, Port 8075) für Energiefluss und Ladestation,
-  OCPP-Server (HTTP, Port 8081) für Lademodi, Verlauf, Ladevorgänge und OCPP-Details.
-  Öffnen: Datei im Browser öffnen. Adressen unter "Verbindung" einstellbar.
+  Datenquellen: OpenEMS (Websocket JSON-RPC, /ws oder Port 8075) für Energiefluss und Ladestation,
+  OCPP-Server (HTTP, /api oder Port 8081) für Lademodi, Verlauf, Ladevorgänge und OCPP-Details.
+  Öffnen: über den nginx-Container (http://localhost:8088). Adressen unter "Verbindung" änderbar.
 -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wattpilot Energiemonitor</title>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="vendor/chart.umd.min.js"></script>
 <style>
   :root { --bg:#f4f5f7; --card:#fff; --text:#1d2330; --muted:#6b7280; --line:#e2e5ea;
           --pv:#e8a400; --grid:#5b6b80; --load:#2f7dd1; --evcs:#2a9d6a; --bad:#c43c3c;
@@ -123,6 +123,7 @@
       </tbody>
     </table></div>
     <p class="muted">Angeboten von der Box: <b id="p-offered">–</b> · Vorgabe: <b id="p-target">–</b> · Netzfrequenz: <b id="p-freq">–</b></p>
+    <p class="muted">Messwert-Alter: <b id="o-meter-age">–</b> · Letztes Ladeprofil: <b id="o-profile">–</b></p>
   </section>
 </div>
 
@@ -272,8 +273,8 @@
       <label>Adresse (HTTP)<input id="n-server"></label>
       <button id="n-save">Speichern und verbinden</button>
     </div>
-    <p class="muted">Die Adressen merkt sich der Browser, das Passwort nicht. Der OCPP-Server hat eine eigene
-      Verbindung zu OpenEMS (Umgebungsvariablen, siehe README).</p>
+    <p class="muted">Leer lassen = Standard-Proxy desselben Servers (<code>/ws</code> und <code>/api</code>). Die Adressen merkt sich der Browser, das Passwort nicht. Der OCPP-Server hat eine eigene
+      Verbindung zu OpenEMS (Umgebungsvariablen in Docker Compose, siehe README).</p>
   </section>
 
   <section>
@@ -287,7 +288,6 @@
 </div>
 </main>
 
-<script src="env.js"></script>  <!-- erzeugt start.ps1 aus .env; fehlt ohne anderes OpenEMS -->
 <script>
 const $ = id => document.getElementById(id);
 const $$ = sel => document.querySelectorAll(sel);
@@ -311,13 +311,14 @@ function showMessage(id, text) {
 const uuid = () => crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2);
 
 // --- Verbindungseinstellungen ------------------------------------------------
-const NET = { ems: "localhost:8075", server: "localhost:8081", edge: "0", evcs: "evcs0", ctrl: "ctrlEvcs0" };
+const IS_HTTP = location.protocol === "http:" || location.protocol === "https:";
+const NET = { ems: IS_HTTP ? "" : "localhost:8075", server: IS_HTTP ? "" : "localhost:8081", edge: "0", evcs: "evcs0", ctrl: "ctrlEvcs0" };
 try { Object.assign(NET, JSON.parse(localStorage.getItem("wattpilot-net"))); } catch {}
-for (const k of ["ems", "edge", "evcs"]) if (window.ENV?.[k]) NET[k] = window.ENV[k];      // .env geht vor
 for (const k in NET) $("n-" + k).value = NET[k];
-if (window.ENV?.pw) $("n-pw").value = window.ENV.pw;
+const serverUrl = path => NET.server ? `http://${NET.server}${path}` : `/api${path}`;
+const emsUrl = () => NET.ems ? `ws://${NET.ems}` : `${location.protocol === "https:" ? "wss:" : "ws:"}//${location.host}/ws`;
 $("n-save").onclick = () => {
-  for (const k in NET) NET[k] = $("n-" + k).value.trim() || NET[k];
+  for (const k in NET) NET[k] = $("n-" + k).value.trim();
   try { localStorage.setItem("wattpilot-net", JSON.stringify(NET)); } catch {}
   live = {}; formFilled = ctrlFilled = false;
   connect(); loadServer();
@@ -374,7 +375,7 @@ async function edgeRpc(method, params) {
 function connect() {
   if (ws) { ws.onclose = null; ws.close(); }
   setConn(false, "getrennt");
-  ws = new WebSocket("ws://" + NET.ems);
+  ws = new WebSocket(emsUrl());
   ws.onopen = async () => {
     try {
       await rpc("authenticateWithPassword", { password: $("n-pw").value });
@@ -541,7 +542,11 @@ function readForm() {
 }
 
 async function saveSettings(changes, msg) {
-  const w = await loadServer(`/settings?d=${encodeURIComponent(JSON.stringify(changes))}`, { method: "POST" });
+  const w = await loadServer("/settings", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(changes),
+  });
   showMessage(msg, !w ? "⚠ OCPP-Server nicht erreichbar" : w.error ? "⚠ " + w.error : "Übernommen " + new Date().toLocaleTimeString("de"));
   return w && !w.error;
 }
@@ -601,7 +606,7 @@ const solarShare = s => s && s.pv_wh + s.grid_wh > 0 ? s.pv_wh / (s.pv_wh + s.gr
 
 async function loadServer(path = "/wallbox", options) {
   let w;
-  try { w = await (await fetch(`http://${NET.server}${path}`, options)).json(); }
+  try { w = await (await fetch(serverUrl(path), options)).json(); }
   catch {
     $("s-dot").className = $("w-dot").className = "dot";
     $("w-conn").textContent = $("o-reason").textContent = "OCPP-Server nicht erreichbar";
@@ -624,7 +629,14 @@ async function loadServer(path = "/wallbox", options) {
   $("warn").hidden = !w.message;                  // der Server blendet sie nach 2 Minuten aus
   if (w.message) {
     $("warn-text").textContent = "⚠ " + w.message.text;
-    $("warn-close").onclick = () => { $("warn").hidden = true; loadServer(`/dismiss?id=${w.message.id}`, { method: "POST" }); };
+    $("warn-close").onclick = () => {
+      $("warn").hidden = true;
+      loadServer("/dismiss", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: w.message.id }),
+      });
+    };
   }
   $("o-mode").textContent = MODES[settings.mode];
   $("o-reason").textContent = w.reason + (w.openems_ok ? "" : " · ⚠ Server hat keine Daten von OpenEMS");
@@ -640,12 +652,29 @@ async function loadServer(path = "/wallbox", options) {
   $("p-target").textContent = A(w.target);
   $("p-freq").textContent = s.frequency == null ? "–" : s.frequency.toFixed(2) + " Hz";
 
+  const meterAge = w.last_meter_time ? Math.round((Date.now() - new Date(w.last_meter_time)) / 1000) : null;
+  const meterEl = $("o-meter-age");
+  if (meterAge == null) {
+    meterEl.textContent = "keine Messwerte";
+    meterEl.style.color = w.connected.length ? "var(--bad)" : "";
+  } else {
+    meterEl.textContent = meterAge > 30 ? `vor ${meterAge} s (veraltet)` : `vor ${meterAge} s`;
+    meterEl.style.color = meterAge > 30 ? "var(--bad)" : "";
+  }
   const i = w.info, p = w.last_profile;
+  if (p.limit == null) {
+    $("o-profile").textContent = "noch kein Profil gesendet";
+  } else {
+    const rttText = p.rtt_ms != null ? `, RTT ${Math.round(p.rtt_ms)} ms` : "";
+    const appliedText = p.applied_ms != null ? `, wirksam nach ${(p.applied_ms / 1000).toFixed(1)} s` : "";
+    $("o-profile").textContent = `${A(p.limit)} (${p.status}${rttText}${appliedText})`;
+  }
   $("w-conn").textContent = w.connected.length ? `verbunden (${w.connected.join(", ")}), letzte Nachricht vor ${Math.round(age)} s` : "keine Wallbox verbunden";
   $("w-dev").textContent = i.vendor ? `${i.vendor} ${i.model} · Seriennr. ${i.charge_point_serial_number ?? "–"} · Firmware ${i.firmware_version ?? "–"}` : "";
   $("w-ctrl").textContent = p.limit == null ? "Noch kein Ladeprofil gesendet."
-    : `Zuletzt gesendet: ${A(p.limit)} um ${new Date(p.time).toLocaleTimeString("de")}, Antwort: ${p.status}. ` +
-      `Vorgabe von OpenEMS: ${w.limit_from_openems == null ? "keine" : A(w.limit_from_openems)}`;
+    : `Zuletzt gesendet: ${A(p.limit)} um ${new Date(p.time).toLocaleTimeString("de")}, Antwort: ${p.status}` +
+      (p.rtt_ms != null ? ` (RTT ${Math.round(p.rtt_ms)} ms` + (p.applied_ms != null ? `, wirksam nach ${(p.applied_ms / 1000).toFixed(1)} s` : "") + ")" : "") +
+      `. Vorgabe von OpenEMS: ${w.limit_from_openems == null ? "keine" : A(w.limit_from_openems)}`;
   $("w-energy").textContent = kWh(s.energy);
   $("w-config").innerHTML = w.config.map(k =>
     `<tr><td>${esc(k.key)}<div class="desc">${esc(CONFIG_INFO[k.key] ?? "")}</div></td>` +
@@ -675,8 +704,8 @@ let chart, sessions = [];
 async function loadHistory() {
   let rows, data;
   try {
-    rows = await (await fetch(`http://${NET.server}/history?min=${$("h-span").value}`)).json();
-    data = await (await fetch(`http://${NET.server}/sessions`)).json();
+    rows = await (await fetch(serverUrl(`/history?min=${$("h-span").value}`))).json();
+    data = await (await fetch(serverUrl("/sessions"))).json();
   } catch { $("h-range").textContent = "OCPP-Server nicht erreichbar"; return; }
   sessions = data.sessions;
   showSessions();

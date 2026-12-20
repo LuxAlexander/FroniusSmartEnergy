@@ -1,0 +1,24 @@
+# Override fuer den Simulationsbetrieb (Wallbox-Simulator + simulierte 500-W-PV)
+# Aufruf: docker compose -f docker-compose.yml -f docker-compose.sim.yml up --build
+services:
+  ocpp-server:
+    volumes:
+      - ./logs/sim:/data
+
+  openems-edge:
+    volumes:
+      - ./openems/config-docker-sim:/var/lib/openems/config
+      - ./openems/data-docker-sim:/var/lib/openems/data
+
+  simulator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      OCPP_URL: ws://ocpp-server:9000/TESTCP01
+      SIM_MINUTES: ${SIM_MINUTES:-60}
+      SAMPLE_INTERVAL: ${SAMPLE_INTERVAL:-60}
+    command: ["python", "-u", "client.py"]
+    depends_on:
+      - ocpp-server
+    restart: "no"

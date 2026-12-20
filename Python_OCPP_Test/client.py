@@ -7,18 +7,21 @@ Start:  python client.py [ws://localhost:9000/TESTCP01] [Ladedauer in Minuten]
 Benötigt: pip install ocpp websockets
 """
 import asyncio
+import os
 import random
 import sys
+import time
 from datetime import datetime, timezone
 
 import websockets
 from ocpp.routing import on
 from ocpp.v16 import ChargePoint, call, call_result
 from ocpp.v16.enums import (Action, ChargingProfilePurposeType, ChargingProfileStatus,
-                            ChargingRateUnitType, ClearChargingProfileStatus)
+                            ChargingRateUnitType, ClearChargingProfileStatus,
+                            ConfigurationStatus)
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "ws://localhost:9000/TESTCP01"
-MINUTES = float(sys.argv[2]) if len(sys.argv) > 2 else 15
+URL = sys.argv[1] if len(sys.argv) > 1 else os.getenv("OCPP_URL", "ws://localhost:9000/TESTCP01")
+MINUTES = float(sys.argv[2]) if len(sys.argv) > 2 else float(os.getenv("SIM_MINUTES", "15"))
 CP_ID = URL.rstrip("/").split("/")[-1]
 
 U = 230.0            # V je Phase (gemessen ca. 226 V)
@@ -26,7 +29,8 @@ PHASES = 1           # Testfahrzeug lädt einphasig
 I_MIN = 6.0          # A, darunter pausiert die Ladung
 I_MAX = 16.0         # A, Box-/Anschlussgrenze
 I_CAR = 15.0         # A, mehr zieht das Fahrzeug nicht
-TICK = 30            # s, Heartbeat; MeterValues jeden 2. Tick
+TICK = 30            # s, Heartbeat-Intervall
+DEFAULT_SAMPLE_INTERVAL = int(os.getenv("SAMPLE_INTERVAL", "60"))  # s, per ChangeConfiguration änderbar
 METER_START = 4110.0 # Wh
 
 
@@ -50,6 +54,7 @@ class Wallbox(ChargePoint):
     limit_a = I_MAX      # gilt, solange kein Profil gesetzt ist
     i_off = I_MAX        # angebotener Strom der letzten Messung
     energy = METER_START
+    sample_interval = DEFAULT_SAMPLE_INTERVAL
 
     @on(Action.set_charging_profile)
     async def on_set_charging_profile(self, connector_id, cs_charging_profiles, **kwargs):
@@ -75,7 +80,7 @@ class Wallbox(ChargePoint):
             "NumberOfConnectors": "1",
             "SupportedFeatureProfiles": "Core,SmartCharging",
             "HeartbeatInterval": str(TICK),
-            "MeterValueSampleInterval": str(TICK * 2),
+            "MeterValueSampleInterval": str(self.sample_interval),
             "MeterValuesSampledData": "Current.Import,Current.Offered,Energy.Active.Import.Register,"
                                       "Frequency,Power.Active.Import,Power.Offered",
             "ChargingScheduleAllowedChargingRateUnit": "Current,Power",
@@ -83,8 +88,26 @@ class Wallbox(ChargePoint):
         }
         requested = key or list(values)
         return call_result.GetConfiguration(
-            configuration_key=[{"key": k, "readonly": True, "value": values[k]} for k in requested if k in values],
+            configuration_key=[
+                {"key": k, "readonly": k != "MeterValueSampleInterval", "value": values[k]}
+                for k in requested if k in values
+            ],
             unknown_key=[k for k in requested if k not in values])
+
+    @on(Action.change_configuration)
+    async def on_change_configuration(self, key, value, **kwargs):
+        """Übernimmt MeterValueSampleInterval wie die echte Wattpilot."""
+        if key != "MeterValueSampleInterval":
+            return call_result.ChangeConfiguration(status=ConfigurationStatus.not_supported)
+        try:
+            interval = int(str(value).strip())
+        except ValueError:
+            return call_result.ChangeConfiguration(status=ConfigurationStatus.rejected)
+        if not 1 <= interval <= 3600:
+            return call_result.ChangeConfiguration(status=ConfigurationStatus.rejected)
+        self.sample_interval = interval
+        print(f"ChangeConfiguration: MeterValueSampleInterval={interval} s")
+        return call_result.ChangeConfiguration(status=ConfigurationStatus.accepted)
 
     @on(Action.clear_charging_profile)
     async def on_clear_charging_profile(self, **kwargs):
@@ -137,17 +160,35 @@ async def simulate(cp):
     await cp.status(1, "Charging")
     await cp.meter_values(tid, cp.measure(0))
     state = "Charging"
+    start_t = time.monotonic()
+    end_t = start_t + MINUTES * 60
+    last_t = start_t
+    next_hb = start_t + TICK
+    next_mv = start_t + cp.sample_interval
     try:
-        for tick in range(1, int(MINUTES * 60 / TICK) + 1):
-            await asyncio.sleep(TICK)
-            values = cp.measure(TICK)
-            await cp.call(call.Heartbeat())
+        while True:
+            now_t = time.monotonic()
+            if now_t >= end_t:
+                break
+            wake_t = min(end_t, next_hb, next_mv)
+            await asyncio.sleep(max(0.1, min(1.0, wake_t - now_t)))
+            now_t = time.monotonic()
+            # Falls ChangeConfiguration das Intervall verkürzt hat, nächstes Ziel nachziehen
+            if next_mv > now_t + cp.sample_interval:
+                next_mv = now_t + cp.sample_interval
+            dt = now_t - last_t
+            last_t = now_t
+            values = cp.measure(dt)
             new_state = "Charging" if cp.i_off > 0 else "SuspendedEVSE"   # Limit < I_MIN -> Pause
             if new_state != state:
                 state = new_state
                 await cp.status(1, state)
-            if tick % 2 == 0:
+            if now_t >= next_hb:
+                await cp.call(call.Heartbeat())
+                next_hb = now_t + TICK
+            if now_t >= next_mv:
                 await cp.meter_values(tid, values)
+                next_mv = now_t + cp.sample_interval
                 print(f"MeterValues: {values[6]['value']} W, {values[4]['value']} Wh")
     finally:                                  # auch bei Strg+C
         try:

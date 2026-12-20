@@ -142,11 +142,21 @@ class Regler:
         self.last_sample = None
         self.solar = None                      # (Zeit, W PV in die Wallbox)
         self.samples = deque(maxlen=24 * 3600 // SAMPLE_S)
+        self._samples_since_prune = 0
+        had_stale = False
+        cutoff = datetime.now().astimezone() - timedelta(hours=24)
         try:
             with open(os.path.join(DATA_DIR, "verlauf.jsonl"), encoding="utf-8") as f:
-                self.samples.extend(json.loads(line) for line in f)
+                for line in f:
+                    row = json.loads(line)
+                    if datetime.fromisoformat(row["t"]) >= cutoff:
+                        self.samples.append(row)
+                    else:
+                        had_stale = True
         except (OSError, ValueError):
             pass
+        if had_stale:
+            self.prune_history_file()
 
     # --- OpenEMS ------------------------------------------------------------
     def update_config(self, components):
@@ -228,6 +238,8 @@ class Regler:
         try:
             for key, value in changes.items():
                 if key in LIMITS:
+                    if isinstance(value, bool):
+                        return f"{key}: ungültig"
                     value = float(value)
                     low, high = LIMITS[key]
                     if not low <= value <= high:
@@ -238,6 +250,8 @@ class Regler:
                 new[key] = value
             if new["mode"] not in ("pv", "sofort", "eco", "trip", "openems"):
                 return "Unbekannter Lademodus"
+            if new["trip_unit"] not in ("kwh", "km"):
+                return "trip_unit: erlaubt sind kwh oder km"
             minutes(new["trip_departure"])
             parse_forecast(new["trip_forecast"])
             for w in new["windows"]:
@@ -367,6 +381,8 @@ class Regler:
         missing = self.trip_target_kwh() - session_wh / 1000
         if missing <= 0:
             if s["trip_continue"]:
+                if not self.ems_ok(now):
+                    return min(s["fallback_current"], s["max_current"]), "Ziel erreicht · Fallback: keine Daten von OpenEMS"
                 return self.steady(self.clamp(self.smoothed(1))), "Ziel erreicht, lädt PV-optimiert weiter"
             return 0, "Ziel erreicht"
         if self.overdue:                       # Abfahrtszeit vorbei, Ziel noch offen
@@ -438,11 +454,25 @@ class Regler:
         return self.target
 
     # --- Verlauf -------------------------------------------------------------
+    def prune_history_file(self):
+        """Schreibt verlauf.jsonl atomar auf die im Speicher gehaltenen letzten 24 h zurück."""
+        os.makedirs(DATA_DIR, exist_ok=True)
+        path = os.path.join(DATA_DIR, "verlauf.jsonl")
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            for row in self.samples:
+                f.write(json.dumps(row) + "\n")
+        os.replace(tmp, path)
+        self._samples_since_prune = 0
+
     def add_sample(self, sample):
         self.samples.append(sample)
         os.makedirs(DATA_DIR, exist_ok=True)
         with open(os.path.join(DATA_DIR, "verlauf.jsonl"), "a", encoding="utf-8") as f:
             f.write(json.dumps(sample) + "\n")
+        self._samples_since_prune += 1
+        if self._samples_since_prune >= 360:
+            self.prune_history_file()
 
     def history(self, span_min):
         since = datetime.now().astimezone() - timedelta(minutes=span_min)

@@ -1,0 +1,21 @@
+# Override fuer die Anbindung an ein externes OpenEMS Edge (z.B. FH-Labor)
+# Voraussetzung: .env mit OPENEMS_IP, OPENEMS_PORT, OPENEMS_PASSWORD ausfuellen.
+# Aufruf: docker compose -f docker-compose.yml -f docker-compose.external-ems.yml up --build
+services:
+  openems-edge:
+    profiles: ["disabled"]
+
+  ocpp-server:
+    environment:
+      OPENEMS_URL: ws://${OPENEMS_IP}:${OPENEMS_PORT:-8075}
+      OPENEMS_PASSWORD: ${OPENEMS_PASSWORD:-owner}
+      OPENEMS_EDGE: ${OPENEMS_EDGE:-0}
+      OPENEMS_EVCS: ${OPENEMS_EVCS:-evcs0}
+      ALLOW_GOE_IPS: ${OPENEMS_IP}
+    ports:
+      - "9000:9000"
+      - "8081:8081"
+
+  web:
+    environment:
+      OPENEMS_WS_UPSTREAM: ${OPENEMS_IP}:${OPENEMS_PORT:-8075}

@@ -1,0 +1,55 @@
+services:
+  ocpp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      WATTPILOT_DATA: /data
+      OPENEMS_URL: ws://openems-edge:8075
+      OPENEMS_PASSWORD: ${OPENEMS_PASSWORD:-owner}
+      OPENEMS_EDGE: ${OPENEMS_EDGE:-0}
+      OPENEMS_EVCS: ${OPENEMS_EVCS:-evcs0}
+    ports:
+      - "9000:9000"
+    volumes:
+      - ./logs/echt:/data
+    restart: unless-stopped
+
+  openems-edge:
+    build:
+      context: ./openems
+      dockerfile: Dockerfile
+    ports:
+      - "8075:8075"
+      - "8080:8080"
+    volumes:
+      - ./openems/config-docker-echt:/var/lib/openems/config
+      - ./openems/data-docker-echt:/var/lib/openems/data
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/127.0.0.1/8075'"]
+      interval: 10s
+      timeout: 5s
+      start_period: 60s
+      retries: 30
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    environment:
+      OPENEMS_WS_UPSTREAM: openems-edge:8075
+    ports:
+      - "8088:80"
+    depends_on:
+      - ocpp-server
+    restart: unless-stopped
+
+  openems-ui:
+    profiles: ["openems-ui"]
+    build:
+      context: ./openems
+      dockerfile: Dockerfile.ui
+    ports:
+      - "4200:4200"
+    restart: unless-stopped
