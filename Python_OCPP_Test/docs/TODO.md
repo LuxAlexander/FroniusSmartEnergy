@@ -10,6 +10,6 @@
 
 ## Bewusst offene Punkte / nächste Schritte
 
-- [ ] **Live-Docker-Smoke-Test & Kennzahlen (Kapitel 6.3):** Nach Start von Docker Desktop die Befehle aus `docs/DOCKER_AND_CHANGES.md` ausführen und Image-Größen, Startzeit, RAM/CPU sowie `rtt_ms`/`applied_ms` nachtragen.
+- [x] **Live-Docker-Smoke-Test & Kennzahlen (Kapitel 6.3):** Am 20.12.2026 im Simulationsbetrieb ausgeführt; `nginx`-Proxy-Reihenfolge behoben und echte Werte in `docs/DOCKER_AND_CHANGES.md` protokolliert (`openems-edge` `593 MB` / `443 MiB`, Startzeit `7,5 s`, `rtt_ms` `2,1–2,7 ms`).
 - [ ] **Hardware-Verifikation:** 15-Minuten-Prüfliste (`docs/HARDWARE_TEST_CHECKLIST.md`) am realen Wattpilot Flex inkl. Pause/Wiederanlauf (Brinkel et al. 2024) und Verhalten bei Server-Ausfall durchführen.
 - [ ] **Bewusste Sicherheitsgrenzen dokumentieren (Kapitel 5.7/6.4):** Keine TLS-/Basic-Auth-Absicherung auf OCPP-Port `9000` (Security Profile 2/3) und kein Login auf der Weboberfläche (`:8088`).

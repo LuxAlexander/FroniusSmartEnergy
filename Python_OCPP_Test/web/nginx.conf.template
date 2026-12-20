@@ -14,8 +14,8 @@ server {
 
     # Explizite Freigabeliste fuer die Weboberflaeche; /mqtt und /status bleiben gesperrt
     location ~ ^/api/(wallbox|settings|history|sessions|dismiss)$ {
-        rewrite ^/api/(.*)$ /$1 break;
         set $ocpp_upstream http://ocpp-server:8081;
+        rewrite ^/api/(.*)$ /$1 break;
         proxy_pass $ocpp_upstream;
         proxy_http_version 1.1;
         proxy_set_header Host $host;
