@@ -1,0 +1,5299 @@
+{
+ "url": "https://api.openalex.org/works?search=%22OpenEMS+Edge%22+energy+management&filter=from_publication_date%3A2015-01-01%2Cto_publication_date%3A2026-12-20%2Chas_doi%3Atrue%2Ctype%3Aarticle%7Creview%2Cis_retracted%3Afalse&per_page=24&select=title%2Cdoi%2Cpublication_year%2Cprimary_location%2Cbest_oa_location%2Cabstract_inverted_index%2Cauthorships%2Ccited_by_count",
+ "query": "\"OpenEMS Edge\" energy management",
+ "time": "2026-12-20T20:36:00.749042+01:00",
+ "results": [
+  {
+   "title": "Modeling Approaches for Residential Energy Consumption: A Literature Review",
+   "doi": "https://doi.org/10.3390/cli11090184",
+   "publication_year": 2023,
+   "primary_location": {
+    "id": "doi:10.3390/cli11090184",
+    "doi": "https://doi.org/10.3390/cli11090184",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/cli11090184",
+    "pdf_url": "https://www.mdpi.com/2225-1154/11/9/184/pdf?version=1694091405",
+    "source": {
+     "id": "https://openalex.org/S2736420981",
+     "display_name": "Climate",
+     "issn_l": "2225-1154",
+     "issn": [
+      "2225-1154"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Climate",
+    "raw_type": "journal-article"
+   },
+   "best_oa_location": {
+    "id": "doi:10.3390/cli11090184",
+    "doi": "https://doi.org/10.3390/cli11090184",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/cli11090184",
+    "pdf_url": "https://www.mdpi.com/2225-1154/11/9/184/pdf?version=1694091405",
+    "source": {
+     "id": "https://openalex.org/S2736420981",
+     "display_name": "Climate",
+     "issn_l": "2225-1154",
+     "issn": [
+      "2225-1154"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Climate",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     25,
+     103,
+     210
+    ],
+    "interest": [
+     1
+    ],
+    "in": [
+     2,
+     40,
+     85,
+     117,
+     205,
+     238
+    ],
+    "sustainability": [
+     3
+    ],
+    "and": [
+     4,
+     10,
+     17,
+     35,
+     58,
+     70,
+     83,
+     94,
+     127,
+     133,
+     136,
+     139,
+     201,
+     228,
+     234
+    ],
+    "energy": [
+     5,
+     19,
+     43,
+     68,
+     87,
+     97,
+     137,
+     140,
+     153,
+     158,
+     164,
+     190,
+     208,
+     223
+    ],
+    "efficiency": [
+     6
+    ],
+    "is": [
+     7,
+     28,
+     108
+    ],
+    "constantly": [
+     8
+    ],
+    "increasing,": [
+     9
+    ],
+    "the": [
+     11,
+     31,
+     61,
+     96,
+     101,
+     113,
+     124,
+     145,
+     148,
+     152,
+     163,
+     167,
+     179,
+     186,
+     216,
+     239
+    ],
+    "noticeable": [
+     12
+    ],
+    "effects": [
+     13
+    ],
+    "of": [
+     14,
+     30,
+     63,
+     100,
+     105,
+     147,
+     155,
+     166,
+     181,
+     188,
+     218
+    ],
+    "climate": [
+     15
+    ],
+    "change": [
+     16
+    ],
+    "rising": [
+     18
+    ],
+    "prices": [
+     20
+    ],
+    "are": [
+     21
+    ],
+    "fueling": [
+     22
+    ],
+    "this": [
+     23,
+     46,
+     106,
+     118
+    ],
+    "development.": [
+     24
+    ],
+    "residential": [
+     26,
+     86,
+     189,
+     240
+    ],
+    "sector": [
+     27
+    ],
+    "one": [
+     29
+    ],
+    "most": [
+     32
+    ],
+    "energy-intensive": [
+     33
+    ],
+    "sectors": [
+     34
+    ],
+    "plays": [
+     36
+    ],
+    "an": [
+     37
+    ],
+    "important": [
+     38
+    ],
+    "role": [
+     39
+    ],
+    "shaping": [
+     41
+    ],
+    "future": [
+     42,
+     237
+    ],
+    "consumption.": [
+     44,
+     191
+    ],
+    "In": [
+     45
+    ],
+    "context,": [
+     47
+    ],
+    "modeling": [
+     48,
+     81,
+     182
+    ],
+    "has": [
+     49
+    ],
+    "been": [
+     50
+    ],
+    "extensively": [
+     51
+    ],
+    "employed": [
+     52
+    ],
+    "to": [
+     53,
+     59,
+     66,
+     80,
+     92,
+     111,
+     115,
+     121,
+     184,
+     215,
+     230
+    ],
+    "identify": [
+     54,
+     123
+    ],
+    "relative": [
+     55,
+     79
+    ],
+    "key": [
+     56
+    ],
+    "drivers,": [
+     57
+    ],
+    "evaluate": [
+     60
+    ],
+    "impact": [
+     62
+    ],
+    "different": [
+     64
+    ],
+    "strategies": [
+     65,
+     220
+    ],
+    "reduce": [
+     67
+    ],
+    "consumption": [
+     69,
+     98
+    ],
+    "emissions.": [
+     71
+    ],
+    "This": [
+     72,
+     192
+    ],
+    "article": [
+     73,
+     107
+    ],
+    "presents": [
+     74
+    ],
+    "a": [
+     75,
+     195,
+     232
+    ],
+    "detailed": [
+     76
+    ],
+    "literature": [
+     77
+    ],
+    "review": [
+     78,
+     112
+    ],
+    "approaches": [
+     82
+    ],
+    "techniques": [
+     84,
+     183
+    ],
+    "use,": [
+     88,
+     224
+    ],
+    "including": [
+     89
+    ],
+    "case": [
+     90
+    ],
+    "studies": [
+     91
+    ],
+    "assess": [
+     93
+    ],
+    "predict": [
+     95
+    ],
+    "patterns": [
+     99
+    ],
+    "sector.": [
+     102
+    ],
+    "purpose": [
+     104
+    ],
+    "not": [
+     109
+    ],
+    "only": [
+     110
+    ],
+    "research": [
+     114,
+     174
+    ],
+    "date": [
+     116
+    ],
+    "field,": [
+     119
+    ],
+    "but": [
+     120
+    ],
+    "also": [
+     122
+    ],
+    "possible": [
+     125
+    ],
+    "challenges": [
+     126
+    ],
+    "opportunities.": [
+     128
+    ],
+    "Mobility,": [
+     129
+    ],
+    "electrical": [
+     130
+    ],
+    "devices,": [
+     131
+    ],
+    "cooling": [
+     132
+    ],
+    "heating": [
+     134
+    ],
+    "systems,": [
+     135
+    ],
+    "storage": [
+     138
+    ],
+    "production": [
+     141
+    ],
+    "technologies": [
+     142
+    ],
+    "will": [
+     143,
+     170
+    ],
+    "be": [
+     144,
+     171
+    ],
+    "subject": [
+     146
+    ],
+    "presented": [
+     149
+    ],
+    "research.": [
+     150
+    ],
+    "Furthermore,": [
+     151
+    ],
+    "upgrades": [
+     154
+    ],
+    "buildings,": [
+     156
+    ],
+    "their": [
+     157
+    ],
+    "classification,": [
+     159
+    ],
+    "as": [
+     160,
+     162
+    ],
+    "well": [
+     161
+    ],
+    "labels": [
+     165
+    ],
+    "electric": [
+     168
+    ],
+    "appliances": [
+     169
+    ],
+    "discussed.": [
+     172
+    ],
+    "Previous": [
+     173
+    ],
+    "provided": [
+     175
+    ],
+    "valuable": [
+     176
+    ],
+    "insights": [
+     177
+    ],
+    "into": [
+     178
+    ],
+    "application": [
+     180
+    ],
+    "address": [
+     185
+    ],
+    "complexities": [
+     187
+    ],
+    "paper": [
+     193
+    ],
+    "offers": [
+     194
+    ],
+    "thorough": [
+     196
+    ],
+    "resource": [
+     197
+    ],
+    "for": [
+     198,
+     221
+    ],
+    "researchers,": [
+     199
+    ],
+    "stakeholders,": [
+     200
+    ],
+    "other": [
+     202
+    ],
+    "parties": [
+     203
+    ],
+    "interested": [
+     204
+    ],
+    "promoting": [
+     206
+    ],
+    "sustainable": [
+     207,
+     236
+    ],
+    "practices.": [
+     209
+    ],
+    "information": [
+     211
+    ],
+    "gathered": [
+     212
+    ],
+    "can": [
+     213
+    ],
+    "contribute": [
+     214
+    ],
+    "development": [
+     217
+    ],
+    "effective": [
+     219
+    ],
+    "reducing": [
+     222
+    ],
+    "facilitating": [
+     225
+    ],
+    "energy-efficient": [
+     226
+    ],
+    "renovations,": [
+     227
+    ],
+    "helping": [
+     229
+    ],
+    "promote": [
+     231
+    ],
+    "greener": [
+     233
+    ],
+    "more": [
+     235
+    ],
+    "domain.": [
+     241
+    ]
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5007375023",
+      "display_name": "Thomas Nacht",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9081-6454",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9081-6454"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/data-curation",
+       "display_name": "Data curation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/validation",
+       "display_name": "Validation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/visualization",
+       "display_name": "Visualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Thomas Nacht",
+     "raw_affiliation_strings": [
+      "4ward Energy Research GmbH, Reininghausstraße 13a, 8020 Graz, Austria"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-9081-6454",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "4ward Energy Research GmbH, Reininghausstraße 13a, 8020 Graz, Austria",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5034905084",
+      "display_name": "Robert Pratter",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/data-curation",
+       "display_name": "Data curation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/validation",
+       "display_name": "Validation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/visualization",
+       "display_name": "Visualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Robert Pratter",
+     "raw_affiliation_strings": [
+      "4ward Energy Research GmbH, Reininghausstraße 13a, 8020 Graz, Austria"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "4ward Energy Research GmbH, Reininghausstraße 13a, 8020 Graz, Austria",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5029867436",
+      "display_name": "Johanna Ganglbauer",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0009-5717-5534",
+      "observed_orcids": [
+       "https://orcid.org/0009-0009-5717-5534"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/data-curation",
+       "display_name": "Data curation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/validation",
+       "display_name": "Validation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/visualization",
+       "display_name": "Visualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Johanna Ganglbauer",
+     "raw_affiliation_strings": [
+      "4ward Energy Research GmbH, Reininghausstraße 13a, 8020 Graz, Austria"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "4ward Energy Research GmbH, Reininghausstraße 13a, 8020 Graz, Austria",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5032377098",
+      "display_name": "Amanda Schibline",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/validation",
+       "display_name": "Validation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Amanda Schibline",
+     "raw_affiliation_strings": [
+      "Renewables Grid Initiative, Manfred-Von-Richthofen-Straße 4, 12101 Berlin, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Renewables Grid Initiative, Manfred-Von-Richthofen-Straße 4, 12101 Berlin, Germany",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5002025867",
+      "display_name": "Armando Aguayo-Mendoza",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1707-9224",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1707-9224"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136040515",
+       "display_name": "Universidad de Deusto",
+       "ror": "https://ror.org/00ne6sr39",
+       "country_code": "ES",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136040515"
+       ]
+      }
+     ],
+     "countries": [
+      "ES"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/validation",
+       "display_name": "Validation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Armando Aguayo",
+     "raw_affiliation_strings": [
+      "University of Deusto, 48007 Bilbao, Spain"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-1707-9224",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Deusto, 48007 Bilbao, Spain",
+       "institution_ids": [
+        "https://openalex.org/I136040515"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5007512315",
+      "display_name": "Panagiotis F. Fragkos",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3596-0661",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3596-0661",
+       "https://orcid.org/0009-0000-2587-612X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "GR"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Panagiotis Fragkos",
+     "raw_affiliation_strings": [
+      "E3-Modelling S.A., 70-72 Panormou Street, 11523 Athens, Greece"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-3596-0661",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "E3-Modelling S.A., 70-72 Panormou Street, 11523 Athens, Greece",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5049965204",
+      "display_name": "Eleftheria Zisarou",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2993-7238",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2993-7238"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "GR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Eleftheria Zisarou",
+     "raw_affiliation_strings": [
+      "E3-Modelling S.A., 70-72 Panormou Street, 11523 Athens, Greece"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2993-7238",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "E3-Modelling S.A., 70-72 Panormou Street, 11523 Athens, Greece",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "cited_by_count": 29
+  },
+  {
+   "title": "Semantic middleware for demand response systems: Enhancing data interoperability in green electricity management for manufacturing",
+   "doi": "https://doi.org/10.1016/j.compind.2025.104354",
+   "publication_year": 2025,
+   "primary_location": {
+    "id": "doi:10.1016/j.compind.2025.104354",
+    "doi": "https://doi.org/10.1016/j.compind.2025.104354",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.compind.2025.104354",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0166361525001198/pdf",
+    "source": {
+     "id": "https://openalex.org/S60779006",
+     "display_name": "Computers in Industry",
+     "issn_l": "0166-3615",
+     "issn": [
+      "0166-3615",
+      "1872-6194"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computers in Industry",
+    "raw_type": "journal-article"
+   },
+   "best_oa_location": {
+    "id": "doi:10.1016/j.compind.2025.104354",
+    "doi": "https://doi.org/10.1016/j.compind.2025.104354",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.compind.2025.104354",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0166361525001198/pdf",
+    "source": {
+     "id": "https://openalex.org/S60779006",
+     "display_name": "Computers in Industry",
+     "issn_l": "0166-3615",
+     "issn": [
+      "0166-3615",
+      "1872-6194"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computers in Industry",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Optimizing": [
+     0
+    ],
+    "the": [
+     1,
+     41,
+     88,
+     95,
+     120,
+     165,
+     183,
+     187,
+     195,
+     228,
+     239,
+     244
+    ],
+    "consumption": [
+     2,
+     73
+    ],
+    "of": [
+     3,
+     46,
+     119,
+     167,
+     186
+    ],
+    "green": [
+     4,
+     235
+    ],
+    "electricity": [
+     5,
+     236
+    ],
+    "across": [
+     6,
+     67
+    ],
+    "sectors,": [
+     7
+    ],
+    "including": [
+     8,
+     70
+    ],
+    "manufacturing,": [
+     9
+    ],
+    "is": [
+     10,
+     204
+    ],
+    "a": [
+     11,
+     30,
+     79,
+     105,
+     144,
+     157,
+     168,
+     173,
+     216,
+     247
+    ],
+    "critical": [
+     12
+    ],
+    "strategy": [
+     13,
+     106
+    ],
+    "for": [
+     14,
+     54,
+     84,
+     123,
+     136,
+     233
+    ],
+    "achieving": [
+     15
+    ],
+    "net-zero": [
+     16
+    ],
+    "emissions": [
+     17
+    ],
+    "and": [
+     18,
+     62,
+     74,
+     109,
+     140,
+     160,
+     194,
+     211,
+     223,
+     242,
+     250
+    ],
+    "advancing": [
+     19
+    ],
+    "clean": [
+     20
+    ],
+    "production": [
+     21
+    ],
+    "in": [
+     22,
+     40,
+     87,
+     126,
+     206,
+     238
+    ],
+    "Europe": [
+     23
+    ],
+    "by": [
+     24,
+     152
+    ],
+    "2050.": [
+     25
+    ],
+    "Demand": [
+     26
+    ],
+    "Response": [
+     27
+    ],
+    "(DR)": [
+     28
+    ],
+    "represents": [
+     29
+    ],
+    "promising": [
+     31
+    ],
+    "approach": [
+     32,
+     203
+    ],
+    "to": [
+     33,
+     155,
+     215
+    ],
+    "engaging": [
+     34
+    ],
+    "power": [
+     35,
+     56,
+     72
+    ],
+    "consumers": [
+     36,
+     57
+    ],
+    "from": [
+     37,
+     113
+    ],
+    "all": [
+     38
+    ],
+    "sectors": [
+     39
+    ],
+    "transition": [
+     42,
+     245
+    ],
+    "toward": [
+     43,
+     246
+    ],
+    "increased": [
+     44
+    ],
+    "utilization": [
+     45
+    ],
+    "renewable": [
+     47
+    ],
+    "energy": [
+     48
+    ],
+    "sources.": [
+     49
+    ],
+    "A": [
+     50
+    ],
+    "functional": [
+     51
+    ],
+    "DR": [
+     52,
+     85,
+     124
+    ],
+    "system": [
+     53,
+     170
+    ],
+    "manufacturing": [
+     55,
+     89,
+     209,
+     240
+    ],
+    "requires": [
+     58
+    ],
+    "seamless": [
+     59,
+     224
+    ],
+    "data": [
+     60,
+     121,
+     192,
+     221
+    ],
+    "integration": [
+     61
+    ],
+    "communication": [
+     63
+    ],
+    "between": [
+     64
+    ],
+    "information": [
+     65,
+     97,
+     225
+    ],
+    "systems": [
+     66,
+     86
+    ],
+    "multiple": [
+     68,
+     114,
+     191,
+     207
+    ],
+    "domains,": [
+     69,
+     115
+    ],
+    "both": [
+     71
+    ],
+    "generation.": [
+     75
+    ],
+    "This": [
+     76,
+     148
+    ],
+    "paper": [
+     77,
+     179
+    ],
+    "introduces": [
+     78
+    ],
+    "semantic": [
+     80,
+     188
+    ],
+    "middleware": [
+     81
+    ],
+    "specifically": [
+     82
+    ],
+    "designed": [
+     83,
+     133
+    ],
+    "sector,": [
+     90
+    ],
+    "using": [
+     91
+    ],
+    "an": [
+     92
+    ],
+    "ontology": [
+     93,
+     138
+    ],
+    "as": [
+     94
+    ],
+    "central": [
+     96
+    ],
+    "model.": [
+     98
+    ],
+    "To": [
+     99,
+     128
+    ],
+    "develop": [
+     100
+    ],
+    "this": [
+     101,
+     130,
+     178,
+     199
+    ],
+    "ontology,": [
+     102
+    ],
+    "we": [
+     103,
+     132
+    ],
+    "adopted": [
+     104
+    ],
+    "that": [
+     107,
+     197
+    ],
+    "reuses": [
+     108
+    ],
+    "unifies": [
+     110
+    ],
+    "existing": [
+     111
+    ],
+    "ontologies": [
+     112
+    ],
+    "ensuring": [
+     116
+    ],
+    "comprehensive": [
+     117
+    ],
+    "coverage": [
+     118
+    ],
+    "requirements": [
+     122
+    ],
+    "applications": [
+     125,
+     196
+    ],
+    "manufacturing.": [
+     127
+    ],
+    "operationalize": [
+     129
+    ],
+    "strategy,": [
+     131
+    ],
+    "novel": [
+     134
+    ],
+    "methods": [
+     135
+    ],
+    "effective": [
+     137
+    ],
+    "unification": [
+     139,
+     146
+    ],
+    "implemented": [
+     141,
+     205
+    ],
+    "them": [
+     142
+    ],
+    "within": [
+     143
+    ],
+    "dedicated": [
+     145
+    ],
+    "tool.": [
+     147
+    ],
+    "process": [
+     149
+    ],
+    "was": [
+     150,
+     161
+    ],
+    "followed": [
+     151
+    ],
+    "data-to-ontology": [
+     153
+    ],
+    "mapping": [
+     154
+    ],
+    "construct": [
+     156
+    ],
+    "knowledge": [
+     158
+    ],
+    "graph,": [
+     159
+    ],
+    "further": [
+     162
+    ],
+    "extended": [
+     163
+    ],
+    "through": [
+     164
+    ],
+    "development": [
+     166
+    ],
+    "querying": [
+     169
+    ],
+    "equipped": [
+     171
+    ],
+    "with": [
+     172
+    ],
+    "natural": [
+     174
+    ],
+    "language": [
+     175
+    ],
+    "interface.": [
+     176
+    ],
+    "Additionally,": [
+     177
+    ],
+    "offers": [
+     180,
+     230
+    ],
+    "insights": [
+     181
+    ],
+    "into": [
+     182
+    ],
+    "deployment": [
+     184
+    ],
+    "environment": [
+     185
+    ],
+    "middleware,": [
+     189
+    ],
+    "encompassing": [
+     190
+    ],
+    "sources": [
+     193
+    ],
+    "utilize": [
+     198
+    ],
+    "data.": [
+     200
+    ],
+    "The": [
+     201
+    ],
+    "proposed": [
+     202
+    ],
+    "German": [
+     208
+    ],
+    "small": [
+     210
+    ],
+    "medium-sized": [
+     212
+    ],
+    "enterprises": [
+     213
+    ],
+    "connected": [
+     214
+    ],
+    "utility": [
+     217
+    ],
+    "company,": [
+     218
+    ],
+    "demonstrating": [
+     219
+    ],
+    "consistent": [
+     220
+    ],
+    "interpretation": [
+     222
+    ],
+    "integration.": [
+     226
+    ],
+    "Consequently,": [
+     227
+    ],
+    "method": [
+     229
+    ],
+    "practical": [
+     231
+    ],
+    "potential": [
+     232
+    ],
+    "optimizing": [
+     234
+    ],
+    "usage": [
+     237
+    ],
+    "sector": [
+     241
+    ],
+    "supporting": [
+     243
+    ],
+    "more": [
+     248
+    ],
+    "sustainable": [
+     249
+    ],
+    "cleaner": [
+     251
+    ],
+    "future.": [
+     252
+    ]
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5066343488",
+      "display_name": "Tina Boroukhian",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8206-5611",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8206-5611"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Tina Boroukhian",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-8206-5611",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5093936503",
+      "display_name": "Kritkorn Supyen",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0008-6337-5981",
+      "observed_orcids": [
+       "https://orcid.org/0009-0008-6337-5981"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      }
+     ],
+     "raw_author_name": "Kritkorn Supyen",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5093936504",
+      "display_name": "Christopher William Mclaughlan",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0007-8747-8558",
+      "observed_orcids": [
+       "https://orcid.org/0009-0007-8747-8558"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Christopher William Mclaughlan",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0007-8747-8558",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5029574322",
+      "display_name": "Atit Bashyal",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1114-8409",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1114-8409"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Atit Bashyal",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5113120001",
+      "display_name": "Tuan Pham",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0269-220X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0269-220X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I98677209",
+       "display_name": "University of Edinburgh",
+       "ror": "https://ror.org/01nrxwf90",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I98677209"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      }
+     ],
+     "raw_author_name": "Tuan Pham",
+     "raw_affiliation_strings": [
+      "School of Mathematics, University of Edinburgh, Eva Place 10, Edinburgh, EH9 3ET, Scotland, UK"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-0269-220X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Mathematics, University of Edinburgh, Eva Place 10, Edinburgh, EH9 3ET, Scotland, UK",
+       "institution_ids": [
+        "https://openalex.org/I98677209"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5021204573",
+      "display_name": "Hendro Wicaksono",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5518-3375",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5518-3375"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Hendro Wicaksono",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-5518-3375",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    }
+   ],
+   "cited_by_count": 10
+  },
+  {
+   "title": "Open innovation in industrial demand response: A computing continuum approach to overcoming technological barriers",
+   "doi": "https://doi.org/10.1016/j.joitmc.2025.100678",
+   "publication_year": 2025,
+   "primary_location": {
+    "id": "doi:10.1016/j.joitmc.2025.100678",
+    "doi": "https://doi.org/10.1016/j.joitmc.2025.100678",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.joitmc.2025.100678",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2199853125002136/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210222123",
+     "display_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+     "issn_l": "2199-8531",
+     "issn": [
+      "2199-8531"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+    "raw_type": "journal-article"
+   },
+   "best_oa_location": {
+    "id": "doi:10.1016/j.joitmc.2025.100678",
+    "doi": "https://doi.org/10.1016/j.joitmc.2025.100678",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.joitmc.2025.100678",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2199853125002136/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210222123",
+     "display_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+     "issn_l": "2199-8531",
+     "issn": [
+      "2199-8531"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0
+    ],
+    "rise": [
+     1
+    ],
+    "of": [
+     2,
+     111,
+     116
+    ],
+    "Industrial": [
+     3,
+     80
+    ],
+    "IoT": [
+     4
+    ],
+    "(IIoT)": [
+     5
+    ],
+    "alongside": [
+     6
+    ],
+    "cloud,": [
+     7
+    ],
+    "edge,": [
+     8
+    ],
+    "and": [
+     9,
+     16,
+     53,
+     74,
+     78,
+     94,
+     102,
+     113,
+     119,
+     126,
+     146
+    ],
+    "fog": [
+     10
+    ],
+    "computing": [
+     11,
+     54
+    ],
+    "is": [
+     12,
+     44,
+     108
+    ],
+    "transforming": [
+     13
+    ],
+    "industrial": [
+     14
+    ],
+    "operations": [
+     15
+    ],
+    "enabling": [
+     17,
+     124
+    ],
+    "new": [
+     18
+    ],
+    "Demand": [
+     19,
+     81
+    ],
+    "Response": [
+     20,
+     82
+    ],
+    "(DR)": [
+     21
+    ],
+    "opportunities": [
+     22
+    ],
+    "in": [
+     23,
+     34,
+     42,
+     57,
+     123,
+     150
+    ],
+    "the": [
+     24,
+     66,
+     109,
+     114
+    ],
+    "Smart": [
+     25
+    ],
+    "Grid.": [
+     26
+    ],
+    "DR": [
+     27
+    ],
+    "allows": [
+     28
+    ],
+    "end-users": [
+     29
+    ],
+    "to": [
+     30,
+     36,
+     98,
+     143
+    ],
+    "adjust": [
+     31
+    ],
+    "energy": [
+     32,
+     95,
+     148
+    ],
+    "consumption": [
+     33
+    ],
+    "response": [
+     35
+    ],
+    "external": [
+     37
+    ],
+    "signals.": [
+     38
+    ],
+    "Still,": [
+     39
+    ],
+    "its": [
+     40
+    ],
+    "adoption": [
+     41
+    ],
+    "industry": [
+     43
+    ],
+    "limited": [
+     45
+    ],
+    "by": [
+     46
+    ],
+    "challenges": [
+     47
+    ],
+    "such": [
+     48
+    ],
+    "as": [
+     49
+    ],
+    "communication,": [
+     50
+    ],
+    "security,": [
+     51
+    ],
+    "interoperability,": [
+     52
+    ],
+    "constraints,": [
+     55
+    ],
+    "especially": [
+     56
+    ],
+    "environments": [
+     58
+    ],
+    "requiring": [
+     59
+    ],
+    "real-time": [
+     60,
+     100
+    ],
+    "decision-making.": [
+     61
+    ],
+    "This": [
+     62
+    ],
+    "paper": [
+     63
+    ],
+    "explores": [
+     64
+    ],
+    "how": [
+     65
+    ],
+    "Computing": [
+     67
+    ],
+    "Continuum": [
+     68
+    ],
+    "can": [
+     69
+    ],
+    "help": [
+     70
+    ],
+    "overcome": [
+     71
+    ],
+    "these": [
+     72
+    ],
+    "barriers": [
+     73
+    ],
+    "support": [
+     75,
+     99
+    ],
+    "scalable,": [
+     76
+    ],
+    "flexible,": [
+     77
+    ],
+    "responsive": [
+     79
+    ],
+    "(IDR)": [
+     83
+    ],
+    "systems.": [
+     84
+    ],
+    "We": [
+     85
+    ],
+    "propose": [
+     86
+    ],
+    "a": [
+     87,
+     133
+    ],
+    "reference": [
+     88
+    ],
+    "architecture": [
+     89
+    ],
+    "that": [
+     90
+    ],
+    "integrates": [
+     91
+    ],
+    "key": [
+     92
+    ],
+    "IIoT": [
+     93
+    ],
+    "management": [
+     96,
+     149
+    ],
+    "trends": [
+     97
+    ],
+    "processing": [
+     101
+    ],
+    "system": [
+     103
+    ],
+    "interoperability.": [
+     104
+    ],
+    "A": [
+     105
+    ],
+    "central": [
+     106
+    ],
+    "focus": [
+     107
+    ],
+    "role": [
+     110
+    ],
+    "aggregators": [
+     112
+    ],
+    "importance": [
+     115
+    ],
+    "open": [
+     117
+    ],
+    "innovation": [
+     118
+    ],
+    "cloud": [
+     120
+    ],
+    "service": [
+     121
+    ],
+    "providers": [
+     122
+    ],
+    "adaptive": [
+     125
+    ],
+    "collaborative": [
+     127
+    ],
+    "IDR": [
+     128,
+     140
+    ],
+    "solutions.": [
+     129
+    ],
+    "Our": [
+     130
+    ],
+    "findings": [
+     131
+    ],
+    "offer": [
+     132
+    ],
+    "roadmap": [
+     134
+    ],
+    "for": [
+     135
+    ],
+    "aligning": [
+     136
+    ],
+    "technological": [
+     137
+    ],
+    "advancements": [
+     138
+    ],
+    "with": [
+     139
+    ],
+    "needs,": [
+     141
+    ],
+    "contributing": [
+     142
+    ],
+    "more": [
+     144
+    ],
+    "effective": [
+     145
+    ],
+    "sustainable": [
+     147
+    ],
+    "Industry": [
+     151
+    ],
+    "4.0": [
+     152
+    ],
+    "settings.": [
+     153
+    ]
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5029574322",
+      "display_name": "Atit Bashyal",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1114-8409",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1114-8409"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/visualization",
+       "display_name": "Visualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Atit Bashyal",
+     "raw_affiliation_strings": [
+      "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1114-8409",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5117407500",
+      "display_name": "Pakin Veerachanchai",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0007-1346-9798",
+      "observed_orcids": [
+       "https://orcid.org/0009-0007-1346-9798"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Pakin Veerachanchi",
+     "raw_affiliation_strings": [
+      "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0007-1346-9798",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5066343488",
+      "display_name": "Tina Boroukhian",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8206-5611",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8206-5611"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Tina Boroukhian",
+     "raw_affiliation_strings": [
+      "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5021204573",
+      "display_name": "Hendro Wicaksono",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5518-3375",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5518-3375"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Hendro Wicaksono",
+     "raw_affiliation_strings": [
+      "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-5518-3375",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social & Decision Sciences, Constructor University, Campus Ring 1, Bremen, 28759, Bremen, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    }
+   ],
+   "cited_by_count": 5
+  },
+  {
+   "title": "An ICT architecture for enabling ancillary services in Distributed Renewable Energy Sources based on the SGAM framework",
+   "doi": "https://doi.org/10.1186/s42162-022-00189-5",
+   "publication_year": 2022,
+   "primary_location": {
+    "id": "doi:10.1186/s42162-022-00189-5",
+    "doi": "https://doi.org/10.1186/s42162-022-00189-5",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1186/s42162-022-00189-5",
+    "pdf_url": "https://energyinformatics.springeropen.com/track/pdf/10.1186/s42162-022-00189-5",
+    "source": {
+     "id": "https://openalex.org/S3035173479",
+     "display_name": "Energy Informatics",
+     "issn_l": "2520-8942",
+     "issn": [
+      "2520-8942"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energy Informatics",
+    "raw_type": "journal-article"
+   },
+   "best_oa_location": {
+    "id": "doi:10.1186/s42162-022-00189-5",
+    "doi": "https://doi.org/10.1186/s42162-022-00189-5",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1186/s42162-022-00189-5",
+    "pdf_url": "https://energyinformatics.springeropen.com/track/pdf/10.1186/s42162-022-00189-5",
+    "source": {
+     "id": "https://openalex.org/S3035173479",
+     "display_name": "Energy Informatics",
+     "issn_l": "2520-8942",
+     "issn": [
+      "2520-8942"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energy Informatics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Smart": [
+     0,
+     35,
+     90,
+     104,
+     118
+    ],
+    "Grids": [
+     1
+    ],
+    "are": [
+     2
+    ],
+    "electrical": [
+     3,
+     43,
+     49
+    ],
+    "grids": [
+     4
+    ],
+    "that": [
+     5,
+     124
+    ],
+    "require": [
+     6
+    ],
+    "a": [
+     7,
+     76,
+     126,
+     160,
+     165,
+     236
+    ],
+    "decentralised": [
+     8
+    ],
+    "way": [
+     9
+    ],
+    "of": [
+     10,
+     22,
+     27,
+     48,
+     69,
+     102,
+     132,
+     138,
+     159,
+     162,
+     181,
+     188,
+     199,
+     241
+    ],
+    "controlling": [
+     11,
+     174
+    ],
+    "electric": [
+     12
+    ],
+    "power": [
+     13
+    ],
+    "conditioning": [
+     14
+    ],
+    "and": [
+     15,
+     20,
+     46,
+     129,
+     140,
+     142,
+     147,
+     173,
+     184,
+     230,
+     239
+    ],
+    "thereby": [
+     16
+    ],
+    "control": [
+     17
+    ],
+    "the": [
+     18,
+     25,
+     34,
+     58,
+     67,
+     100,
+     103,
+     114,
+     136,
+     157,
+     171,
+     179,
+     186,
+     194,
+     197,
+     200,
+     204,
+     213,
+     234,
+     250
+    ],
+    "production": [
+     19
+    ],
+    "distribution": [
+     21
+    ],
+    "energy.": [
+     23
+    ],
+    "Yet,": [
+     24
+    ],
+    "integration": [
+     26,
+     158
+    ],
+    "Distributed": [
+     28
+    ],
+    "Renewable": [
+     29
+    ],
+    "Energy": [
+     30
+    ],
+    "Sources": [
+     31
+    ],
+    "(DRESs)": [
+     32
+    ],
+    "in": [
+     33,
+     88,
+     117,
+     178,
+     185,
+     215
+    ],
+    "Grid": [
+     36,
+     105,
+     119
+    ],
+    "introduces": [
+     37
+    ],
+    "new": [
+     38
+    ],
+    "challenges": [
+     39
+    ],
+    "with": [
+     40,
+     164
+    ],
+    "regards": [
+     41
+    ],
+    "to": [
+     42,
+     64,
+     80,
+     86,
+     203
+    ],
+    "grid": [
+     44,
+     61,
+     246
+    ],
+    "balancing": [
+     45
+    ],
+    "storing": [
+     47
+    ],
+    "energy,": [
+     50
+    ],
+    "as": [
+     51,
+     53
+    ],
+    "well": [
+     52
+    ],
+    "additional": [
+     54
+    ],
+    "monetary": [
+     55
+    ],
+    "costs.": [
+     56
+    ],
+    "Furthermore,": [
+     57
+    ],
+    "future": [
+     59,
+     89
+    ],
+    "smart": [
+     60
+    ],
+    "also": [
+     62
+    ],
+    "has": [
+     63,
+     150,
+     248
+    ],
+    "take": [
+     65
+    ],
+    "over": [
+     66
+    ],
+    "provision": [
+     68
+    ],
+    "Ancillary": [
+     70
+    ],
+    "Services": [
+     71
+    ],
+    "(ASs).": [
+     72
+    ],
+    "In": [
+     73
+    ],
+    "this": [
+     74,
+     133,
+     226
+    ],
+    "paper,": [
+     75
+    ],
+    "distributed": [
+     77
+    ],
+    "ICT": [
+     78
+    ],
+    "infrastructure": [
+     79,
+     96
+    ],
+    "solve": [
+     81
+    ],
+    "such": [
+     82
+    ],
+    "challenges,": [
+     83
+    ],
+    "specifically": [
+     84
+    ],
+    "related": [
+     85
+    ],
+    "ASs": [
+     87
+    ],
+    "Grids,": [
+     91
+    ],
+    "is": [
+     92,
+     97,
+     111,
+     206
+    ],
+    "described.": [
+     93
+    ],
+    "The": [
+     94,
+     153
+    ],
+    "proposed": [
+     95,
+     201
+    ],
+    "developed": [
+     98
+    ],
+    "on": [
+     99,
+     249
+    ],
+    "basis": [
+     101
+    ],
+    "Architecture": [
+     106
+    ],
+    "Model": [
+     107
+    ],
+    "(SGAM)": [
+     108
+    ],
+    "framework,": [
+     109
+    ],
+    "which": [
+     110
+    ],
+    "defined": [
+     112
+    ],
+    "by": [
+     113,
+     219,
+     232
+    ],
+    "European": [
+     115
+    ],
+    "Commission": [
+     116
+    ],
+    "Mandate": [
+     120
+    ],
+    "M/490.": [
+     121
+    ],
+    "A": [
+     122
+    ],
+    "testbed": [
+     123,
+     205,
+     251
+    ],
+    "provides": [
+     125
+    ],
+    "flexible,": [
+     127
+    ],
+    "secure,": [
+     128
+    ],
+    "low-cost": [
+     130
+    ],
+    "version": [
+     131
+    ],
+    "architecture,": [
+     134
+    ],
+    "illustrating": [
+     135
+    ],
+    "separation": [
+     137
+    ],
+    "systems": [
+     139
+    ],
+    "responsibilities,": [
+     141
+    ],
+    "supporting": [
+     143
+    ],
+    "both": [
+     144
+    ],
+    "emulated": [
+     145
+    ],
+    "DRESs": [
+     146,
+     163
+    ],
+    "real": [
+     148
+    ],
+    "hardware": [
+     149
+    ],
+    "been": [
+     151
+    ],
+    "developed.": [
+     152
+    ],
+    "resulting": [
+     154
+    ],
+    "system": [
+     155,
+     190,
+     195
+    ],
+    "supports": [
+     156
+    ],
+    "variety": [
+     161,
+     240
+    ],
+    "secure": [
+     166
+    ],
+    "two-way": [
+     167
+    ],
+    "communication": [
+     168
+    ],
+    "channel": [
+     169
+    ],
+    "between": [
+     170
+    ],
+    "monitoring": [
+     172
+    ],
+    "components.": [
+     175
+    ],
+    "It": [
+     176
+    ],
+    "assists": [
+     177
+    ],
+    "analysis": [
+     180
+    ],
+    "various": [
+     182
+    ],
+    "inter-operabilities": [
+     183
+    ],
+    "verification": [
+     187
+    ],
+    "eventual": [
+     189
+    ],
+    "designs.": [
+     191
+    ],
+    "To": [
+     192
+    ],
+    "validate": [
+     193
+    ],
+    "design,": [
+     196
+    ],
+    "mapping": [
+     198
+    ],
+    "architecture": [
+     202,
+     214
+    ],
+    "presented.": [
+     207
+    ],
+    "Further": [
+     208
+    ],
+    "work": [
+     209
+    ],
+    "will": [
+     210
+    ],
+    "help": [
+     211
+    ],
+    "improve": [
+     212
+    ],
+    "two": [
+     216
+    ],
+    "directions;": [
+     217
+    ],
+    "first,": [
+     218
+    ],
+    "investigating": [
+     220,
+     233
+    ],
+    "specific-purpose": [
+     221
+    ],
+    "use": [
+     222
+    ],
+    "cases,": [
+     223
+    ],
+    "instantiated": [
+     224
+    ],
+    "using": [
+     225
+    ],
+    "more": [
+     227
+    ],
+    "generic": [
+     228
+    ],
+    "framework;": [
+     229
+    ],
+    "second,": [
+     231
+    ],
+    "effects": [
+     235
+    ],
+    "realistic": [
+     237
+    ],
+    "number": [
+     238
+    ],
+    "connected": [
+     242
+    ],
+    "devices": [
+     243
+    ],
+    "within": [
+     244
+    ],
+    "different": [
+     245
+    ],
+    "configurations": [
+     247
+    ],
+    "infrastructure.": [
+     252
+    ]
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5080183046",
+      "display_name": "Armin Stocker",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-7937-5822",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7937-5822"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I186354981",
+       "display_name": "University of Passau",
+       "ror": "https://ror.org/05ydjnb78",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I186354981"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/investigation",
+       "display_name": "Investigation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Armin Stocker",
+     "raw_affiliation_strings": [
+      "Computer Networks and Computer Communications, University of Passau, Passau, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-7937-5822",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computer Networks and Computer Communications, University of Passau, Passau, Germany",
+       "institution_ids": [
+        "https://openalex.org/I186354981"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5049725190",
+      "display_name": "Ali Mohamed Alshawish",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0723-7858",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0723-7858"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I186354981",
+       "display_name": "University of Passau",
+       "ror": "https://ror.org/05ydjnb78",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I186354981"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/investigation",
+       "display_name": "Investigation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Ali Alshawish",
+     "raw_affiliation_strings": [
+      "Computer Networks and Computer Communications, University of Passau, Passau, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computer Networks and Computer Communications, University of Passau, Passau, Germany",
+       "institution_ids": [
+        "https://openalex.org/I186354981"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5006572375",
+      "display_name": "Martin C. Bor",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8694-1666",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8694-1666"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I67415387",
+       "display_name": "Lancaster University",
+       "ror": "https://ror.org/04f2nsd36",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/investigation",
+       "display_name": "Investigation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Martin Bor",
+     "raw_affiliation_strings": [
+      "School of Computing and Communications, Lancaster University, Lancaster, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Computing and Communications, Lancaster University, Lancaster, UK",
+       "institution_ids": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5045063642",
+      "display_name": "John Edward Vidler",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3442-6862",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3442-6862"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I67415387",
+       "display_name": "Lancaster University",
+       "ror": "https://ror.org/04f2nsd36",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/investigation",
+       "display_name": "Investigation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "John Vidler",
+     "raw_affiliation_strings": [
+      "School of Computing and Communications, Lancaster University, Lancaster, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Computing and Communications, Lancaster University, Lancaster, UK",
+       "institution_ids": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5000804944",
+      "display_name": "Antonios Gouglidis",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-4702-3942",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4702-3942"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I67415387",
+       "display_name": "Lancaster University",
+       "ror": "https://ror.org/04f2nsd36",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Antonios Gouglidis",
+     "raw_affiliation_strings": [
+      "School of Computing and Communications, Lancaster University, Lancaster, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Computing and Communications, Lancaster University, Lancaster, UK",
+       "institution_ids": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5090660772",
+      "display_name": "Andrew C. Scott",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1998-3508",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1998-3508"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I67415387",
+       "display_name": "Lancaster University",
+       "ror": "https://ror.org/04f2nsd36",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      }
+     ],
+     "raw_author_name": "Andrew Scott",
+     "raw_affiliation_strings": [
+      "School of Computing and Communications, Lancaster University, Lancaster, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Computing and Communications, Lancaster University, Lancaster, UK",
+       "institution_ids": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021412159",
+      "display_name": "Angelos K. Marnerides",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-7996-6216",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7996-6216"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I67415387",
+       "display_name": "Lancaster University",
+       "ror": "https://ror.org/04f2nsd36",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I67415387"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I7882870",
+       "display_name": "University of Glasgow",
+       "ror": "https://ror.org/00vtgdb53",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I7882870"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      }
+     ],
+     "raw_author_name": "Angelos Marnerides",
+     "raw_affiliation_strings": [
+      "School of Computing Science, University of Glasgow, Glasgow, UK",
+      "School of Computing and Communications, Lancaster University, Lancaster, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Computing Science, University of Glasgow, Glasgow, UK",
+       "institution_ids": [
+        "https://openalex.org/I7882870"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Computing and Communications, Lancaster University, Lancaster, UK",
+       "institution_ids": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5085867563",
+      "display_name": "Hermann de Meer",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-3466-8135",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3466-8135"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I186354981",
+       "display_name": "University of Passau",
+       "ror": "https://ror.org/05ydjnb78",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I186354981"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Hermann De Meer",
+     "raw_affiliation_strings": [
+      "Computer Networks and Computer Communications, University of Passau, Passau, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computer Networks and Computer Communications, University of Passau, Passau, Germany",
+       "institution_ids": [
+        "https://openalex.org/I186354981"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5030962937",
+      "display_name": "David Hutchison",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6052-0559",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6052-0559"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I67415387",
+       "display_name": "Lancaster University",
+       "ror": "https://ror.org/04f2nsd36",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "David Hutchison",
+     "raw_affiliation_strings": [
+      "School of Computing and Communications, Lancaster University, Lancaster, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Computing and Communications, Lancaster University, Lancaster, UK",
+       "institution_ids": [
+        "https://openalex.org/I67415387"
+       ]
+      }
+     ]
+    }
+   ],
+   "cited_by_count": 8
+  },
+  {
+   "title": "Artificial-intelligence-enabled dynamic demand response system for maximizing the use of renewable electricity in production processes",
+   "doi": "https://doi.org/10.1007/s00170-024-13372-7",
+   "publication_year": 2024,
+   "primary_location": {
+    "id": "doi:10.1007/s00170-024-13372-7",
+    "doi": "https://doi.org/10.1007/s00170-024-13372-7",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/s00170-024-13372-7",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00170-024-13372-7.pdf",
+    "source": {
+     "id": "https://openalex.org/S77056576",
+     "display_name": "The International Journal of Advanced Manufacturing Technology",
+     "issn_l": "0268-3768",
+     "issn": [
+      "0268-3768",
+      "1433-3015"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The International Journal of Advanced Manufacturing Technology",
+    "raw_type": "journal-article"
+   },
+   "best_oa_location": {
+    "id": "doi:10.1007/s00170-024-13372-7",
+    "doi": "https://doi.org/10.1007/s00170-024-13372-7",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/s00170-024-13372-7",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00170-024-13372-7.pdf",
+    "source": {
+     "id": "https://openalex.org/S77056576",
+     "display_name": "The International Journal of Advanced Manufacturing Technology",
+     "issn_l": "0268-3768",
+     "issn": [
+      "0268-3768",
+      "1433-3015"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The International Journal of Advanced Manufacturing Technology",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     142
+    ],
+    "transition": [
+     1
+    ],
+    "towards": [
+     2
+    ],
+    "renewable": [
+     3
+    ],
+    "electricity": [
+     4,
+     12,
+     69,
+     74,
+     134
+    ],
+    "provides": [
+     5
+    ],
+    "opportunities": [
+     6
+    ],
+    "for": [
+     7,
+     57,
+     92,
+     112,
+     129,
+     153,
+     159,
+     198
+    ],
+    "manufacturing": [
+     8,
+     28,
+     228,
+     238
+    ],
+    "companies": [
+     9
+    ],
+    "to": [
+     10,
+     35,
+     72,
+     226,
+     247
+    ],
+    "save": [
+     11
+    ],
+    "costs": [
+     13,
+     70
+    ],
+    "through": [
+     14
+    ],
+    "participating": [
+     15
+    ],
+    "in": [
+     16,
+     176,
+     179,
+     214
+    ],
+    "demand": [
+     17,
+     23,
+     59
+    ],
+    "response": [
+     18,
+     24,
+     60
+    ],
+    "programs.": [
+     19
+    ],
+    "End-to-end": [
+     20
+    ],
+    "implementation": [
+     21
+    ],
+    "of": [
+     22,
+     47,
+     210
+    ],
+    "systems": [
+     25
+    ],
+    "focusing": [
+     26
+    ],
+    "on": [
+     27,
+     104
+    ],
+    "power": [
+     29,
+     113,
+     161
+    ],
+    "consumers": [
+     30
+    ],
+    "is": [
+     31
+    ],
+    "still": [
+     32
+    ],
+    "challenging": [
+     33
+    ],
+    "due": [
+     34,
+     246
+    ],
+    "multiple": [
+     36,
+     108
+    ],
+    "stakeholders": [
+     37
+    ],
+    "and": [
+     38,
+     44,
+     66,
+     106,
+     116,
+     119,
+     155,
+     170,
+     195,
+     200,
+     223
+    ],
+    "subsystems": [
+     39
+    ],
+    "that": [
+     40,
+     62,
+     83,
+     145,
+     188,
+     232,
+     240
+    ],
+    "generate": [
+     41
+    ],
+    "a": [
+     42,
+     58,
+     79,
+     220
+    ],
+    "heterogeneous": [
+     43,
+     94
+    ],
+    "large": [
+     45
+    ],
+    "amount": [
+     46
+    ],
+    "data.": [
+     48
+    ],
+    "This": [
+     49,
+     101
+    ],
+    "work": [
+     50
+    ],
+    "develops": [
+     51
+    ],
+    "an": [
+     52,
+     85
+    ],
+    "approach": [
+     53,
+     191
+    ],
+    "utilizing": [
+     54
+    ],
+    "artificial": [
+     55
+    ],
+    "intelligence": [
+     56
+    ],
+    "system": [
+     61,
+     213,
+     235
+    ],
+    "optimizes": [
+     63
+    ],
+    "industrial": [
+     64,
+     217
+    ],
+    "consumers’": [
+     65
+    ],
+    "prosumers’": [
+     67
+    ],
+    "production-related": [
+     68
+    ],
+    "according": [
+     71
+    ],
+    "time-variable": [
+     73
+    ],
+    "tariffs.": [
+     75
+    ],
+    "It": [
+     76,
+     230
+    ],
+    "also": [
+     77,
+     120
+    ],
+    "proposes": [
+     78
+    ],
+    "semantic": [
+     80,
+     89
+    ],
+    "middleware": [
+     81
+    ],
+    "architecture": [
+     82
+    ],
+    "utilizes": [
+     84
+    ],
+    "ontology": [
+     86
+    ],
+    "as": [
+     87,
+     124,
+     126,
+     137
+    ],
+    "the": [
+     88,
+     98,
+     146,
+     180,
+     189,
+     208,
+     211,
+     215,
+     233,
+     237
+    ],
+    "integration": [
+     90
+    ],
+    "model": [
+     91,
+     150
+    ],
+    "handling": [
+     93
+    ],
+    "data": [
+     95
+    ],
+    "models": [
+     96,
+     111,
+     173
+    ],
+    "between": [
+     97
+    ],
+    "system’s": [
+     99
+    ],
+    "modules.": [
+     100
+    ],
+    "paper": [
+     102,
+     206
+    ],
+    "reports": [
+     103
+    ],
+    "developing": [
+     105
+    ],
+    "evaluating": [
+     107
+    ],
+    "machine": [
+     109
+    ],
+    "learning": [
+     110,
+     128
+    ],
+    "generation": [
+     114,
+     162
+    ],
+    "forecasting": [
+     115
+    ],
+    "load": [
+     117,
+     177
+    ],
+    "prediction,": [
+     118
+    ],
+    "mixed-integer": [
+     121
+    ],
+    "linear": [
+     122
+    ],
+    "programming": [
+     123
+    ],
+    "well": [
+     125
+    ],
+    "reinforcement": [
+     127
+    ],
+    "production": [
+     130,
+     202
+    ],
+    "optimization": [
+     131
+    ],
+    "considering": [
+     132
+    ],
+    "dynamic": [
+     133,
+     201
+    ],
+    "pricing": [
+     135
+    ],
+    "represented": [
+     136
+    ],
+    "Green": [
+     138
+    ],
+    "Electricity": [
+     139
+    ],
+    "Index": [
+     140
+    ],
+    "(GEI).": [
+     141
+    ],
+    "experiments": [
+     143
+    ],
+    "show": [
+     144
+    ],
+    "hybrid": [
+     147
+    ],
+    "auto-regressive": [
+     148
+    ],
+    "long-short-term-memory": [
+     149
+    ],
+    "performs": [
+     151
+    ],
+    "best": [
+     152,
+     175
+    ],
+    "solar": [
+     154
+    ],
+    "convolutional": [
+     156
+    ],
+    "neural": [
+     157
+    ],
+    "networks": [
+     158
+    ],
+    "wind": [
+     160
+    ],
+    "forecasting.": [
+     163
+    ],
+    "Random": [
+     164
+    ],
+    "forest,": [
+     165
+    ],
+    "k": [
+     166
+    ],
+    "-nearest": [
+     167
+    ],
+    "neighbors,": [
+     168
+    ],
+    "ridge,": [
+     169
+    ],
+    "gradient-boosting": [
+     171
+    ],
+    "regression": [
+     172
+    ],
+    "perform": [
+     174
+    ],
+    "prediction": [
+     178
+    ],
+    "considered": [
+     181
+    ],
+    "use": [
+     182
+    ],
+    "cases.": [
+     183
+    ],
+    "Furthermore,": [
+     184
+    ],
+    "this": [
+     185,
+     205
+    ],
+    "research": [
+     186
+    ],
+    "found": [
+     187
+    ],
+    "reinforcement-learning-based": [
+     190
+    ],
+    "can": [
+     192
+    ],
+    "provide": [
+     193
+    ],
+    "generic": [
+     194
+    ],
+    "scalable": [
+     196
+    ],
+    "solutions": [
+     197
+    ],
+    "complex": [
+     199
+    ],
+    "environments.": [
+     203
+    ],
+    "Additionally,": [
+     204
+    ],
+    "presents": [
+     207
+    ],
+    "validation": [
+     209
+    ],
+    "developed": [
+     212,
+     234
+    ],
+    "German": [
+     216
+    ],
+    "environment,": [
+     218
+    ],
+    "involving": [
+     219
+    ],
+    "utility": [
+     221
+    ],
+    "company": [
+     222,
+     239
+    ],
+    "two": [
+     224
+    ],
+    "small": [
+     225
+    ],
+    "medium-sized": [
+     227
+    ],
+    "companies.": [
+     229
+    ],
+    "shows": [
+     231
+    ],
+    "benefits": [
+     236
+    ],
+    "implements": [
+     241
+    ],
+    "fine-grained": [
+     242
+    ],
+    "process": [
+     243
+    ],
+    "scheduling": [
+     244
+    ],
+    "most": [
+     245
+    ],
+    "its": [
+     248
+    ],
+    "flexible": [
+     249
+    ],
+    "rescheduling": [
+     250
+    ],
+    "capacities.": [
+     251
+    ]
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5021204573",
+      "display_name": "Hendro Wicaksono",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5518-3375",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5518-3375"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Hendro Wicaksono",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, 28759, Bremen, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, 28759, Bremen, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5063607494",
+      "display_name": "Martin Trat",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0006-7911-7050",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-7911-7050"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143379178",
+       "display_name": "FZI Research Center for Information Technology",
+       "ror": "https://ror.org/04kdh6x72",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Martin Trat",
+     "raw_affiliation_strings": [
+      "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0006-7911-7050",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany",
+       "institution_ids": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5029574322",
+      "display_name": "Atit Bashyal",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1114-8409",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1114-8409"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Atit Bashyal",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, 28759, Bremen, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, 28759, Bremen, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5066343488",
+      "display_name": "Tina Boroukhian",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8206-5611",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8206-5611"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193619901",
+       "display_name": "Constructor University",
+       "ror": "https://ror.org/02yrs2n53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Tina Boroukhian",
+     "raw_affiliation_strings": [
+      "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, 28759, Bremen, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Business, Social and Decision Sciences, Constructor University, Campus Ring 1, 28759, Bremen, Germany",
+       "institution_ids": [
+        "https://openalex.org/I193619901"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5066550709",
+      "display_name": "Mine Felder",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143379178",
+       "display_name": "FZI Research Center for Information Technology",
+       "ror": "https://ror.org/04kdh6x72",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Mine Felder",
+     "raw_affiliation_strings": [
+      "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany",
+       "institution_ids": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5103797884",
+      "display_name": "Mischa Ahrens",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-7726-4261",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7726-4261"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143379178",
+       "display_name": "FZI Research Center for Information Technology",
+       "ror": "https://ror.org/04kdh6x72",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Mischa Ahrens",
+     "raw_affiliation_strings": [
+      "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany",
+       "institution_ids": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5040549568",
+      "display_name": "Janek Bender",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143379178",
+       "display_name": "FZI Research Center for Information Technology",
+       "ror": "https://ror.org/04kdh6x72",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      }
+     ],
+     "raw_author_name": "Janek Bender",
+     "raw_affiliation_strings": [
+      "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany",
+       "institution_ids": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5027094488",
+      "display_name": "Sebastian Groß",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5346-869X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5346-869X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143379178",
+       "display_name": "FZI Research Center for Information Technology",
+       "ror": "https://ror.org/04kdh6x72",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      }
+     ],
+     "raw_author_name": "Sebastian Groß",
+     "raw_affiliation_strings": [
+      "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany",
+       "institution_ids": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5049860860",
+      "display_name": "Daniel Steiner",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1061-9064",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1061-9064"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143379178",
+       "display_name": "FZI Research Center for Information Technology",
+       "ror": "https://ror.org/04kdh6x72",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      }
+     ],
+     "raw_author_name": "Daniel Steiner",
+     "raw_affiliation_strings": [
+      "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Haid-und-Neu-Str. 10-14, 76131, Karlsruhe, Baden-Württemberg, Germany",
+       "institution_ids": [
+        "https://openalex.org/I143379178"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057792095",
+      "display_name": "Christoph July",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210111492",
+       "display_name": "Devolo (Germany)",
+       "ror": "https://ror.org/01ymrn657",
+       "country_code": "DE",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210111492"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Christoph July",
+     "raw_affiliation_strings": [
+      "devolo AG, Charlottenburger Allee 67, 52068, Aachen, North Rhine-Westphalia, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "devolo AG, Charlottenburger Allee 67, 52068, Aachen, North Rhine-Westphalia, Germany",
+       "institution_ids": [
+        "https://openalex.org/I4210111492"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5094219568",
+      "display_name": "Christoph Dorus",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Christoph Dorus",
+     "raw_affiliation_strings": [
+      "StromDAO GmbH, Gerhard Weiser Ring 29, 69256, Mauer, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "StromDAO GmbH, Gerhard Weiser Ring 29, 69256, Mauer, Baden-Württemberg, Germany",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5069895242",
+      "display_name": "Thorsten Zoerner",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      }
+     ],
+     "raw_author_name": "Thorsten Zoerner",
+     "raw_affiliation_strings": [
+      "StromDAO GmbH, Gerhard Weiser Ring 29, 69256, Mauer, Baden-Württemberg, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "StromDAO GmbH, Gerhard Weiser Ring 29, 69256, Mauer, Baden-Württemberg, Germany",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "cited_by_count": 58
+  }
+ ]
+}

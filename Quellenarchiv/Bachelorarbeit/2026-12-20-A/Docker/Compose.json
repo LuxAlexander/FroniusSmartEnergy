@@ -1,0 +1,8 @@
+{
+ "source": "https://docs.docker.com/compose/how-tos/startup-order/",
+ "resolved": "https://docs.docker.com/compose/how-tos/startup-order/",
+ "captured": "2026-12-20T20:37:08.227620+01:00",
+ "sha256": "45e7fff3878978dc6c34427e9490aecbb49905c4dfab73f825d52580a2b7ef8c",
+ "mime": "text/html",
+ "match": "service_healthy"
+}

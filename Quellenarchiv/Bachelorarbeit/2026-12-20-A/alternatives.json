@@ -1,0 +1,1607 @@
+{
+ "url": "https://api.openalex.org/works?filter=doi%3A10.51976%2Fijari.1012210%7C10.32703%2F2617-9040-2020-35-14%7C10.18280%2Fjesa.560311%7C10.4271%2F2022-01-0169%7C10.5109%2F7236892%7C10.1016%2Fj.compind.2025.104354%7C10.1016%2Fj.joitmc.2025.100678%7C10.1016%2Fj.solener.2018.12.005%7C10.1016%2Fj.apenergy.2021.117504%7C10.1016%2Fj.apenergy.2021.118139%7C10.1016%2Fj.apenergy.2020.114803%7C10.1109%2Ftia.2024.3384480%7C10.1109%2Fmsec.2023.3247374%7C10.1016%2Fj.egyr.2019.12.008%7C10.1016%2Fj.egyai.2020.100007%7C10.1016%2Fj.erss.2023.103113%7C10.1016%2Fj.segy.2023.100118%7C10.2218%2Fijdc.v12i2.509&select=doi%2Clocations&per_page=30",
+ "results": [
+  {
+   "doi": "https://doi.org/10.1016/j.egyr.2019.12.008",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.egyr.2019.12.008",
+     "doi": "https://doi.org/10.1016/j.egyr.2019.12.008",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.egyr.2019.12.008",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2352484719310911/pdf",
+     "source": {
+      "id": "https://openalex.org/S2898434319",
+      "display_name": "Energy Reports",
+      "issn_l": "2352-4847",
+      "issn": [
+       "2352-4847"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "poland-100",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Energy Reports",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:572a18627244463ab1da16d7f827d444",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/572a18627244463ab1da16d7f827d444",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Energy Reports, Vol 6, Iss , Pp 418-426 (2020)",
+     "raw_type": "article"
+    },
+    {
+     "id": "pmh:oai:econstor.eu:10419/244044",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/10419/244044",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401696",
+      "display_name": "Econstor (Econstor)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "doc-type:article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apenergy.2021.118139",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.apenergy.2021.118139",
+     "doi": "https://doi.org/10.1016/j.apenergy.2021.118139",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.apenergy.2021.118139",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S030626192101415X/pdf",
+     "source": {
+      "id": "https://openalex.org/S109565702",
+      "display_name": "Applied Energy",
+      "issn_l": "0306-2619",
+      "issn": [
+       "0306-2619",
+       "1872-9118"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-3",
+       "ki-jl-1",
+       "norway-1",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw",
+       "xinrui-top"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Applied Energy",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:DiVA.org:uu-459125",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-459125",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402042",
+      "display_name": "Uppsala University Publications (Uppsala University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I123387679",
+      "host_organization_name": "Uppsala University",
+      "host_organization_lineage": [
+       "https://openalex.org/I123387679"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.egyai.2020.100007",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.egyai.2020.100007",
+     "doi": "https://doi.org/10.1016/j.egyai.2020.100007",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.egyai.2020.100007",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666546820300070/pdf",
+     "source": {
+      "id": "https://openalex.org/S4210241048",
+      "display_name": "Energy and AI",
+      "issn_l": "2666-5468",
+      "issn": [
+       "2666-5468"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "poland-20"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Energy and AI",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:ub-madoc.bib.uni-mannheim.de:55378",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://madoc.bib.uni-mannheim.de/55378/1/1-s2.0-S2666546820300070-main.pdf",
+     "pdf_url": "https://madoc.bib.uni-mannheim.de/55378/1/1-s2.0-S2666546820300070-main.pdf",
+     "source": {
+      "id": "https://openalex.org/S4377196315",
+      "display_name": "MADOC (University of Mannheim)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I177802217",
+      "host_organization_name": "University of Mannheim",
+      "host_organization_lineage": [
+       "https://openalex.org/I177802217"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "acceptedVersion",
+     "is_accepted": true,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Zeitschriftenartikel"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:1d5ac720732a4fffa2e3617a2095c635",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/1d5ac720732a4fffa2e3617a2095c635",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Energy and AI, Vol 1, Iss , Pp 100007- (2020)",
+     "raw_type": "article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apenergy.2021.117504",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.apenergy.2021.117504",
+     "doi": "https://doi.org/10.1016/j.apenergy.2021.117504",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.apenergy.2021.117504",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0306261921008874/pdf",
+     "source": {
+      "id": "https://openalex.org/S109565702",
+      "display_name": "Applied Energy",
+      "issn_l": "0306-2619",
+      "issn": [
+       "0306-2619",
+       "1872-9118"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-3",
+       "ki-jl-1",
+       "norway-1",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw",
+       "xinrui-top"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Applied Energy",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:infoscience.epfl.ch:287727",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://infoscience.epfl.ch/record/287727",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400487",
+      "display_name": "Infoscience (Ecole Polytechnique Fédérale de Lausanne)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I5124864",
+      "host_organization_name": "École Polytechnique Fédérale de Lausanne",
+      "host_organization_lineage": [
+       "https://openalex.org/I5124864"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "research article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.solener.2018.12.005",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.solener.2018.12.005",
+     "doi": "https://doi.org/10.1016/j.solener.2018.12.005",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.solener.2018.12.005",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S5745031",
+      "display_name": "Solar Energy",
+      "issn_l": "0038-092X",
+      "issn": [
+       "0038-092X",
+       "1471-1257"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-2",
+       "ki-jl-2",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw",
+       "xinrui-top"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Solar Energy",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:arrow.tudublin.ie:engscheleart2-1297",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://arrow.tudublin.ie/engscheleart2/269",
+     "pdf_url": "https://arrow.tudublin.ie/context/engscheleart2/article/1297/viewcontent/Performance_of_a_campus_photovoltaic_electric_vehicle_charging_station_in_a_temperate_climate.pdf",
+     "source": {
+      "id": "https://openalex.org/S4377196307",
+      "display_name": "Arrow - TU Dublin (Technological University Dublin)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4210144925",
+      "host_organization_name": "Technological University Dublin",
+      "host_organization_lineage": [
+       "https://openalex.org/I4210144925"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Articles",
+     "raw_type": "article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1109/msec.2023.3247374",
+   "locations": [
+    {
+     "id": "doi:10.1109/msec.2023.3247374",
+     "doi": "https://doi.org/10.1109/msec.2023.3247374",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/msec.2023.3247374",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S61906035",
+      "display_name": "IEEE Security & Privacy",
+      "issn_l": "1540-7993",
+      "issn": [
+       "1540-7993",
+       "1558-4046"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-b",
+       "jufo-2",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "IEEE Security &amp; Privacy",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:arXiv.org:2302.12781",
+     "doi": "https://doi.org/10.48550/arxiv.2302.12781",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2302.12781",
+     "pdf_url": "https://arxiv.org/pdf/2302.12781",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    {
+     "id": "doi:10.13140/rg.2.2.19996.56966",
+     "doi": "https://doi.org/10.13140/rg.2.2.19996.56966",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.13140/rg.2.2.19996.56966",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "article-journal"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.segy.2023.100118",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.segy.2023.100118",
+     "doi": "https://doi.org/10.1016/j.segy.2023.100118",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.segy.2023.100118",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666955223000254/pdf",
+     "source": {
+      "id": "https://openalex.org/S4210228472",
+      "display_name": "Smart Energy",
+      "issn_l": "2666-9552",
+      "issn": [
+       "2666-9552"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "poland-20"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Smart Energy",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:https://api.nva.unit.no/publication/0198cc5a41eb-8ad6e8d2-f18a-4675-a507-c1ce4b2aba7c",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://hdl.handle.net/11250/5215106",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S7407153562",
+      "display_name": "NVA (Nasjonalt vitenarkiv)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apenergy.2020.114803",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.apenergy.2020.114803",
+     "doi": "https://doi.org/10.1016/j.apenergy.2020.114803",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.apenergy.2020.114803",
+     "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0306261920303159",
+     "source": {
+      "id": "https://openalex.org/S109565702",
+      "display_name": "Applied Energy",
+      "issn_l": "0306-2619",
+      "issn": [
+       "0306-2619",
+       "1872-9118"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-3",
+       "ki-jl-1",
+       "norway-1",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw",
+       "xinrui-top"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "acceptedVersion",
+     "is_accepted": true,
+     "is_published": false,
+     "raw_source_name": "Applied Energy",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:osti.gov:1692260",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://www.osti.gov/biblio/1692260",
+     "pdf_url": "https://www.osti.gov/servlets/purl/1659836",
+     "source": {
+      "id": "https://openalex.org/S4306402487",
+      "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I139351228",
+      "host_organization_name": "Office of Scientific and Technical Information",
+      "host_organization_lineage": [
+       "https://openalex.org/I139351228"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    },
+    {
+     "id": "pmh:oai:osti.gov:1659836",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://www.osti.gov/biblio/1659836",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402487",
+      "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I139351228",
+      "host_organization_name": "Office of Scientific and Technical Information",
+      "host_organization_lineage": [
+       "https://openalex.org/I139351228"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.erss.2023.103113",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.erss.2023.103113",
+     "doi": "https://doi.org/10.1016/j.erss.2023.103113",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.erss.2023.103113",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764593084",
+      "display_name": "Energy Research & Social Science",
+      "issn_l": "2214-6296",
+      "issn": [
+       "2214-6296",
+       "2214-6326"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "fnege-4",
+       "jufo-2",
+       "ki-jl-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw",
+       "xinrui-top"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Energy Research &amp; Social Science",
+     "raw_type": "journal-article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.compind.2025.104354",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.compind.2025.104354",
+     "doi": "https://doi.org/10.1016/j.compind.2025.104354",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.compind.2025.104354",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0166361525001198/pdf",
+     "source": {
+      "id": "https://openalex.org/S60779006",
+      "display_name": "Computers in Industry",
+      "issn_l": "0166-3615",
+      "issn": [
+       "0166-3615",
+       "1872-6194"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-2",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw",
+       "xinrui-top"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Computers in Industry",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "doi:10.2139/ssrn.4727742",
+     "doi": "https://doi.org/10.2139/ssrn.4727742",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.2139/ssrn.4727742",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210172589",
+      "display_name": "SSRN Electronic Journal",
+      "issn_l": "1556-5068",
+      "issn": [
+       "1556-5068"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1318003438",
+      "host_organization_name": "RELX Group (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/I1318003438"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "posted-content"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joitmc.2025.100678",
+   "locations": [
+    {
+     "id": "doi:10.1016/j.joitmc.2025.100678",
+     "doi": "https://doi.org/10.1016/j.joitmc.2025.100678",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.joitmc.2025.100678",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2199853125002136/pdf",
+     "source": {
+      "id": "https://openalex.org/S4210222123",
+      "display_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+      "issn_l": "2199-8531",
+      "issn": [
+       "2199-8531"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "norway-1",
+       "poland-40",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:282659d677414e5eae8319a7560182d1",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/282659d677414e5eae8319a7560182d1",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Open Innovation: Technology, Market and Complexity, Vol 11, Iss 4, Pp 100678- (2025)",
+     "raw_type": "article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.2218/ijdc.v12i2.509",
+   "locations": [
+    {
+     "id": "doi:10.2218/ijdc.v12i2.509",
+     "doi": "https://doi.org/10.2218/ijdc.v12i2.509",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.2218/ijdc.v12i2.509",
+     "pdf_url": "https://www.ijdc.net/article/view/509/488",
+     "source": {
+      "id": "https://openalex.org/S10223069",
+      "display_name": "International Journal of Digital Curation",
+      "issn_l": "1746-8256",
+      "issn": [
+       "1746-8256"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "norway-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310321110",
+      "host_organization_name": "University of Edinburgh",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310321110"
+      ],
+      "host_organization_lineage_names": [
+       "University of Edinburgh"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "International Journal of Digital Curation",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:ora.ox.ac.uk:uuid:970ad8fd-625c-4289-aa54-e8bbcfd8f291",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://ora.ox.ac.uk/objects/uuid:970ad8fd-625c-4289-aa54-e8bbcfd8f291",
+     "pdf_url": "https://ora.ox.ac.uk/objects/uuid:970ad8fd-625c-4289-aa54-e8bbcfd8f291/files/m8819bfc012b6107bee20159662699fc7",
+     "source": {
+      "id": "https://openalex.org/S4306402636",
+      "display_name": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I40120149",
+      "host_organization_name": "University of Oxford",
+      "host_organization_lineage": [
+       "https://openalex.org/I40120149"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Symplectic Elements at Oxford",
+     "raw_type": "Journal article"
+    },
+    {
+     "id": "pmh:oai:ora.ox.ac.uk:uuid:f567f27a-4efb-431e-abcb-07b6e8c03ce2",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://ora.ox.ac.uk/objects/uuid:f567f27a-4efb-431e-abcb-07b6e8c03ce2",
+     "pdf_url": "https://ora.ox.ac.uk/objects/uuid:f567f27a-4efb-431e-abcb-07b6e8c03ce2/files/m12388ab566fe67b41e94aa17e98746e5",
+     "source": {
+      "id": "https://openalex.org/S4306402636",
+      "display_name": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I40120149",
+      "host_organization_name": "University of Oxford",
+      "host_organization_lineage": [
+       "https://openalex.org/I40120149"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "acceptedVersion",
+     "is_accepted": true,
+     "is_published": false,
+     "raw_source_name": "Symplectic Elements at Oxford",
+     "raw_type": "http://purl.org/coar/resource_type/c_5794"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:3202f9e8e20d4c689f47295fcd2898e6",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/3202f9e8e20d4c689f47295fcd2898e6",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "International Journal of Digital Curation, Vol 12, Iss 2 (2018)",
+     "raw_type": "article"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:9244aa4c4fab45a888a55b0a1522c1cc",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/9244aa4c4fab45a888a55b0a1522c1cc",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "EtnoAntropologia, Vol 13, Iss 2 (2026)",
+     "raw_type": "article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.18280/jesa.560311",
+   "locations": [
+    {
+     "id": "doi:10.18280/jesa.560311",
+     "doi": "https://doi.org/10.18280/jesa.560311",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.18280/jesa.560311",
+     "pdf_url": "https://www.iieta.org/download/file/fid/103833",
+     "source": {
+      "id": "https://openalex.org/S4210217094",
+      "display_name": "Journal Européen des Systèmes Automatisés",
+      "issn_l": "1269-6935",
+      "issn": [
+       "1269-6935",
+       "2116-7087"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-3"
+      ],
+      "host_organization": "https://openalex.org/P4310312982",
+      "host_organization_name": "International Information and Engineering Technology Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310312982"
+      ],
+      "host_organization_lineage_names": [
+       "International Information and Engineering Technology Association"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal Européen des Systèmes Automatisés",
+     "raw_type": "journal-article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1109/tia.2024.3384480",
+   "locations": [
+    {
+     "id": "doi:10.1109/tia.2024.3384480",
+     "doi": "https://doi.org/10.1109/tia.2024.3384480",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/tia.2024.3384480",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S192268925",
+      "display_name": "IEEE Transactions on Industry Applications",
+      "issn_l": "0093-9994",
+      "issn": [
+       "0093-9994",
+       "1939-9367"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-b",
+       "jufo-2",
+       "ki-jl-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "IEEE Transactions on Industry Applications",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:osti.gov:2341521",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://www.osti.gov/biblio/2341521",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402487",
+      "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I139351228",
+      "host_organization_name": "Office of Scientific and Technical Information",
+      "host_organization_lineage": [
+       "https://openalex.org/I139351228"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.4271/2022-01-0169",
+   "locations": [
+    {
+     "id": "doi:10.4271/2022-01-0169",
+     "doi": "https://doi.org/10.4271/2022-01-0169",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.4271/2022-01-0169",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306529006",
+      "display_name": "SAE International Journal of Advances and Current Practices in Mobility",
+      "issn_l": "2641-9645",
+      "issn": [
+       "2641-9645"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core"
+      ],
+      "host_organization": "https://openalex.org/P4322614468",
+      "host_organization_name": "SAE International",
+      "host_organization_lineage": [
+       "https://openalex.org/P4322614468"
+      ],
+      "host_organization_lineage_names": [
+       "SAE International"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "SAE International Journal of Advances and Current Practices in Mobility",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:digitalcommons.mtu.edu:michigantech-p-35205",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://digitalcommons.mtu.edu/michigantech-p/15911",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4377196391",
+      "display_name": "Digital Commons - Michigan Tech (Michigan Technological University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I11957088",
+      "host_organization_name": "Michigan Technological University",
+      "host_organization_lineage": [
+       "https://openalex.org/I11957088"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Michigan Tech Publications, Part 1",
+     "raw_type": "text"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.5109/7236892",
+   "locations": [
+    {
+     "id": "doi:10.5109/7236892",
+     "doi": "https://doi.org/10.5109/7236892",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5109/7236892",
+     "pdf_url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7236892/p2515-2525.pdf",
+     "source": {
+      "id": "https://openalex.org/S4210197308",
+      "display_name": "Evergreen",
+      "issn_l": "2189-0420",
+      "issn": [
+       "2189-0420",
+       "2432-5953"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "poland-40",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310313373",
+      "host_organization_name": "Kyushu University",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310313373"
+      ],
+      "host_organization_lineage_names": [
+       "Kyushu University"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Evergreen",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:catalog.lib.kyushu-u.ac.jp:2324/7236892",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/2324/7236892",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400832",
+      "display_name": "Kyushu University Institutional Repository (QIR) (Kyushu University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I135598925",
+      "host_organization_name": "Kyushu University",
+      "host_organization_lineage": [
+       "https://openalex.org/I135598925"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2525",
+     "raw_type": "journal article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.32703/2617-9040-2020-35-14",
+   "locations": [
+    {
+     "id": "doi:10.32703/2617-9040-2020-35-14",
+     "doi": "https://doi.org/10.32703/2617-9040-2020-35-14",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.32703/2617-9040-2020-35-14",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210167842",
+      "display_name": "Collection of scientific works of the State University of Infrastructure and Technologies series Transport Systems and Technologies",
+      "issn_l": "2617-9040",
+      "issn": [
+       "2617-9040",
+       "2617-9059"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "doaj"
+      ],
+      "host_organization": "https://openalex.org/P4310322444",
+      "host_organization_name": "State University of Infrastructure and Technologies",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310322444"
+      ],
+      "host_organization_lineage_names": [
+       "State University of Infrastructure and Technologies"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Collection of scientific works of the State University of Infrastructure and Technologies series \"Transport Systems and Technologies\"",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:ojs2.df.duit.edu.ua:article/226",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://tst.duit.in.ua/index.php/tst/article/view/226",
+     "pdf_url": "https://tst.duit.in.ua/index.php/tst/article/download/226/199",
+     "source": {
+      "id": "https://openalex.org/S4210167842",
+      "display_name": "Collection of scientific works of the State University of Infrastructure and Technologies series Transport Systems and Technologies",
+      "issn_l": "2617-9040",
+      "issn": [
+       "2617-9040",
+       "2617-9059"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "doaj"
+      ],
+      "host_organization": "https://openalex.org/P4310322444",
+      "host_organization_name": "State University of Infrastructure and Technologies",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310322444"
+      ],
+      "host_organization_lineage_names": [
+       "State University of Infrastructure and Technologies"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "10.32703/2617-9040-2019-35",
+     "raw_type": "info:eu-repo/semantics/article"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:9fecff30e37446aa9c3a9668ecdfb4d1",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/9fecff30e37446aa9c3a9668ecdfb4d1",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Збірник наукових праць Державного університету інфраструктури та технологій: серія \"Транспортні системи і технології\", Iss 35 (2020)",
+     "raw_type": "article"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.51976/ijari.1012210",
+   "locations": [
+    {
+     "id": "doi:10.51976/ijari.1012210",
+     "doi": "https://doi.org/10.51976/ijari.1012210",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.51976/ijari.1012210",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4387286599",
+      "display_name": "International Journal of Advance Research and Innovation",
+      "issn_l": "2347-3258",
+      "issn": [
+       "2347-3258"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I82571370",
+      "host_organization_name": "GLA University",
+      "host_organization_lineage": [
+       "https://openalex.org/I82571370"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "International Journal of Advance Research and Innovation",
+     "raw_type": "journal-article"
+    }
+   ]
+  }
+ ]
+}

@@ -12,6 +12,11 @@
 *.env
 *.csv
 
+# Quellenverzeichnisse versionieren, Volltexte und Versandarchiv lokal lassen.
+!/Quellenarchiv/**/*.csv
+/Quellenarchiv/**/*.[pP][dD][fF]
+/FroniusSmartEnergy-Quellenarchiv-PDFs.zip
+
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 

@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+    <html style="margin: 0!important" lang="en-US">
+        <head>
+            <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KGR47XQ3');</script>
+<!-- End Google Tag Manager -->
+                        <meta charset="UTF-8">
+            <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+            <meta name="theme-color" content="#4E2B55" />
+
+            <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Discover our open standards for future-ready EV charging - Open Charge Alliance</title>
+	<link rel="canonical" href="https://openchargealliance.org/protocols/open-charge-point-protocol/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Discover our open standards for future-ready EV charging - Open Charge Alliance" />
+	<meta property="og:url" content="https://openchargealliance.org/protocols/open-charge-point-protocol/" />
+	<meta property="og:site_name" content="Open Charge Alliance" />
+	<meta property="article:modified_time" content="2026-05-22T13:01:07+00:00" />
+	<meta property="og:image" content="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_060_2048px_sRGB.jpg" />
+	<meta property="og:image:width" content="2048" />
+	<meta property="og:image:height" content="1366" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@OCA_info" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="4 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/","url":"https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/","name":"Discover our open standards for future-ready EV charging - Open Charge Alliance","isPartOf":{"@id":"https:\/\/openchargealliance.org\/#website"},"primaryImageOfPage":{"@id":"https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/#primaryimage"},"image":{"@id":"https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/#primaryimage"},"thumbnailUrl":"https:\/\/openchargealliance.org\/wp-content\/uploads\/2023\/09\/230329_Plugfest_ElaadNL_060_2048px_sRGB.jpg","datePublished":"2023-05-09T13:47:02+00:00","dateModified":"2026-05-22T13:01:07+00:00","breadcrumb":{"@id":"https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/#primaryimage","url":"https:\/\/openchargealliance.org\/wp-content\/uploads\/2023\/09\/230329_Plugfest_ElaadNL_060_2048px_sRGB.jpg","contentUrl":"https:\/\/openchargealliance.org\/wp-content\/uploads\/2023\/09\/230329_Plugfest_ElaadNL_060_2048px_sRGB.jpg","width":2048,"height":1366},{"@type":"BreadcrumbList","@id":"https:\/\/openchargealliance.org\/protocols\/open-charge-point-protocol\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Protocols","item":"https:\/\/openchargealliance.org\/protocols\/"},{"@type":"ListItem","position":2,"name":"Discover our open standards for future-ready EV charging"}]},{"@type":"WebSite","@id":"https:\/\/openchargealliance.org\/#website","url":"https:\/\/openchargealliance.org\/","name":"Open Charge Alliance","description":"OCA brings the EV charging ecosystem together to develop, test, certify the Open Charge Point Protocol (OCPP).","publisher":{"@id":"https:\/\/openchargealliance.org\/#organization"},"alternateName":"OCA","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/openchargealliance.org\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/openchargealliance.org\/#organization","name":"Open Charge Alliance","url":"https:\/\/openchargealliance.org\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/openchargealliance.org\/#\/schema\/logo\/image\/","url":"https:\/\/openchargealliance.org\/wp-content\/uploads\/2025\/02\/OCA-1.png","contentUrl":"https:\/\/openchargealliance.org\/wp-content\/uploads\/2025\/02\/OCA-1.png","width":2560,"height":1823,"caption":"Open Charge Alliance"},"image":{"@id":"https:\/\/openchargealliance.org\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/x.com\/OCA_info","https:\/\/nl.linkedin.com\/company\/open-charge-alliance"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//kit.fontawesome.com' />
+<link rel='dns-prefetch' href='//code.jquery.com' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://openchargealliance.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fopenchargealliance.org%2Fprotocols%2Fopen-charge-point-protocol%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://openchargealliance.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fopenchargealliance.org%2Fprotocols%2Fopen-charge-point-protocol%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='cmplz-general-css' href='https://openchargealliance.org/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1796113001' media='all' />
+<link rel='stylesheet' id='style-photoswipe-css' href='https://openchargealliance.org/wp-content/themes/smeders/includes/libraries/photoswipe/photoswipe.css?ver=1.4' media='all' />
+<link rel='stylesheet' id='style-main-css' href='https://openchargealliance.org/wp-content/themes/smeders/css/main.min.css?ver=1.4' media='all' />
+<link rel='stylesheet' id='cmplz-banner-1-optin-css' href='https://openchargealliance.org/wp-content/uploads/complianz/css/banner-1-optin.css?ver=1796113006' media='all' />
+<script id="jquery-core-js" src="https://openchargealliance.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://openchargealliance.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<link rel="https://api.w.org/" href="https://openchargealliance.org/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://openchargealliance.org/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel='shortlink' href='https://openchargealliance.org/?p=16' />
+<meta name="generator" content="WPML ver:6.0.1 stt:1;" />
+			<style>.cmplz-hidden {
+					display: none !important;
+				}
+
+				/* Sizes the close icon before the banner stylesheet arrives. The
+					same rule is in the generated sheet, and the template carries
+					width/height attributes — but templates/cookiebanner.php is
+					theme-overridable, so a copied template only gets it here. */
+				.cmplz-cookiebanner .cmplz-close svg {
+					width: 20px;
+					height: 20px;
+				}</style>
+				<style>.wp-block-gallery.is-cropped .blocks-gallery-item picture{height:100%;width:100%;}</style>
+                        <link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-57x57.png" />
+            <link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-114x114.png" />
+            <link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-72x72.png" />
+            <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-144x144.png" />
+            <link rel="apple-touch-icon-precomposed" sizes="60x60" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-60x60.png" />
+            <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-120x120.png" />
+            <link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-76x76.png" />
+            <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/apple-touch-icon-152x152.png" />
+
+            <link rel="icon" type="image/png" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/favicon-196x196.png" sizes="196x196" />
+            <link rel="icon" type="image/png" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/favicon-96x96.png" sizes="96x96" />
+            <link rel="icon" type="image/png" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/favicon-32x32.png" sizes="32x32" />
+            <link rel="icon" type="image/png" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/favicon-16x16.png" sizes="16x16" />
+            <link rel="icon" type="image/png" href="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/favicon-128x128.png" sizes="128x128" />
+
+            <meta name="application-name" content="&nbsp;"/>
+            <meta name="msapplication-TileColor" content="#FFFFFF" />
+            <meta name="msapplication-TileImage" content="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/mstile-144x144.png" />
+            <meta name="msapplication-square70x70logo" content="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/mstile-70x70.png" />
+            <meta name="msapplication-square150x150logo" content="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/mstile-150x150.png" />
+            <meta name="msapplication-wide310x150logo" content="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/mstile-310x150.png" />
+            <meta name="msapplication-square310x310logo" content="https://openchargealliance.org/wp-content/themes/smeders/includes/assets/images/icons/mstile-310x310.png" />
+                    <script
+  src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+  async
+  defer
+></script>
+        </head>
+        <body data-cmplz=1 class="wp-singular protocol-template-default single single-protocol postid-16 wp-embed-responsive wp-theme-smeders">
+            <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KGR47XQ3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><header class="header" tabindex="2" id="themeHeader">
+    <div class="header__grid container">
+
+        <a class="button navs-assist" 
+        href="#themeMain">
+            Skip to content
+            <i class="fa-regular fa-right-to-line"></i>
+        </a>
+
+        <a class="button navs-assist" 
+        href="#themeFooter">
+            Skip to footer
+            <i class="fa-regular fa-down-to-line"></i>
+        </a>
+
+                <a aria-label="To the front page of Open Charge Alliance" 
+        href="https://openchargealliance.org"
+        class="header-brand"
+        id="themeBrand">
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMinYMid meet" viewBox="0 0 518 369" class="header-brand__shape shape"><defs><filter x="-12.3%" y="-17.8%" width="132.2%" height="128.8%" filterUnits="objectBoundingBox" id="b"><feOffset dx="4" dy="-4" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset><feGaussianBlur stdDeviation="5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.216619318 0" in="shadowBlurOuter1"></feColorMatrix></filter><filter x="-13.2%" y="-17.8%" width="134.4%" height="128.8%" filterUnits="objectBoundingBox" id="d"><feOffset dx="4" dy="-4" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset><feGaussianBlur stdDeviation="5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.216619318 0" in="shadowBlurOuter1"></feColorMatrix></filter><filter x="-12.7%" y="-17.8%" width="133.1%" height="128.8%" filterUnits="objectBoundingBox" id="f"><feOffset dx="4" dy="-4" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset><feGaussianBlur stdDeviation="5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.216619318 0" in="shadowBlurOuter1"></feColorMatrix></filter><path d="m274.975 47.905-4.721 49.592-22.268-49.592h26.99Zm-18.89 70.171h35.084L305.677 0H279.7l-2.532 25.64h-39.303L226.396 0h-26.314l56.003 118.076" id="c"></path><path d="m109.998 23.616 12.484 70.844c2.697 16.025 11.468 23.616 27.157 23.616h38.798c15.685 0 21.758-7.59 19.058-23.616l-3.373-19.227h-24.288l3.033 17.206c.34 2.529-.336 3.373-2.865 3.373h-29.857c-2.362 0-3.374-.844-3.711-3.373L134.626 25.64c-.507-2.532.168-3.373 2.53-3.373h29.857c2.529 0 3.542.841 4.046 3.373l3.038 17.207h24.292l-3.374-19.231C192.145 7.591 183.207 0 167.685 0H128.89c-15.686 0-21.76 7.59-18.891 23.616" id="e"></path><path d="M27.845 22.267H61.75c2.362 0 3.374.841 3.879 3.373l11.808 66.799c.336 2.529-.337 3.373-2.699 3.373H40.833c-2.361 0-3.373-.844-3.71-3.373L25.316 25.64c-.508-2.532.168-3.373 2.529-3.373ZM.688 23.616l12.48 70.844c2.7 16.025 11.472 23.616 27.16 23.616h42.675c15.69 0 21.76-7.59 19.063-23.616L89.582 23.616C86.717 7.591 77.942 0 62.257 0H19.578C3.892 0-2.182 7.59.688 23.616" id="g"></path><linearGradient x1="71.18%" y1="70.212%" x2="22.37%" y2="28.813%" id="a"><stop stop-color="#FAB10B" offset="0%"></stop><stop stop-color="#F14894" offset="48.921%"></stop><stop stop-color="#343A9A" offset="100%"></stop></linearGradient></defs><g fill-rule="nonzero" fill="none"><path fill="url(#a)" transform="matrix(1 0 0 -1 0 368.707)" d="M251.067 0v.133h-4.4v.134H244V.4h-2.533v.133H238.8v.134h-2.667V.8h-1.6v.133h-1.6v.134h-1.6V1.2h-1.466v.133h-1.6v.134H226.8V1.6h-1.6v.133h-1.467v.134h-1.066V2H221.6v.133h-1.067v.134h-1.066V2.4H218.4v.133h-1.2v.134h-1.067V2.8h-1.066v.133H214v.134h-1.067V3.2H212v.133h-.933v.134h-.8V3.6h-.8v.133h-.8v.134h-.8V4h-.8v.133h-.934v.134h-.8V4.4h-.8v.133h-.8v.134h-.8V4.8h-.8v.133h-.933v.134h-.667V5.2h-.666v.133h-.667v.134h-.667V5.6h-.666v.133h-.667v.134h-.667V6h-.666v.133h-.534v.134h-.666V6.4H194v.133h-.667v.134h-.666V6.8H192v.133h-.667v.134h-.666V7.2H190v.133h-.667v.134h-.533V7.6h-.533v.133h-.534v.134h-.533V8h-.533v.133h-.534v.134h-.533V8.4h-.533v.133h-.534v.134H184V8.8h-.533v.133h-.534v.134h-.533V9.2h-.533v.133h-.534v.134h-.533V9.6h-.533v.133h-.534v.134h-.533V10h-.533v.133h-.534v.134h-.4v.133h-.533v.133h-.4v.134h-.4v.133h-.533v.133h-.4v.134h-.534v.133h-.4v.133H174v.134h-.4v.133h-.533v.133h-.4v.134h-.534V12h-.4v.133h-.533v.134h-.4v.133h-.4v.133h-.533v.134h-.4v.133h-.4v.133h-.4v.134h-.4v.133h-.4v.133h-.4v.134h-.4v.133h-.4v.133h-.4v.134h-.534V14h-.4v.133h-.4v.134h-.266v.133h-.4v.133h-.4v.134h-.4v.133h-.4v.133h-.4v.134h-.4v.133h-.4v.133h-.4v.134h-.267v.133h-.4v.133h-.4v.134h-.4V16h-.4v.133h-.4v.134h-.4v.133h-.4v.133h-.267v.134h-.4v.133h-.4v.133h-.266v.134h-.4v.133h-.4v.133H156v.134h-.4v.133h-.4v.133h-.267v.134h-.4V18h-.4v.133h-.266v.134h-.4v.133h-.4v.133h-.267v.134h-.4v.133h-.4v.133h-.267v.134h-.4v.133h-.4v.133h-.266v.134h-.4v.133H150v.133h-.4v.134h-.4V20h-.267v.133h-.266v.134h-.4v.133H148v.133h-.4v.134h-.267v.133h-.4v.133h-.266v.134h-.267v.133h-.4v.133h-.267v.134h-.4v.133h-.266v.133h-.267v.134h-.4V22h-.267v.133h-.4v.134h-.266v.133h-.4v.133h-.267v.134h-.267v.133h-.4v.133h-.266v.134h-.4v.133h-.267v.133h-.267v.134h-.4v.133h-.266v.133H140v.134h-.267V24h-.4v.133h-.266v.134h-.267v.133h-.267v.133h-.266v.134h-.4v.133h-.267v.133h-.267v.134h-.266v.133h-.267v.133h-.4v.134h-.267v.133h-.266v.133h-.267v.134h-.4V26h-.267v.133h-.266v.134h-.267v.133h-.267v.133h-.4v.134h-.266v.133h-.267v.133h-.267v.134h-.266v.133h-.4v.133H132v.134h-.267v.133h-.266v.133h-.267v.134h-.267V28h-.266v.133h-.267v.134h-.267v.133h-.266v.133h-.267v.134h-.267v.133h-.266v.133h-.267v.134h-.267v.133h-.266v.133H128v.134h-.267v.133h-.266v.133h-.267v.134h-.267V30h-.266v.133h-.267v.134h-.267v.133h-.266v.133h-.267v.134h-.267v.133h-.266v.133h-.4v.134h-.134v.133h-.266v.133H124v.134h-.267v.133h-.266v.133h-.267v.134h-.267V32h-.266v.133h-.134v.134h-.266v.133H122v.133h-.267v.134h-.266v.133h-.267v.133h-.267v.134h-.266v.133h-.134v.133h-.266v.134H120v.133h-.267v.133h-.266v.134h-.267V34h-.267v.133h-.266v.134h-.134v.133h-.266v.133H118v.134h-.267v.133h-.266v.133h-.267v.134h-.267v.133h-.266v.133h-.134v.134h-.266v.133H116v.133h-.133v.134h-.267V36h-.267v.133h-.266v.134h-.134v.133h-.266v.133h-.267v.134h-.267v.133H114v.133h-.267v.134h-.266v.133h-.267v.133h-.133v.134h-.267v.133h-.267v.133h-.266v.134h-.134V38h-.266v.133h-.267v.134h-.133v.133h-.267v.133h-.267v.134h-.266v.133h-.134v.133h-.266v.134H110v.133h-.267v.133h-.133v.134h-.267v.133h-.266v.133h-.134v.134h-.266V40h-.134v.133h-.266v.134H108v.133h-.133v.133h-.267v.134h-.267v.133h-.133v.133h-.267v.134h-.133v.133h-.267v.133h-.266v.134h-.134v.133h-.266v.133h-.134v.134h-.266V42h-.267v.133h-.133v.134h-.267v.133h-.133v.133h-.267v.134h-.267v.133H104v.133h-.267v.134h-.133v.133h-.267v.133h-.266v.134h-.134v.133h-.266v.133h-.134v.134h-.266V44H102v.133h-.133v.134h-.267v.133h-.133v.133h-.267v.134h-.133v.133h-.267v.133h-.133v.134h-.267v.133h-.133v.133H100v.134h-.133v.133H99.6v.133h-.133v.134H99.2V46h-.133v.133H98.8v.134h-.133v.133H98.4v.133h-.133v.134h-.134v.133h-.266v.133h-.134v.134h-.266v.133h-.134v.133h-.266v.134h-.134v.133h-.266v.133h-.134v.134h-.266V48h-.134v.133h-.266v.134h-.134v.133h-.266v.133h-.134v.134h-.266v.133h-.134v.133h-.266v.134h-.134v.133H94.4v.133h-.267v.134H94v.133h-.267v.133H93.6v.134h-.133V50H93.2v.133h-.133v.134h-.134v.133h-.266v.133h-.134v.134h-.266v.133h-.134v.133H92v.134h-.267v.133H91.6v.133h-.267v.134H91.2v.133h-.133v.133H90.8v.134h-.133V52H90.4v.133h-.133v.134h-.134v.133h-.266v.133h-.134v.134H89.6v.133h-.267v.133H89.2v.134h-.267v.133H88.8v.133h-.133v.134H88.4v.133h-.133v.133h-.134v.134h-.266V54h-.134v.133H87.6v.134h-.267v.133H87.2v.133h-.133v.134h-.134v.133h-.266v.133h-.134v.134H86.4v.133h-.267v.133H86v.134h-.133v.133h-.134v.133h-.266v.134h-.134V56H85.2v.133h-.267v.134H84.8v.133h-.133v.133H84.4v.134h-.133v.133h-.134v.133H84v.134h-.267v.133H83.6v.133h-.133v.134H83.2v.133h-.133v.133h-.134v.134H82.8V58h-.267v.133H82.4v.134h-.133v.133H82v.133h-.133v.134h-.134v.133H81.6v.133h-.133v.134H81.2v.133h-.133v.133h-.134v.134H80.8v.133h-.133v.133H80.4v.134h-.133V60h-.134v.133H80v.134h-.133v.133H79.6v.133h-.133v.134h-.134v.133H79.2v.133h-.267v.134H78.8v.133h-.133v.133h-.134v.134H78.4v.133h-.267v.133H78v.134h-.133V62h-.134v.133H77.6v.134h-.267v.133H77.2v.133h-.133v.134h-.134v.133H76.8v.133h-.267v.134H76.4v.133h-.133v.133h-.134v.134H76v.133h-.267v.133H75.6v.134h-.133V64h-.134v.133H75.2v.134h-.133v.133h-.134v.133H74.8v.134h-.267v.133H74.4v.133h-.133v.134h-.134v.133H74v.133h-.133v.134h-.134v.133H73.6v.133h-.267v.134H73.2V66h-.133v.133h-.134v.134H72.8v.133h-.133v.133h-.134v.134H72.4v.133h-.267v.133H72v.134h-.133v.133h-.134v.133H71.6v.134h-.133v.133h-.134v.133H71.2v.134h-.267V68H70.8v.133h-.133v.134h-.134v.133H70.4v.133h-.133v.134h-.134v.133H70v.133h-.133v.134H69.6v.133h-.133v.133h-.134v.134H69.2v.133h-.133v.133h-.134v.134H68.8V70h-.133v.133h-.134v.134H68.4v.133h-.133v.133h-.134v.134H68v.133h-.133v.133h-.134v.134H67.6v.133h-.133v.133h-.134v.134H67.2v.133h-.133v.133H66.8v.134h-.133V72h-.134v.133H66.4v.134h-.133v.133h-.134v.133H66v.134h-.133v.133h-.134v.133H65.6v.134h-.133v.133h-.134v.133H65.2v.134h-.133v.133h-.134v.133H64.8v.134h-.133V74h-.134v.133H64.4v.134h-.133v.133h-.134v.133H64v.134h-.133v.133h-.134v.133H63.6v.134h-.133v.133h-.134v.133H63.2v.134h-.133v.133h-.134v.133H62.8v.134h-.133V76h-.134v.133H62.4v.134h-.133v.133h-.134v.133H62v.134h-.133v.133h-.134v.133H61.6v.134h-.133v.133h-.134v.133H61.2v.134h-.133v.133h-.134v.133H60.8v.134h-.133V78h-.134v.133H60.4v.134h-.133v.133h-.134v.133H60v.134h-.133v.133h-.134v.133H59.6v.134h-.133v.133h-.134v.133H59.2v.134h-.133v.133h-.134v.133H58.8v.134h-.133v.266h-.134v.134H58.4v.133h-.133v.133h-.134v.134H58v.133h-.133v.133h-.134v.134H57.6v.133h-.133v.133h-.134v.267H57.2v.133h-.133v.134h-.134V82H56.8v.133h-.133v.134h-.134v.133H56.4v.133h-.133v.134h-.134v.133H56v.133h-.133v.267h-.134v.133H55.6v.134h-.133v.133h-.134v.133H55.2v.134h-.133V84h-.134v.133H54.8v.134h-.133v.133h-.134v.133H54.4v.267h-.133v.133h-.134v.134H54v.133h-.133v.133h-.134v.134H53.6v.133h-.133v.133h-.134V86H53.2v.133h-.133v.134h-.134v.133H52.8v.133h-.133v.134h-.134v.266H52.4v.134h-.133v.133h-.134v.133H52v.134h-.133v.133h-.134v.267H51.6V88h-.133v.133h-.134v.134H51.2v.133h-.133v.133h-.134v.267H50.8v.133h-.133v.134h-.134v.133H50.4v.133h-.133v.267h-.134v.133H50v.134h-.133V90h-.134v.133H49.6v.134h-.133v.266h-.134v.134H49.2v.133h-.133v.133h-.134v.134H48.8v.133h-.133v.267h-.134v.133H48.4v.133h-.133v.134h-.134v.266H48v.134h-.133v.133h-.134v.133H47.6v.267h-.133v.133h-.134v.134H47.2v.133h-.133v.267h-.134v.133H46.8v.133h-.133V94h-.134v.133H46.4v.134h-.133v.133h-.134v.267H46v.133h-.133v.133h-.134v.134H45.6v.266h-.133v.134h-.134v.133H45.2v.133h-.133V96h-.134v.133H44.8v.134h-.133v.133h-.134v.267H44.4v.133h-.133v.133h-.134v.134H44v.266h-.133v.134h-.134v.133H43.6v.267h-.133V98h-.134v.133H43.2v.267h-.133v.133h-.134v.267H42.8v.133h-.133v.134h-.134v.266H42.4v.134h-.133v.133h-.134v.267H42V100h-.133v.133h-.134v.267H41.6v.133h-.133v.134h-.134v.266H41.2v.134h-.133v.133h-.134v.267H40.8v.133h-.133v.133h-.134V102H40.4v.133h-.133v.134h-.134v.266H40v.134h-.133v.266h-.134v.134H39.6v.133h-.133v.267h-.134v.133H39.2v.267h-.133V104h-.134v.267H38.8v.133h-.133v.133h-.134v.267H38.4v.133h-.133v.267h-.134v.133H38v.267h-.133v.133h-.134V106H37.6v.133h-.133v.267h-.134v.133H37.2v.134h-.133v.266h-.134v.134H36.8v.266h-.133v.134h-.134v.266H36.4v.134h-.133v.266h-.134v.134H36v.133h-.133v.267h-.134v.133H35.6v.267h-.133v.133h-.134v.267H35.2v.133h-.133v.267h-.134v.266H34.8v.134h-.133v.266h-.134v.134H34.4v.266h-.133v.134h-.134v.266H34v.134h-.133v.266h-.134V112H33.6v.133h-.133v.267h-.134v.133H33.2v.267h-.133v.133h-.134v.267H32.8v.133h-.133v.267h-.134v.267H32.4V114h-.133v.267h-.134v.133H32v.267h-.133v.133h-.134v.267H31.6v.266h-.133v.134h-.134v.266H31.2V116h-.133v.133h-.134v.267H30.8v.267h-.133v.133h-.134v.267H30.4v.266h-.133v.134h-.134v.266H30V118h-.133v.133h-.134v.267H29.6v.267h-.133v.133h-.134v.267H29.2v.266h-.133v.134h-.134v.266H28.8V120h-.133v.133h-.134v.267H28.4v.267h-.133v.133h-.134v.267H28v.266h-.133v.267h-.134v.133H27.6V122h-.133v.267h-.134v.266H27.2v.267h-.133v.267h-.134v.133H26.8v.267h-.133v.266h-.134V124H26.4v.267h-.133v.133h-.134v.267H26v.266h-.133v.267h-.134v.267H25.6v.133h-.133v.267h-.134v.266H25.2v.267h-.133v.267h-.134v.133H24.8v.267h-.133v.266h-.134v.267H24.4v.267h-.133v.266h-.134v.267H24v.267h-.133v.266h-.134v.267H23.6v.267h-.133v.266h-.134V130H23.2v.267h-.133v.266h-.134v.267H22.8v.133h-.133v.267h-.134v.267H22.4v.266h-.133V132h-.134v.267H22v.266h-.133v.267h-.134v.267H21.6v.266h-.133v.267h-.134v.267H21.2v.266h-.133v.267h-.134v.267H20.8v.4h-.133v.266h-.134v.267H20.4v.267h-.133v.266h-.134v.267H20v.267h-.133v.4h-.134v.266H19.6v.267h-.133v.267h-.134v.266H19.2v.267h-.133v.267h-.134v.266H18.8v.4h-.133v.267h-.134v.267H18.4v.266h-.133v.267h-.134v.4H18v.267h-.133v.266h-.134v.4H17.6V142h-.133v.267h-.134v.4H17.2v.266h-.133v.267h-.134v.4H16.8v.267h-.133v.266h-.134v.4H16.4v.267h-.133v.267h-.134v.4H16v.266h-.133V146h-.134v.4H15.6v.267h-.133v.266h-.134v.4H15.2v.4h-.133V148h-.134v.4H14.8v.267h-.133v.4h-.134v.266H14.4v.4h-.133V150h-.134v.4H14v.4h-.133v.267h-.134v.4H13.6v.266h-.133v.4h-.134v.267H13.2v.4h-.133v.4h-.134v.267H12.8v.4h-.133v.4h-.134v.4H12.4v.4h-.133v.266h-.134v.4H12v.4h-.133v.4h-.134v.4H11.6v.4h-.133v.267h-.134v.4H11.2v.4h-.133v.4h-.134v.4H10.8v.4h-.133v.4h-.134v.4H10.4v.4h-.133v.4h-.134v.4H10v.4h-.133v.533h-.134v.4H9.6v.4h-.133v.4h-.134v.4H9.2v.4h-.133v.4h-.134v.4H8.8v.534h-.133v.4h-.134v.533H8.4v.4h-.133v.533h-.134v.4H8v.534h-.133v.4h-.134v.533H7.6v.4h-.133v.533h-.134v.4H7.2v.534h-.133v.4h-.134v.533H6.8v.533h-.133v.534h-.134V174H6.4v.533h-.133v.534h-.134v.533H6v.533h-.133v.534h-.134v.533H5.6v.533h-.133v.534h-.134v.533H5.2v.667h-.133V180h-.134v.667H4.8v.533h-.133v.667h-.134v.666H4.4v.534h-.133v.666h-.134v.667H4v.533h-.133v.667h-.134v.8H3.6v.667h-.133v.8h-.134v.666H3.2v.8h-.133V190h-.134v.667H2.8v.8h-.133v.8h-.134v.933H2.4v.8h-.133v.933h-.134v.934H2v.8h-.133v.933h-.134v.933H1.6v1.2h-.133v1.067h-.134v1.2H1.2v1.067h-.133v1.2H.933v1.333H.8v1.6H.667v1.6H.533v1.467H.4v2.133H.267v2.533H.133v2.534H0v14h.133v2.933h.134v2.533H.4v1.734h.133v1.733h.134v1.733H.8v1.2h.133v1.2h.134v1.2H1.2v1.2h.133v1.2h.134v1.067H1.6v.933h.133v.8h.134v.934H2v.933h.133v.933h.134v.934H2.4v.666h.133v.8h.134v.667H2.8v.8h.133v.667h.134v.8H3.2v.666h.133v.8h.134v.534H3.6v.666h.133v.534h.134v.666H4v.667h.133v.533h.134v.667H4.4v.533h.133V266h.134v.533H4.8v.534h.133v.533h.134v.533H5.2v.534h.133v.533h.134v.4H5.6v.533h.133v.534h.134v.533H6v.533h.133v.534h.134v.4H6.4v.4h.133v.533h.134v.4H6.8v.533h.133v.4h.134v.4H7.2v.534h.133v.4h.134v.533H7.6v.4h.133v.4h.134v.4H8v.4h.133v.4h.134v.4H8.4v.4h.133v.4h.134v.4H8.8v.4h.133v.4h.134v.4H9.2v.4h.133v.4h.134v.4H9.6v.267h.133v.4h.134v.4H10v.266h.133v.4h.134v.4h.133v.267h.133v.4h.134v.4h.133v.267h.133v.4h.134v.4h.133v.266h.133v.4h.134V288h.133v.4h.133v.267h.134v.4H12v.266h.133v.267h.134v.4h.133v.267h.133v.266h.134v.4h.133v.267h.133v.4h.134v.267h.133v.266h.133v.4h.134v.267h.133v.267h.133v.4h.134v.266H14V294h.133v.267h.134v.266h.133v.267h.133v.267h.134v.266h.133v.4h.133V296h.134v.267h.133v.266h.133v.267h.134v.267h.133v.266h.133v.267h.134v.4H16v.267h.133v.266h.134v.134h.133v.266h.133v.267h.134v.267h.133v.266h.133V300h.134v.267h.133v.266h.133v.267h.134v.267h.133v.266h.133v.267h.134v.267H18V302h.133v.267h.134v.266h.133v.267h.133v.267h.134v.266h.133v.267h.133v.133h.134V304h.133v.267h.133v.133h.134v.267h.133v.266h.133v.267h.134v.133H20v.267h.133v.267h.134v.266h.133v.134h.133v.266h.134v.267h.133v.267h.133v.133h.134v.267h.133v.266h.133v.134h.134v.266h.133v.267h.133v.133h.134v.267H22v.133h.133v.267h.134v.133h.133v.267h.133v.267h.134V310h.133v.267h.133v.133h.134v.267h.133v.133h.133v.267h.134v.266h.133v.134h.133v.266h.134v.134H24v.266h.133v.134h.134v.266h.133v.134h.133v.266h.134v.134h.133v.266h.133v.134h.134v.133h.133v.267h.133V314h.134v.267h.133v.133h.133v.267h.134v.133H26v.133h.133v.267h.134v.133h.133v.267h.133v.133h.134V316h.133v.133h.133v.134h.134v.266h.133v.134h.133v.266h.134v.134h.133v.133h.133v.133h.134v.267H28v.133h.133v.134h.134v.266h.133v.134h.133v.133h.134v.267h.133v.133h.133v.133h.134v.134h.133v.266h.133v.134h.134v.133h.133v.267h.133V320h.134v.133H30v.267h.133v.133h.134v.134h.133v.133h.133v.267h.134v.133h.133v.133h.133v.134h.134v.133h.133v.133h.133V322h.134v.133h.133v.134h.133v.133h.134v.133H32v.267h.133v.133h.134v.134h.133v.133h.133v.133h.134v.134h.133v.266h.133v.134h.134V324h.133v.133h.133v.134h.134v.266h.133v.134h.133v.133h.134v.133H34v.134h.133v.133h.134v.133h.133v.134h.133v.133h.134v.133h.133v.134h.133v.266h.134v.134h.133v.133h.133v.133h.134v.134h.133v.133h.133v.133h.134v.134H36v.133h.133v.133h.134v.134h.133v.133h.133v.133h.134v.134h.133v.266h.133v.134h.134v.133h.133v.133h.133v.134h.134v.133h.133v.133h.133v.134h.134v.133H38v.133h.133v.134h.134v.133h.133v.133h.267v.134h.133V330h.133v.133h.134v.134h.133v.133h.133v.133h.134v.134h.133v.133h.133v.133h.134v.134H40v.133h.133v.133h.134v.134h.133v.133h.133v.133h.134v.134h.133V332h.133v.133h.134v.134h.133v.133h.133v.133h.267v.134h.133v.133h.134v.133H42v.134h.133v.133h.134v.133h.133v.134h.267v.133h.133v.133h.133v.134h.134V334h.133v.133h.133v.134h.134v.133h.266v.133h.134v.134H44v.133h.133v.133h.134v.134h.133v.133h.133v.133h.267v.134h.133v.133h.134v.133h.133v.134h.267V336h.133v.133h.133v.134h.134v.133h.266v.133h.134v.134h.133v.133h.133v.133h.267v.134h.133v.133h.134v.133h.133v.134h.267v.133h.133v.133h.133v.134H48V338h.133v.133h.134v.134h.133v.133h.267v.133h.133v.134h.133v.133h.267v.133h.133v.134h.267v.133h.133v.133h.134v.134h.266v.133h.134v.133h.266v.134h.134V340h.133v.133h.267v.134h.133v.133h.267v.133h.133v.134h.267v.133H52v.133h.133v.134h.267v.133h.133v.133h.267v.134h.133v.133h.267v.133h.133v.134h.267V342h.133v.133H54v.134h.267v.133h.133v.133h.267v.134h.133v.133h.267v.133h.266v.134h.134v.133h.266v.133h.134v.134h.266v.133h.267v.133h.133v.134h.267V344h.133v.133h.267v.134h.267v.133h.133v.133h.267v.134h.266v.133h.267v.133h.133v.134h.267v.133h.267v.133h.266v.134h.267v.133h.133v.133H60v.134h.267V346h.266v.133h.134v.134h.266v.133h.267v.133h.267v.134h.266v.133H62v.133h.267v.134h.266v.133h.267v.133h.267v.134h.266v.133h.267v.133h.267v.134h.266V348h.267v.133h.267v.134h.266v.133h.267v.133h.267v.134h.4v.133h.266v.133h.267v.134h.267v.133h.266v.133h.267v.134h.267v.133h.266v.133H68v.134h.4V350h.267v.133h.266v.134h.267v.133h.4v.133h.267v.134h.266v.133h.267v.133h.4v.134h.267v.133h.266v.133h.267v.134h.4v.133h.267v.133h.266v.134h.267V352h.4v.133h.267v.134h.266v.133h.4v.133h.267v.134h.4v.133h.267v.133h.4v.134h.266v.133h.4v.133h.267v.134h.4v.133h.267v.133h.4v.134h.266V354h.4v.133h.267v.134h.4v.133h.267v.133h.4v.134h.4v.133h.266v.133h.4v.134h.4v.133h.4v.133h.267v.134h.4v.133h.4v.133h.4v.134h.267V356h.4v.133h.4v.134h.4v.133h.266v.133h.4v.134h.4v.133h.4v.133h.4v.134h.4v.133h.4v.133h.4v.134h.4v.133h.534v.133h.4v.134h.4V358h.4v.133h.4v.134h.4v.133h.4v.133h.4v.134h.4v.133H92v.133h.4v.134h.533v.133h.4v.133h.534v.134h.4v.133h.4v.133h.533v.134h.4V360h.533v.133h.4v.134h.534v.133h.4v.133H98v.134h.533v.133h.534v.133h.533v.134h.533v.133h.534v.133h.533v.134h.533v.133h.4v.133h.534v.134h.533V362h.533v.133h.667v.134h.533v.133h.667v.133h.533v.134h.534v.133h.666v.133h.534v.134h.666v.133h.534v.133h.666v.134h.534v.133h.8v.133h.666v.134h.667V364h.667v.133h.666v.134h.8v.133h.667v.133h.667v.134h.666v.133h.8v.133h.8v.134h.8v.133h.8v.133h.8v.134h.934v.133h.8v.133h.8v.134H124V366h.933v.133H126v.134h.933v.133h.934v.133h1.066v.134h.934v.133h1.2v.133h1.2v.134h1.2v.133h1.333v.133h1.2v.134h1.333v.133h1.6v.133h1.6v.134h1.6V368h1.734v.133h2.266v.134h2.267v.133h2.533v.133h3.867v.134h19.733v-.134h4.134v-.133h2.533v-.133h2.533v-.134h2.4V368h1.734v-.133h1.866v-.134h1.867v-.133h1.733v-.133h1.334v-.134h1.466v-.133h1.467v-.133h1.467v-.134h1.333v-.133h1.2v-.133h1.2v-.134h1.2v-.133h1.2v-.133h1.2v-.134h1.067V366h1.066v-.133h1.067v-.134h1.067v-.133h.933v-.133h1.067v-.134h1.066v-.133h.934v-.133h.8v-.134h.933v-.133h.933v-.133h.934v-.134h.933v-.133h.933v-.133h.8v-.134h.8V364h.8v-.133h.934v-.134h.8v-.133h.8v-.133h.8v-.134h.8v-.133h.8v-.133h.8v-.134h.666v-.133h.8v-.133h.667v-.134h.8v-.133h.667v-.133h.8v-.134h.666V362h.8v-.133h.667v-.134h.667v-.133h.8v-.133h.666v-.134h.667v-.133h.667v-.133h.666v-.134h.667v-.133h.667v-.133h.666v-.134h.667v-.133h.667v-.133h.533v-.134h.667V360h.666v-.133h.534v-.134h.666v-.133H246v-.133h.533v-.134h.667v-.133h.667v-.133h.533v-.134h.667v-.133h.533v-.133h.667v-.134h.533v-.133h.533v-.133H252v-.134h.533V358h.534v-.133h.666v-.134h.534v-.133h.533v-.133h.533v-.134H256v-.133h.533v-.133h.534v-.134h.533v-.133h.533v-.133h.534v-.134h.533v-.133h.533v-.133h.534v-.134h.533V356h.533v-.133h.534v-.134h.533v-.133h.533v-.133h.534v-.134H264v-.133h.533v-.133h.534v-.134h.533v-.133h.4v-.133h.533v-.134h.534v-.133h.533v-.133h.4v-.134h.533V354h.534v-.133h.533v-.134h.533v-.133h.4v-.133h.534v-.134h.533v-.133h.4v-.133h.533v-.134h.4v-.133h.534v-.133h.4v-.134h.533v-.133h.4v-.133h.533v-.134h.534V352h.4v-.133h.533v-.134h.4v-.133h.533v-.133h.4v-.134h.534v-.133h.4v-.133h.4v-.134H280v-.133h.4v-.133h.4v-.134h.533v-.133h.4v-.133h.534v-.134h.4V350h.4v-.133h.533v-.134h.4v-.133h.4v-.133h.533v-.134h.4v-.133h.4v-.133h.4v-.134h.534v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.533v-.134h.4V348h.4v-.133h.4v-.134h.4v-.133h.533v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.4V346h.534v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.266v-.134h.4V344h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.267v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.4v-.134h.267V342h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.266v-.134h.4v-.133h.4v-.133h.4v-.134h.267v-.133h.4v-.133h.4v-.134h.4v-.133h.4v-.133h.267v-.134h.4V340h.4v-.133h.4v-.134h.266v-.133h.4v-.133h.4v-.134h.267v-.133h.4v-.133h.267v-.134h.4v-.133h.4v-.133h.266v-.134h.4v-.133h.4v-.133h.267v-.134h.4V338h.4v-.133h.267v-.134h.4v-.133h.4v-.133h.266v-.134h.4v-.133h.4v-.133h.267v-.134h.4v-.133h.267v-.133h.4v-.134h.266v-.133h.4v-.133h.267v-.134h.4V336h.267v-.133h.4v-.134h.4v-.133h.266v-.133h.4v-.134h.267v-.133h.4v-.133h.267v-.134h.4v-.133h.266v-.133h.4v-.134h.267v-.133h.4v-.133h.267v-.134h.4V334h.266v-.133h.4v-.134h.267v-.133h.4v-.133h.267v-.134h.266v-.133h.4v-.133h.267v-.134h.4v-.133h.267v-.133h.4v-.134h.266v-.133h.4v-.133h.267v-.134h.267V332h.4v-.133h.266v-.134h.4v-.133h.267v-.133h.267v-.134h.4v-.133h.266v-.133h.267v-.134h.4v-.133h.267v-.133h.4v-.134h.266v-.133h.267v-.133h.4v-.134h.267V330h.266v-.133h.4v-.134h.267v-.133h.267v-.133h.4v-.134h.266v-.133H340v-.133h.4v-.134h.267v-.133h.266v-.133h.4v-.134h.267v-.133h.267v-.133h.266v-.134h.4V328h.267v-.133h.267v-.134h.266v-.133h.4v-.133H344v-.134h.267v-.133h.4v-.133h.266v-.134h.267v-.133h.267v-.133h.4v-.134h.266v-.133h.267v-.133h.267v-.134h.4V326h.266v-.133h.267v-.134h.267v-.133h.266v-.133h.4v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.4v-.133h.267v-.134h.266v-.133h.267v-.133h.267v-.134h.266V324h.4v-.133H352v-.134h.267v-.133h.266v-.133h.267v-.134h.4v-.133h.267v-.133h.266v-.134H354v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.4v-.134h.266V322H356v-.133h.267v-.134h.266v-.133h.267v-.133h.267v-.134h.266v-.133h.267v-.133h.4v-.134h.267v-.133h.266v-.133h.267v-.134h.267v-.133h.266v-.133h.267v-.134h.267V320h.266v-.133h.267v-.134h.4v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134H364V318h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134H368V316h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134H372V314h.133v-.133h.267v-.134h.267v-.133h.266v-.133h.267v-.134h.267v-.133h.266v-.133H374v-.134h.267v-.133h.266v-.133h.267v-.134h.267v-.133h.133v-.133h.267v-.134h.266V312H376v-.133h.267v-.134h.266v-.133h.267v-.133h.267v-.134h.266v-.133h.267v-.133h.133v-.134H378v-.133h.267v-.133h.266v-.134h.267v-.133h.267v-.133h.266v-.134h.267V310h.267v-.133H380v-.134h.267v-.133h.266v-.133h.267v-.134h.267v-.133h.266v-.133h.134v-.134h.266v-.133H382v-.133h.267v-.134h.266v-.133h.267v-.133h.133v-.134h.267V308h.267v-.133h.266v-.134H384v-.133h.267v-.133h.133v-.134h.267v-.133h.266v-.133h.267v-.134h.267v-.133h.266v-.133h.134v-.134h.266v-.133h.267v-.133h.267v-.134h.133V306h.267v-.133h.266v-.134h.267v-.133h.267v-.133H388v-.134h.267v-.133h.266v-.133h.267v-.134h.133v-.133h.267v-.133h.267v-.134h.266v-.133h.134v-.133h.266v-.134h.267V304h.267v-.133h.266v-.134h.134v-.133h.266v-.133h.267v-.134h.267v-.133H392v-.133h.267v-.134h.266v-.133h.267v-.133h.133v-.134h.267v-.133h.267v-.133h.133v-.134h.267V302h.266v-.133h.267v-.134h.133v-.133h.267v-.133h.267v-.134h.133v-.133h.267v-.133h.266v-.134h.134v-.133h.266v-.133h.267v-.134h.267v-.133h.133v-.133h.267v-.134h.266V300h.134v-.133h.266v-.134H398v-.133h.267v-.133h.133v-.134h.267v-.133h.266v-.133h.134v-.134h.266v-.133h.267v-.133h.133v-.134H400v-.133h.133v-.133h.267v-.134h.267V298h.133v-.133h.267v-.134h.266v-.133h.134v-.133h.266v-.134H402v-.133h.133v-.133h.267v-.134h.267v-.133h.133v-.133h.267v-.134h.266v-.133h.134v-.133h.266v-.134H404V296h.133v-.133h.267v-.134h.133v-.133h.267v-.133h.267v-.134h.133v-.133h.267v-.133h.133v-.134h.267v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.266v-.134h.267V294h.133v-.133h.267v-.134h.133v-.133H408v-.133h.267v-.134h.133v-.133h.267v-.133h.133v-.134h.267v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.266v-.134h.267V292h.133v-.133h.267v-.134h.133v-.133h.267v-.133h.133v-.134h.267v-.133h.133v-.133H412v-.134h.133v-.133h.267v-.133h.267v-.134h.133v-.133h.267v-.133h.133v-.134h.267V290h.133v-.133h.267v-.134H414v-.133h.267v-.133h.133v-.134h.267v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.266v-.134h.134v-.133h.266v-.133h.134v-.134h.266V288h.134v-.133h.266v-.134h.134v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.266v-.134h.134v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.266v-.134h.134V286h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.266v-.134h.134v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.266v-.134h.134v-.133H422v-.133h.267v-.134h.133V284h.267v-.133h.133v-.134h.267v-.133h.133v-.133h.133v-.134h.267v-.133h.133v-.133H424v-.134h.133v-.133h.267v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.266V282h.134v-.133h.266v-.134h.134v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.267v-.133h.133v-.133h.267v-.134h.133v-.133h.133v-.133H428v-.134h.133V280h.267v-.133h.133v-.134h.134v-.133h.266v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.267v-.133H430v-.133h.267v-.134h.133v-.133h.133v-.133h.267v-.134h.133V278h.267v-.133h.133v-.134h.134v-.133h.266v-.133h.134v-.134H432v-.133h.267v-.133h.133v-.134h.267v-.133h.133v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.266V276h.134v-.133H434v-.134h.267v-.133h.133v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.267v-.133H436v-.133h.133v-.134h.267V274h.133v-.133h.267v-.134h.133v-.133h.134v-.133h.266v-.134h.134v-.133h.133v-.133h.267v-.134H438v-.133h.133v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.267V272h.133v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134H440v-.133h.267v-.133h.133v-.134h.133v-.133h.267v-.133h.133v-.134h.134v-.133h.133v-.133h.267v-.134h.133V270h.133v-.133H442v-.134h.133v-.133h.134v-.133h.266v-.134h.134v-.133h.133v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.133v-.133h.267v-.133H444v-.134h.133V268h.134v-.133h.266v-.134h.134v-.133h.133v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.133v-.133h.267v-.133H446v-.134h.133v-.133h.134v-.133h.266v-.134h.134V266h.133v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.133v-.133h.267v-.133H448v-.134h.133v-.133h.134v-.133h.266v-.134h.134v-.133h.133v-.133h.133v-.134h.134V264h.266v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133h.266v-.134h.134v-.133h.133v-.133h.133v-.134h.134V262h.266v-.133h.134v-.134H452v-.133h.133v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133h.266v-.134h.134v-.133h.133v-.133h.133v-.134h.134V260H454v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133H456v-.134h.133V258h.267v-.133h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134v-.133h.266v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134H458v-.133h.133v-.133h.134v-.134h.266V256h.134v-.133h.133v-.134h.133v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133h.133v-.134h.267v-.133H460v-.133h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134V254h.133v-.133h.133v-.134h.267v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134H462v-.133h.133v-.133h.134v-.134h.266v-.133h.134v-.133h.133v-.134h.133V252h.134v-.133h.133v-.134h.133v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133H464v-.134h.133v-.133h.134v-.133h.133v-.134h.267v-.133h.133v-.133h.133v-.134h.134V250h.133v-.133h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134v-.133H466v-.133h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134v-.133h.266v-.133h.134v-.134h.133V248h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134H468v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133V246h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134H470v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133V244h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134H472v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133V242h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134H474v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133v-.266h.133v-.134h.134V240h.133v-.133h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134v-.133H476v-.133h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134v-.133h.133v-.133h.133V238h.134v-.133h.133v-.134h.133v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133H478v-.134h.133v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133h.133V236h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.134H480v-.266h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134V234h.133v-.133h.133v-.134h.134v-.266h.133v-.134h.133v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.133H482v-.134h.133v-.266h.134v-.134h.133V232h.133v-.133h.134v-.134h.133v-.133h.133v-.133h.134v-.267h.133v-.133h.133v-.134h.134v-.133h.133v-.133h.133v-.134h.134v-.266H484v-.134h.133V230h.134v-.133h.133v-.134h.133v-.266h.134v-.134h.133v-.133h.133v-.133h.134v-.134h.133v-.133h.133v-.267h.134v-.133h.133v-.133h.133v-.134h.134V228H486v-.267h.133v-.133h.134v-.133h.133v-.134h.133v-.133h.134v-.267h.133v-.133h.133v-.133h.134v-.134h.133v-.266h.133v-.134h.134V226h.133v-.133h.133v-.267h.134v-.133H488v-.134h.133v-.133h.134v-.267h.133v-.133h.133v-.133h.134v-.134h.133v-.266h.133v-.134h.134V224h.133v-.133h.133v-.267h.134v-.133h.133v-.134h.133v-.133h.134v-.267H490v-.133h.133v-.133h.134v-.267h.133v-.133h.133v-.134h.134V222h.133v-.267h.133v-.133h.134v-.133h.133v-.267h.133v-.133h.134v-.134h.133v-.266h.133v-.134h.134v-.133H492v-.267h.133V220h.134v-.133h.133v-.267h.133v-.133h.134v-.134h.133v-.266h.133v-.134h.134v-.133h.133v-.267h.133v-.133h.134v-.133h.133V218h.133v-.133h.134v-.267H494v-.133h.133v-.267h.134v-.133h.133v-.134h.133v-.266h.134v-.134h.133v-.266h.133v-.134h.134V216h.133v-.267h.133v-.133h.134v-.267h.133v-.133h.133v-.133h.134v-.267H496v-.133h.133v-.267h.134v-.133h.133V214h.133v-.133h.134v-.134h.133v-.266h.133v-.267h.134v-.133h.133v-.267h.133v-.133h.134v-.267h.133v-.133h.133V212h.134v-.133H498v-.267h.133v-.133h.134v-.267h.133v-.133h.133v-.267h.134v-.133h.133v-.267h.133v-.133h.134V210h.133v-.133h.133v-.267h.134v-.133h.133v-.267h.133v-.267h.134v-.133H500v-.267h.133v-.133h.134v-.267h.133v-.266h.133v-.134h.134v-.266h.133v-.267h.133v-.133h.134v-.267h.133v-.133h.133v-.267h.134v-.267h.133V206h.133v-.267h.134v-.266H502v-.134h.133v-.266h.134v-.267h.133v-.133h.133v-.267h.134v-.267h.133v-.266h.133v-.134h.134v-.266h.133v-.267h.133v-.267h.134v-.133h.133v-.267h.133v-.266h.134V202H504v-.133h.133v-.267h.134v-.267h.133v-.266h.133v-.134h.134v-.266h.133v-.267h.133v-.267h.134v-.266h.133v-.267h.133v-.267h.134v-.266h.133v-.267h.133v-.267h.134v-.266H506v-.134h.133v-.266h.134v-.267h.133v-.267h.133v-.266h.134v-.267h.133v-.267h.133v-.266h.134V196h.133v-.267h.133v-.266h.134v-.267h.133v-.267h.133v-.4h.134v-.266H508V194h.133v-.267h.134v-.266h.133v-.267h.133v-.267h.134v-.266h.133v-.267h.133v-.267h.134v-.4h.133v-.266h.133v-.267h.134v-.4h.133v-.267h.133v-.4h.134v-.266H510v-.267h.133v-.4h.134v-.267h.133v-.266h.133v-.4h.134V188h.133v-.267h.133v-.4h.134v-.4h.133v-.266h.133v-.4h.134V186h.133v-.4h.133v-.4h.134v-.267H512v-.4h.133v-.4h.134v-.266h.133v-.4h.133v-.4h.134v-.4h.133v-.4h.133v-.4h.134v-.4h.133v-.4h.133v-.4h.134v-.4h.133v-.4h.133v-.4h.134v-.4H514v-.534h.133v-.4h.134v-.533h.133v-.4h.133v-.533h.134v-.4h.133v-.534h.133v-.533h.134v-.533h.133v-.534h.133v-.533h.134v-.533h.133v-.667h.133v-.533h.134v-.667H516v-.533h.133V170h.134v-.667h.133v-.8h.133v-.8h.134v-.8h.133v-.666h.133v-.8h.134v-.934h.133v-1.066h.133V162.4h.134v-1.067h.133v-1.066h.133V158.4h.134v-1.733H518v-10.8h-.133v-1.734h-.134v-1.6h-.133V141.2h-.133v-.933h-.134V139.2h-.133v-1.067h-.133v-.933h-.134v-.667h-.133v-.8h-.133v-.666h-.134v-.8h-.133v-.667h-.133v-.667h-.134v-.666H516v-.534h-.133v-.533h-.134v-.533h-.133V130h-.133v-.533h-.134v-.534h-.133v-.533h-.133v-.4h-.134v-.533h-.133v-.4h-.133v-.534h-.134v-.4h-.133v-.533h-.133v-.4h-.134v-.533H514v-.4h-.133v-.4h-.134v-.4h-.133v-.4h-.133v-.4h-.134v-.4h-.133v-.4h-.133v-.4h-.134v-.4h-.133v-.4h-.133v-.4h-.134V120h-.133v-.4h-.133v-.267h-.134v-.4H512v-.4h-.133v-.266h-.134v-.4h-.133v-.267h-.133v-.4h-.134v-.267h-.133v-.4h-.133v-.266h-.134v-.4h-.133v-.267h-.133v-.267h-.134v-.4h-.133v-.266h-.133v-.267h-.134v-.267H510v-.4h-.133v-.266h-.134v-.267h-.133v-.267h-.133v-.4h-.134v-.266h-.133V112h-.133v-.267h-.134v-.266h-.133v-.267h-.133v-.267h-.134v-.266h-.133v-.267h-.133v-.267h-.134v-.266H508v-.267h-.133v-.267h-.134v-.266h-.133v-.267h-.133v-.267h-.134v-.266h-.133V108h-.133v-.267h-.134v-.266h-.133v-.267h-.133v-.133h-.134v-.267h-.133v-.267h-.133v-.266h-.134V106H506v-.133h-.133v-.267h-.134v-.267h-.133v-.266h-.133v-.267h-.134v-.267h-.133v-.133h-.133v-.267h-.134v-.266h-.133v-.267h-.133v-.133h-.134v-.267h-.133v-.133h-.133v-.267h-.134v-.267H504v-.133h-.133v-.267h-.134v-.266h-.133v-.134h-.133v-.266h-.134v-.267h-.133v-.133h-.133v-.267h-.134v-.267h-.133v-.133h-.133v-.267h-.134V100h-.133v-.267h-.133V99.6h-.134v-.267H502V99.2h-.133v-.267h-.134v-.266h-.133v-.134h-.133v-.266h-.134v-.134h-.133v-.266h-.133v-.134h-.134v-.266h-.133v-.134h-.133v-.266h-.134v-.134h-.133v-.266h-.133v-.134h-.134v-.266H500v-.134h-.133V96h-.134v-.267h-.133V95.6h-.133v-.267h-.134V95.2h-.133v-.133h-.133V94.8h-.134v-.133h-.133V94.4h-.133v-.133h-.134v-.134h-.133v-.266h-.133v-.134h-.134v-.266H498v-.134h-.133V93.2h-.134v-.267h-.133V92.8h-.133v-.133h-.134V92.4h-.133v-.133h-.133v-.134h-.134v-.266h-.133v-.134h-.133V91.6h-.134v-.267h-.133V91.2h-.133v-.133h-.134v-.134H496v-.266h-.133v-.134h-.134V90.4h-.133v-.267h-.133V90h-.134v-.133h-.133v-.134h-.133v-.266h-.134v-.134h-.133V89.2h-.133v-.267h-.134V88.8h-.133v-.133h-.133v-.134h-.134v-.266H494v-.134h-.133V88h-.134v-.133h-.133v-.134h-.133v-.266h-.134v-.134h-.133V87.2h-.133v-.133h-.134v-.134h-.133v-.266h-.133v-.134h-.134V86.4h-.133v-.133h-.133v-.134h-.134V86H492v-.267h-.133V85.6h-.134v-.133h-.133v-.134h-.133V85.2h-.134v-.267h-.133V84.8h-.133v-.133h-.134v-.134h-.133V84.4h-.133v-.133h-.134v-.134h-.133V84h-.133v-.267h-.134V83.6H490v-.133h-.133v-.134h-.134V83.2h-.133v-.133h-.133v-.134h-.134V82.8h-.133v-.267h-.133V82.4h-.134v-.133h-.133v-.134h-.133V82h-.134v-.133h-.133v-.134h-.133V81.6h-.134v-.133H488V81.2h-.133v-.133h-.134v-.134h-.133V80.8h-.133v-.133h-.134v-.134h-.133V80.4h-.133v-.133h-.134v-.134h-.133V80h-.133v-.133h-.134v-.134h-.133V79.6h-.133v-.133h-.134v-.134H486V79.2h-.133v-.133h-.134v-.134h-.133V78.8h-.133v-.133h-.134v-.134h-.133V78.4h-.133v-.267h-.134V78h-.133v-.133h-.133v-.134h-.134V77.6h-.133v-.133h-.133v-.134h-.134V77.2H484v-.133h-.133v-.134h-.134V76.8h-.266v-.133h-.134v-.134h-.133V76.4h-.133v-.133h-.134v-.134h-.133V76h-.133v-.133h-.134v-.134h-.133V75.6h-.133v-.133h-.134v-.134H482V75.2h-.133v-.133h-.134v-.134h-.133V74.8h-.133v-.133h-.134v-.134h-.133V74.4h-.133v-.133h-.134v-.134h-.133V74h-.133v-.133h-.134v-.134h-.133V73.6h-.133v-.133h-.134v-.134h-.266V73.2h-.134v-.133h-.133v-.134h-.133V72.8h-.134v-.133h-.133v-.134h-.133V72.4h-.134v-.133h-.133v-.134h-.133V72h-.134v-.133h-.133v-.134h-.267V71.6H478v-.133h-.133v-.134h-.134V71.2h-.133v-.133h-.133v-.134h-.134V70.8h-.133v-.133h-.133v-.134h-.134V70.4h-.266v-.133h-.134v-.134h-.133V70h-.133v-.133h-.134v-.134H476V69.6h-.133v-.133h-.267v-.134h-.133V69.2h-.134v-.133h-.133v-.134h-.133V68.8h-.134v-.133h-.266v-.134h-.134V68.4h-.133v-.133h-.133v-.134h-.134V68H474v-.133h-.133v-.134h-.267V67.6h-.133v-.133h-.134v-.134h-.133V67.2h-.133v-.133h-.267v-.134h-.133V66.8h-.134v-.133h-.133v-.134h-.133V66.4H472v-.133h-.133v-.134h-.134V66h-.133v-.133h-.267v-.134h-.133V65.6h-.133v-.133h-.134v-.134h-.133V65.2h-.267v-.133h-.133v-.134h-.133V64.8h-.134v-.133H470v-.134h-.267V64.4h-.133v-.133h-.133v-.134h-.134V64h-.266v-.133h-.134v-.134h-.133V63.6h-.267v-.133h-.133v-.134h-.133V63.2h-.134v-.133h-.266v-.134h-.134V62.8h-.133v-.133h-.267v-.134h-.133V62.4h-.133v-.133h-.134v-.134h-.266V62h-.134v-.133h-.133v-.134h-.267V61.6H466v-.133h-.133v-.134h-.134V61.2h-.266v-.133h-.134v-.134h-.133V60.8h-.267v-.133h-.133v-.134h-.133V60.4h-.267v-.133h-.133v-.134H464V60h-.133v-.133h-.134v-.134h-.266V59.6h-.134v-.133h-.133v-.134h-.267V59.2h-.133v-.133h-.133v-.134h-.267V58.8h-.133v-.133h-.134v-.134h-.266V58.4h-.134v-.133h-.266v-.134h-.134V58h-.133v-.133h-.267v-.134h-.133V57.6h-.133v-.133h-.267v-.134h-.133V57.2H460v-.133h-.133v-.134h-.267V56.8h-.133v-.133h-.134v-.134h-.266V56.4h-.134v-.133h-.266v-.134h-.134V56h-.266v-.133h-.134v-.134h-.266V55.6h-.134v-.133h-.133v-.134h-.267V55.2h-.133v-.133h-.267v-.134h-.133V54.8h-.267v-.133h-.133v-.134h-.267V54.4H456v-.133h-.267v-.134h-.133V54h-.267v-.133h-.133v-.134h-.267V53.6h-.133v-.133h-.267v-.134h-.133V53.2h-.267v-.133H454v-.134h-.267V52.8h-.133v-.133h-.267v-.134h-.133V52.4h-.267v-.133h-.133v-.134h-.267V52h-.133v-.133h-.267v-.134H452V51.6h-.267v-.133h-.133v-.134h-.267V51.2h-.266v-.133h-.134v-.134h-.266V50.8h-.134v-.133h-.266v-.134H450V50.4h-.133v-.133h-.267v-.134h-.133V50h-.267v-.133h-.267v-.134h-.133V49.6h-.267v-.133h-.133v-.134h-.267V49.2H448v-.133h-.267v-.134h-.266V48.8h-.134v-.133h-.266v-.134h-.267V48.4h-.133v-.133h-.267v-.134h-.267V48H446v-.133h-.267v-.134h-.266V47.6h-.134v-.133h-.266v-.134h-.267V47.2h-.133v-.133h-.267v-.134h-.267V46.8H444v-.133h-.267v-.134h-.266V46.4h-.134v-.133h-.266v-.134h-.267V46h-.133v-.133h-.267v-.134h-.267V45.6h-.266v-.133h-.134v-.134h-.266V45.2h-.267v-.133h-.267v-.134h-.133V44.8h-.267v-.133h-.266v-.134H440V44.4h-.133v-.133h-.267v-.134h-.267V44h-.266v-.133h-.134v-.134h-.266V43.6h-.267v-.133h-.267v-.134H438V43.2h-.267v-.133h-.266v-.134h-.267V42.8h-.267v-.133h-.266v-.134h-.267V42.4h-.133v-.133H436v-.134h-.267V42h-.266v-.133h-.267v-.134h-.267V41.6h-.133v-.133h-.267v-.134h-.266V41.2H434v-.133h-.267v-.134h-.266V40.8h-.267v-.133h-.133v-.134h-.267V40.4h-.267v-.133h-.266v-.134H432V40h-.267v-.133h-.266v-.134h-.267V39.6h-.267v-.133h-.266v-.134h-.267V39.2h-.267v-.133h-.266v-.134h-.267V38.8h-.133v-.133h-.267v-.134h-.267V38.4h-.266v-.133h-.267v-.134h-.267V38h-.266v-.133h-.267v-.134h-.267V37.6h-.266v-.133h-.267v-.134h-.267V37.2h-.266v-.133H426v-.134h-.267V36.8h-.266v-.133h-.267v-.134h-.4V36.4h-.267v-.133h-.266v-.134H424V36h-.267v-.133h-.266v-.134h-.267V35.6h-.267v-.133h-.266v-.134h-.267V35.2h-.267v-.133h-.266v-.134h-.267V34.8h-.267v-.133h-.4v-.134h-.266V34.4h-.267v-.133h-.267v-.134h-.266V34h-.267v-.133h-.267v-.134h-.4V33.6h-.266v-.133h-.267v-.134h-.267V33.2h-.266v-.133h-.267v-.134h-.4V32.8h-.267v-.133h-.266v-.134h-.267V32.4h-.4v-.133h-.267v-.134h-.266V32h-.267v-.133h-.4v-.134h-.267V31.6h-.266v-.133H414v-.134h-.4V31.2h-.267v-.133h-.266v-.134h-.267V30.8h-.4v-.133h-.267v-.134h-.266V30.4h-.267v-.133h-.4v-.134h-.267V30h-.4v-.133h-.266v-.134H410V29.6h-.4v-.133h-.267v-.134h-.266V29.2h-.4v-.133h-.267v-.134h-.4V28.8h-.267v-.133h-.266v-.134h-.4V28.4h-.267v-.133h-.267v-.134h-.4V28h-.266v-.133h-.4v-.134h-.267V27.6h-.4v-.133h-.267v-.134h-.4V27.2h-.266v-.133h-.4v-.134h-.267V26.8h-.4v-.133h-.267v-.134h-.4V26.4h-.266v-.133h-.4v-.134h-.267V26h-.4v-.133h-.4v-.134h-.267V25.6h-.4v-.133h-.266v-.134h-.4V25.2h-.4v-.133h-.267v-.134h-.4V24.8h-.4v-.133h-.267v-.134h-.4V24.4h-.4v-.133h-.266v-.134h-.4V24h-.267v-.133h-.4v-.134h-.4V23.6h-.4v-.133h-.267v-.134h-.4V23.2h-.4v-.133h-.4v-.134h-.4V22.8h-.266v-.133h-.4v-.134h-.4V22.4h-.4v-.133h-.267v-.134h-.4V22h-.4v-.133h-.4v-.134h-.4V21.6h-.4v-.133h-.4v-.134h-.267V21.2h-.4v-.133h-.4v-.134h-.4V20.8h-.4v-.133h-.4v-.134h-.4V20.4h-.4v-.133h-.4v-.134h-.4V20h-.4v-.133h-.4v-.134h-.4V19.6h-.4v-.133h-.4v-.134h-.4V19.2h-.4v-.133h-.4v-.134h-.4V18.8h-.533v-.133h-.4v-.134h-.4V18.4h-.4v-.133h-.4v-.134h-.4V18h-.4v-.133h-.4v-.134h-.533V17.6h-.4v-.133h-.4v-.134h-.534V17.2h-.4v-.133h-.4v-.134h-.533V16.8h-.4v-.133h-.4v-.134h-.4V16.4h-.533v-.133h-.4v-.134h-.4V16h-.534v-.133h-.4v-.134h-.533V15.6h-.4v-.133h-.533v-.134h-.4V15.2h-.534v-.133h-.4v-.134h-.533V14.8h-.4v-.133h-.533v-.134h-.4V14.4h-.534v-.133h-.533v-.134h-.4V14h-.533v-.133h-.534v-.134h-.533V13.6h-.4v-.133h-.533v-.134h-.534V13.2h-.4v-.133h-.533v-.134h-.533V12.8h-.534v-.133h-.533v-.134h-.533V12.4h-.534v-.133h-.533v-.134h-.533V12h-.534v-.133H356v-.134h-.533V11.6h-.534v-.133h-.4v-.134H354V11.2h-.667v-.133h-.533v-.134h-.533V10.8h-.667v-.133h-.533v-.134h-.534V10.4H350v-.133h-.667v-.134h-.533V10h-.533v-.133h-.534v-.134h-.666V9.6h-.667v-.133h-.533v-.134h-.667V9.2h-.533v-.133H344v-.134h-.667V8.8h-.533v-.133h-.667v-.134h-.533V8.4h-.667v-.133h-.666v-.134h-.667V8h-.667v-.133h-.666v-.134h-.667V7.6h-.667v-.133h-.666v-.134h-.667V7.2h-.667v-.133h-.8v-.134h-.666V6.8h-.8v-.133H332v-.134h-.667V6.4h-.8v-.133h-.666v-.134h-.8V6h-.8v-.133h-.667v-.134h-.8V5.6h-.8v-.133h-.8v-.134h-.8V5.2h-.8v-.133h-.8v-.134h-.933V4.8h-.8v-.133h-.934v-.134h-.8V4.4h-.933v-.133h-.8v-.134h-.933V4h-.934v-.133h-.933v-.134h-1.067V3.6h-.933v-.133h-.933v-.134h-.934V3.2h-1.066v-.133h-1.2v-.134H307.6V2.8h-1.067v-.133h-1.066v-.134h-1.2V2.4h-1.2v-.133h-1.2v-.134h-1.334V2h-1.2v-.133H298v-.134h-1.467V1.6h-1.466v-.133H293.6v-.134h-1.467V1.2H290.4v-.133h-1.867V.933H286.8V.8h-2V.667h-2.267V.533h-2.266V.4h-2.8V.267h-3.334V.133h-4.4V0z"></path><g fill="#FFF"><path d="M129.905 262.533h6.104c.427 0 .608-.152.699-.607l2.125-12.026c.062-.456-.06-.608-.486-.608h-6.102c-.426 0-.609.152-.668.608l-2.125 12.026c-.093.455.03.607.453.607Zm-4.89-.24 2.249-12.757c.485-2.886 2.065-4.25 4.889-4.25h7.684c2.823 0 3.918 1.364 3.431 4.25l-2.247 12.756c-.516 2.886-2.096 4.25-4.918 4.25h-7.686c-2.823 0-3.917-1.364-3.401-4.25M153.812 262.897c1.001 0 1.216-.182 1.368-.972l1.243-7.166c.152-.79 0-.972-1.002-.972-2.004 0-3.097.304-4.433.972l-1.245 7.166c1.093.67 2.065.972 4.069.972Zm-6.195-12.753h4.191l-.425 2.43c1.337-1.52 2.55-2.551 5.588-2.551 3.28 0 4.252 1.245 3.705 4.25l-1.427 8.14c-.516 3.006-1.944 4.252-5.224 4.252-3.037 0-3.886-1.034-4.676-2.552l-1.276 7.288h-4.192l3.736-21.257M173.285 256.703l.456-2.49c.06-.485-.092-.668-.574-.668h-3.676c-.456 0-.668.183-.731.669l-.423 2.489h4.948Zm-10.204 5.893 1.488-8.505c.486-2.703 1.914-3.947 4.558-3.947h5.616c2.644 0 3.676 1.244 3.19 3.947l-.942 5.437h-9.172l-.516 2.945c-.09.487.062.669.516.669h3.674c.487 0 .702-.182.791-.669l.212-1.276h4.19l-.24 1.399c-.487 2.7-1.945 3.947-4.589 3.947h-5.616c-2.644 0-3.645-1.247-3.16-3.947M182.737 250.144h4.192l-.426 2.4c1.338-1.52 2.552-2.552 5.466-2.552 3.158 0 4.162 1.244 3.646 4.07l-2.188 12.48h-4.191l2.125-11.995c.092-.609-.06-.79-.909-.79-1.944 0-3.008.304-4.313.973l-2.096 11.813h-4.191l2.885-16.399M206.313 262.292l2.248-12.756c.486-2.886 2.066-4.25 4.888-4.25h6.986c2.825 0 3.916 1.364 3.433 4.25l-.608 3.461h-4.373l.545-3.097c.06-.456-.06-.608-.516-.608h-5.375c-.425 0-.608.152-.666.608l-2.13 12.026c-.089.455.034.607.456.607h5.376c.456 0 .638-.152.73-.607l.545-3.098h4.373l-.605 3.464c-.519 2.886-2.128 4.25-4.921 4.25h-6.984c-2.824 0-3.918-1.364-3.402-4.25M228.821 244.373h4.192l-1.457 8.171c1.335-1.52 2.55-2.552 5.467-2.552 3.157 0 4.158 1.244 3.642 4.07l-2.185 12.48h-4.19l2.125-11.995c.092-.609-.06-.79-.912-.79-1.944 0-3.006.304-4.311.973l-2.096 11.813h-4.19l3.915-22.17M248.54 262.897c2.004 0 3.097-.301 4.433-.972l1.246-7.166c-1.094-.668-2.066-.972-4.07-.972-1.001 0-1.216.182-1.365.972l-1.245 7.166c-.152.79 0 .972 1.001.972Zm-5.285-.484 1.428-8.14c.548-3.005 1.973-4.25 5.222-4.25 3.038 0 3.92 1.03 4.71 2.55l.424-2.429h4.161l-2.885 16.399h-4.162l.427-2.43c-1.336 1.518-2.583 2.552-5.62 2.552-3.25 0-4.221-1.246-3.705-4.252M263.76 250.144h4.192l-.456 2.552c1.305-1.52 2.55-2.552 4.981-2.552h1.306l-.698 3.947h-2.036c-1.55 0-2.641.304-3.946.972l-2.036 11.48h-4.192l2.885-16.399M279.527 262.17c2.002 0 3.097-.305 4.432-.973l1.124-6.438c-1.094-.668-2.066-.972-4.07-.972-1.001 0-1.216.182-1.305.668l-1.245 7.046c-.09.487.062.668 1.064.668Zm-4.314 5.89h6.866c.485 0 .697-.181.786-.668l.7-4.007c-1.305 1.518-2.552 2.55-5.589 2.55-3.25 0-4.25-1.244-3.735-4.251l1.306-7.41c.548-3.006 1.973-4.251 5.222-4.251 3.038 0 3.92 1.03 4.71 2.55l.424-2.429h4.192l-3.039 17.31c-.485 2.702-1.943 3.947-4.584 3.947h-7.835l.576-3.341M302.339 256.703l.456-2.49c.06-.485-.092-.668-.575-.668h-3.676c-.456 0-.668.183-.73.669l-.423 2.489h4.948Zm-10.204 5.893 1.488-8.505c.486-2.703 1.913-3.947 4.557-3.947h5.617c2.644 0 3.675 1.244 3.19 3.947l-.943 5.437h-9.172l-.516 2.945c-.09.487.063.669.516.669h3.676c.485 0 .7-.182.79-.669l.211-1.276h4.191l-.241 1.399c-.486 2.7-1.944 3.947-4.587 3.947h-5.617c-2.644 0-3.646-1.247-3.16-3.947M328.192 257.919l-.85-8.928-4.009 8.928h4.859Zm-3.401-12.634h6.317l2.61 21.258h-4.674l-.456-4.617h-7.076l-2.065 4.617h-4.738l10.082-21.258M340.652 244.374h4.19l-3.918 22.169h-4.19l3.918-22.17M349.25 244.374h4.19l-3.918 22.169h-4.19l3.917-22.17M357.783 244.373h4.436l-.698 3.947h-4.436l.698-3.947Zm-.91 5.771h4.192l-2.885 16.399h-4.192l2.885-16.399M368.387 262.897c2.002 0 3.097-.301 4.432-.972l1.246-7.166c-1.094-.668-2.066-.972-4.069-.972-1.001 0-1.216.182-1.365.972l-1.247 7.166c-.152.79 0 .972 1.003.972Zm-5.286-.484 1.428-8.14c.548-3.005 1.974-4.25 5.223-4.25 3.037 0 3.92 1.03 4.71 2.55l.423-2.429h4.162l-2.887 16.399h-4.161l.426-2.43c-1.336 1.518-2.581 2.552-5.618 2.552-3.25 0-4.222-1.246-3.706-4.252M383.61 250.144h4.19l-.425 2.4c1.334-1.52 2.55-2.552 5.466-2.552 3.16 0 4.162 1.244 3.643 4.07l-2.185 12.48h-4.191l2.125-11.995c.092-.609-.06-.79-.909-.79-1.944 0-3.008.304-4.313.973l-2.096 11.813h-4.191l2.885-16.399M399.041 262.596l1.488-8.505c.486-2.703 1.914-3.947 4.558-3.947h5.222c2.642 0 3.643 1.244 3.158 3.947l-.364 2.066h-4.162l.304-1.702c.092-.486-.06-.668-.545-.668h-3.28c-.456 0-.668.182-.76.668l-1.368 7.775c-.09.485.063.667.519.667h3.278c.487 0 .699-.182.791-.667l.304-1.7h4.159l-.364 2.066c-.486 2.7-1.914 3.947-4.555 3.947h-5.223c-2.644 0-3.645-1.247-3.16-3.947M425.741 256.703l.456-2.49c.06-.485-.092-.668-.576-.668h-3.674c-.456 0-.668.183-.731.669l-.423 2.489h4.948Zm-10.204 5.893 1.488-8.505c.486-2.703 1.914-3.947 4.558-3.947h5.616c2.644 0 3.676 1.244 3.189 3.947l-.941 5.437h-9.172l-.516 2.945c-.09.487.062.669.516.669h3.674c.487 0 .702-.182.791-.669l.21-1.276h4.193l-.242 1.399c-.486 2.7-1.944 3.947-4.588 3.947h-5.616c-2.644 0-3.645-1.247-3.16-3.947"></path></g><g transform="matrix(1 0 0 -1 77.514 222.005)"><use fill="#000" filter="url(#b)" xlink:href="#c"></use><use fill="#FFF" xlink:href="#c"></use></g><g transform="matrix(1 0 0 -1 77.514 222.005)"><use fill="#000" filter="url(#d)" xlink:href="#e"></use><use fill="#FFF" xlink:href="#e"></use></g><g transform="matrix(1 0 0 -1 77.514 222.005)"><use fill="#000" filter="url(#f)" xlink:href="#g"></use><use fill="#FFF" xlink:href="#g"></use></g></g></svg>
+
+        </a>
+
+                            <div class="navs-langs">
+                <i class="navs-langs__globe fa-regular fa-sharp fa-globe"></i>
+                                    <a aria-label="Activate language English"
+                    class="navs-langs__link is-active"
+                    href="https://openchargealliance.org/protocols/open-charge-point-protocol/">
+                        en
+                    </a>
+                            </div>
+        
+                <div class="navs-group">
+            <button class="navs-toggle button navs-group__key"
+            aria-label="Open or close the main menu"
+            aria-controls="headerMenus"
+            data-target="#headerMenus"
+            data-toggle="js-collapse"
+            data-variant="outline"
+            aria-expanded="false"
+            id="headerToggle">
+                <span class="navs-toggle__bar"></span>
+                <span class="navs-toggle__bar"></span>
+                <span class="navs-toggle__bar"></span>
+                <span class="navs-toggle__bar"></span>
+            </button>
+                
+                        
+            <a class="button navs-group__key"
+            href="/sign-in"
+            data-variant="outline">
+                <i class="navs-group__key-icon fa-sharp fa-regular fa-user"></i>
+            </a>
+            
+            <div class="header-search">
+                <a href="https://openchargealliance.org/?s="
+                        class="button navs-group__key"
+                        data-variant="outline"
+                        role="button">
+                    <i class="fa-regular fa-search header-search__toggle-icon"></i>
+                </a>
+            </div>
+            
+        </div>
+
+                <div class="navs-menus" 
+        id="headerMenus">
+            <ul id="headerMenu2" class="menu-main"><li  id="menu-item-278105" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-main__nav menu-main__nav-278105"><a href="https://openchargealliance.org/protocols/open-charge-point-protocol/" class="menu-main__link is-active">Protocols</a></li>
+<li  id="menu-item-1591" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__nav menu-main__nav-1591"><a href="https://openchargealliance.org/test-tool/" class="menu-main__link">Test Tools</a></li>
+<li  id="menu-item-9054" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-main__nav--dropdown dropdown menu-main__nav menu-main__nav-9054"><a href="https://openchargealliance.org/certificationocpp/" class="menu-main__link menu-main__link--dropdown dropdown-toggle" aria-haspopup="true" aria-expanded="false">Certification</a><button aria-label="Open of sluit het submenu" type="button" class="toggle-dropdown"><i class="fa-regular fa-sharp fa-chevron-down"></i></button>
+<ul class="menu-main__dropdown dropdown-menu menu-main__dropdown--depth-0">
+	<li  id="menu-item-278011" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-278011"><a href="https://openchargealliance.org/certification-program/" class="menu-main__dropdown-link">OCPP Certification program</a></li>
+	<li  id="menu-item-278014" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-278014"><a href="https://openchargealliance.org/testing-laboratories/" class="menu-main__dropdown-link">Testing laboratories</a></li>
+	<li  id="menu-item-278023" class="menu-item menu-item-type-custom menu-item-object-custom menu-main__dropdown-nav menu-main__dropdown-nav-278023"><a href="https://openchargealliance.org/certified-companies/" class="menu-main__dropdown-link">Certified Products</a></li>
+	<li  id="menu-item-278015" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-278015"><a href="https://openchargealliance.org/verification-of-certificates/" class="menu-main__dropdown-link">Verification of certificates</a></li>
+</ul>
+</li>
+<li  id="menu-item-26" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-main__nav--dropdown dropdown menu-main__nav menu-main__nav-26"><a href="https://openchargealliance.org/community/" class="menu-main__link menu-main__link--dropdown dropdown-toggle" aria-haspopup="true" aria-expanded="false">Community</a><button aria-label="Open of sluit het submenu" type="button" class="toggle-dropdown"><i class="fa-regular fa-sharp fa-chevron-down"></i></button>
+<ul class="menu-main__dropdown dropdown-menu menu-main__dropdown--depth-0">
+	<li  id="menu-item-278029" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-278029"><a href="https://openchargealliance.org/join-us/" class="menu-main__dropdown-link">Membership &#038; benefits</a></li>
+	<li  id="menu-item-278030" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-278030"><a href="https://openchargealliance.org/join-us/working-groups/" class="menu-main__dropdown-link">The OCA Working Groups</a></li>
+	<li  id="menu-item-278036" class="menu-item menu-item-type-custom menu-item-object-custom menu-main__dropdown-nav menu-main__dropdown-nav-278036"><a href="https://openchargealliance.org/participants/" class="menu-main__dropdown-link">Meet our members</a></li>
+	<li  id="menu-item-278032" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-278032"><a href="https://openchargealliance.org/golden-suts/" class="menu-main__dropdown-link">Golden SUT program</a></li>
+	<li  id="menu-item-318288" class="menu-item menu-item-type-custom menu-item-object-custom menu-main__dropdown-nav menu-main__dropdown-nav-318288"><a href="/events" class="menu-main__dropdown-link">Working group meetings</a></li>
+</ul>
+</li>
+<li  id="menu-item-27" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-main__nav menu-main__nav-27"><a href="https://openchargealliance.org/news/" class="menu-main__link">News</a></li>
+<li  id="menu-item-28" class="menu-item menu-item-type-post_type_archive menu-item-object-event menu-item-has-children menu-main__nav--dropdown dropdown menu-main__nav menu-main__nav-28"><a href="https://openchargealliance.org/events/" class="menu-main__link menu-main__link--dropdown dropdown-toggle" aria-haspopup="true" aria-expanded="false">Events</a><button aria-label="Open of sluit het submenu" type="button" class="toggle-dropdown"><i class="fa-regular fa-sharp fa-chevron-down"></i></button>
+<ul class="menu-main__dropdown dropdown-menu menu-main__dropdown--depth-0">
+	<li  id="menu-item-116271" class="menu-item menu-item-type-custom menu-item-object-custom menu-main__dropdown-nav menu-main__dropdown-nav-116271"><a href="https://openchargealliance.org/events/" class="menu-main__dropdown-link">All events</a></li>
+	<li  id="menu-item-116268" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-116268"><a href="https://openchargealliance.org/ocpp-plugfest/" class="menu-main__dropdown-link">What is an OCPP Plugfest</a></li>
+	<li  id="menu-item-116269" class="menu-item menu-item-type-post_type menu-item-object-page menu-main__dropdown-nav menu-main__dropdown-nav-116269"><a href="https://openchargealliance.org/webinars/" class="menu-main__dropdown-link">Webinars</a></li>
+</ul>
+</li>
+<a target=''href='https://openchargealliance.atlassian.net/servicedesk/customer/portal/2/group/3/create/18'class='button button--center'>Join us</a></ul>
+            <ul id="headerMenu1" class="menu-subs"><li  id="menu-item-159313" class="menu-item menu-item-type-post_type_archive menu-item-object-whitepaper menu-subs__nav menu-subs__nav-159313"><a href="https://openchargealliance.org/ocpp-info-whitepapers/" class="menu-subs__link">Whitepapers</a></li>
+<li  id="menu-item-159699" class="menu-item menu-item-type-post_type menu-item-object-page menu-subs__nav menu-subs__nav-159699"><a href="https://openchargealliance.org/webinars/" class="menu-subs__link">Webinars</a></li>
+<li  id="menu-item-1356" class="menu-item menu-item-type-post_type menu-item-object-page menu-subs__nav menu-subs__nav-1356"><a href="https://openchargealliance.org/about-us/" class="menu-subs__link">About us</a></li>
+<li  id="menu-item-40" class="menu-item menu-item-type-post_type menu-item-object-page menu-subs__nav menu-subs__nav-40"><a href="https://openchargealliance.org/contact/" class="menu-subs__link">Contact</a></li>
+<li  id="menu-item-38" class="menu-item menu-item-type-post_type menu-item-object-page menu-subs__nav menu-subs__nav-38"><a href="https://openchargealliance.org/faq/" class="menu-subs__link">FAQ</a></li>
+</ul>
+        </div>
+        
+
+                <div class="navs-cover">
+            <!-- cover -->         
+        </div>
+    </div>
+</header><main id="themeMain">
+        <div class="hero-cols">
+    <div class="hero-cols__grid">
+
+                
+            
+            <picture class="hero-cols__mask">
+
+                <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_060_2048px_sRGB-1280x854.jpg" media="(min-width: 100em)">
+                <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_060_2048px_sRGB-1024x683.jpg" media="(min-width: 048em)">
+                <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_060_2048px_sRGB-768x512.jpg" media="(min-width: 036em)">
+
+                <img src="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_060_2048px_sRGB-576x384.jpg" height="1366" width="2048" alt="" 
+                class="img-fit">
+
+            </picture>
+
+        
+        <div class="hero-cols__body">
+
+            <svg class="sr-only" width="0" height="0">
+                <clipPath id="heroShapePath" clipPathUnits="objectBoundingBox" transform="scale(0.00087489063, 0.00348432055)">
+                    <path d="M1136.06 428.924C1071.47 170.644 456.443 -115.442 136.747 48.8938C-77.7328 159.171 -68.0819 642.527 369.787 784.052C688.74 887.175 1206.11 709.206 1136.06 428.924Z"/>
+                </clipPath>
+            </svg>
+        
+            <svg class="sr-only" width="0" height="0">
+                <clipPath id="heroShapePathMd" clipPathUnits="objectBoundingBox" transform="scale(0.00087527352, 0.00215053763)">
+                    <path d="M1136.06 428.924C1071.47 170.644 456.443 -115.442 136.747 48.8938C-77.7328 159.171 -68.0819 642.527 369.787 784.052C688.74 887.175 1206.11 709.206 1136.06 428.924Z"/>
+                </clipPath>
+            </svg>
+
+            <div data-hero-body 
+            class="flow">
+
+                
+                        
+                        
+                                                        
+                                            
+                    <h1 class="hx-flow h2 flow">
+
+                                                                    <strong class="hx-flow__label">
+                    OCPP
+                    <span>:</span>
+                </strong>
+                                    
+                        Discover our open standards for future-ready EV charging
+
+                    </h1>
+
+                   
+                    
+                        
+                        
+                            
+                                            
+                                            <div class="list-crumbs">
+                            <span><span><a href="https://openchargealliance.org/protocols/">Protocols</a></span> / <span class="breadcrumb_last" aria-current="page">Discover our open standards for future-ready EV charging</span></span>
+                        </div>
+                    
+                
+            </div>
+            
+        </div>
+
+    </div>
+</div>
+        <div class="flow blocks">
+                
+                            
+                                        <div class="section text-img"
+                >
+                    <div class="container text-img__grid">
+                        
+                                                <div class="text-img__text flow">
+                            
+                            <p><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8">OCPP is the global open communication protocol between charging stations and charging management systems. It helps the EV charging </span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8">ecosystem build infrastructure that is interoperable, </span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8">scalable,</span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8"> and less dependent on proprietary systems.</span></span><span class="LineBreakBlob BlobObject SCXP80890500 BCX8"><span class="SCXP80890500 BCX8">​</span><br class="SCXP80890500 BCX8" /></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8">OCPP 1.6 </span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="annotation-fc358705-625d-431b-8800-6e1cfe4255cb AdvancedProofingIssueZoomed SCXP80890500 BCX8">remains</span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8"> widely used, but the industry is moving towards OCPP 2.x. OCPP 2.0.1 and OCPP 2.1 support more advanced functionality for </span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8">secure, </span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="annotation-fc358705-625d-431b-8800-6e1cfe4255cb AdvancedProofingIssueZoomed SCXP80890500 BCX8">smart</span></span><span class="TextRun SCXP80890500 BCX8" lang="EN-US" xml:lang="EN-US" data-usefontface="true" data-contrast="none"><span class="NormalTextRun SCXP80890500 BCX8"> and future-ready charging infrastructure. </span></span></p>
+<p><strong>At the moment there are three versions of OCPP available.</strong></p>
+<ul>
+<li><span style="color: #1c1c1c; background: white;">OCPP 1.6 was released in 2015.</span></li>
+<li>OCPP 2.0.1 was released in 2020. <span data-olk-copy-source="MessageBody">OCPP 2.0.1 ed3</span> was <a href="https://openchargealliance.org/ocpp-achieves-international-standard-status/" target="_blank" rel="noopener">approved as an IEC standard (IEC63584)</a><span style="color: #1c1c1c;"> in 2024.</span></li>
+<li>OCPP 2.1 was released in 2025.</li>
+</ul>
+
+                            
+                                                            <div class="flex-buttons">
+                                                                            <a href="#ExploreOCPP2.1"
+                                        class="button">
+                                            Explore OCPP 2.1
+                                            <i class="fa-sharp fa-regular fa-long-arrow-down"></i>
+                                        </a>
+                                                                            <a href="#ExploreOCPP2.0.1"
+                                        class="button">
+                                            Explore OCPP 2.0.1
+                                            <i class="fa-sharp fa-regular fa-long-arrow-down"></i>
+                                        </a>
+                                                                            <a href="#ExploreOCPP1.6"
+                                        class="button">
+                                            Explore OCPP 1.6
+                                            <i class="fa-sharp fa-regular fa-long-arrow-down"></i>
+                                        </a>
+                                                                    </div>
+                                                    </div>
+                    </div>
+                </div>
+            
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+            
+            
+                        
+                        
+                        
+                        
+                        
+            
+            
+                    
+                                        <div class="section text-img"
+                id=ExploreOCPP2.1 >
+                    <div class="container text-img__grid">
+                        
+                                                <div class="text-img__text flow">
+                                                            <h2 class="hx-flow flow">
+                                                                            <strong class="hx-flow__label">
+                                            OCPP 2.1
+                                        </strong>
+                                                                        Open charge point protocol 2.1
+                                </h2>
+                            
+                            <p><span class="TextRun SCXW257060661 BCX8" lang="EN-US" xml:lang="EN-US" data-contrast="none"><span class="NormalTextRun SCXW257060661 BCX8"><strong>OCPP 2.1</strong> is designed for smarter, more efficient, and user-friendly EV charging solutions. It is part of our mission to stay ahead and to improve constantly. We reached this milestone thanks to the input and feedback we received from OCA participants and OCPP enthusiasts from </span></span><span class="TextRun SCXW257060661 BCX8" lang="EN-US" xml:lang="EN-US" data-contrast="none"><span class="NormalTextRun SCXW257060661 BCX8">all over the world! </span></span><span class="TextRun SCXW257060661 BCX8" lang="EN-US" xml:lang="EN-US" data-contrast="none"><span class="NormalTextRun SCXW257060661 BCX8">Together, we define the future of EV charging.</span></span><span class="EOP SCXW257060661 BCX8" data-ccp-props="{&quot;335557856&quot;:16777215,&quot;335559739&quot;:0}"> </span></p>
+<p>OCPP 2.1 builds on OCPP 2.0.1 by introducing additional functionality. Care has been taken to ensure that all application logic developed for OCPP 2.0.1 remains compatible with OCPP 2.1.</p>
+<p><span data-contrast="none">OCPP 2.1 includes improved and added functionalities compared to OCPP 2.0.1:</span><span data-ccp-props="{&quot;335557856&quot;:16777215,&quot;335559738&quot;:300,&quot;335559739&quot;:0}"> </span></p>
+<ol>
+<li><em><b>Support for ISO 15118-20: </b>Support for ISO 15118-20 with bidirectional power transfer.<b> </b> </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>New Functional Block on Bidirectional Charging:</b> Enablement of bidirectional energy flows (V2X), allowing EVs to act as energy sources.<b> </b> </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>New Functional Block on DER Control:</b> Enhanced integration with distributed energy resources (DER). </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>Improved Smart Charging:</b> Advanced tools for optimized energy distribution across charging stations. </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>Extended Transaction Options</b>: Possibility to perform transactions with fixed costs, energy or time. Possibility to resume transactions after a forced reboot. </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>Battery Swapping: </b>Support for battery swap stations for two- and three-wheelers and electric vehicles. </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>Local Cost Calculation:</b> Support for local cost calculation on the charging station.<b> </b> </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>New Authorization Options: </b> </em>
+<ul>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>Support for Prepaid Charge Cards:</b> Transaction cost cannot exceed prepaid card balance.  </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>Support for Ad Hoc Payment:</b> Pay with credit or debit card via a built-in or a stand-alone credit card terminal. </em></li>
+<li data-leveltext="%1." data-font="Segoe UI" data-listid="2" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559683&quot;:0,&quot;335559684&quot;:-1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0,46],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="2" data-aria-level="1"><em><b>Secure Dynamic QR Codes:</b> Introduction of secure dynamic QR-codes for ad hoc payment. </em></li>
+</ul>
+</li>
+<li><em><b>Many Additional Improvements:</b> A variety of updates driven by feedback from the EV charging community. </em></li>
+</ol>
+
+                            
+                                                            <div class="flex-buttons">
+                                                                            <a rel='noopener noreferrer'
+                                        
+                                        target=""
+                                        href="/download-ocpp/" 
+                                        class="button">
+                                            Download
+                                        </a>
+                                                                    </div>
+                                                    </div>
+                    </div>
+                </div>
+            
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+            
+            
+                        
+                        
+                        
+                        
+                        
+            
+            
+                    
+                                        <div class="section text-img text-img--rtl"
+                id=ExploreOCPP2.0.1 >
+                    <div class="container text-img__grid">
+                                                                                <picture class="text-img__picture">
+                                <source srcset="https://openchargealliance.org/wp-content/uploads/2024/12/Schermafbeelding-2024-12-19-174143-768x597.png.webp" media="(min-width: 36em)" type="image/webp"><source srcset="https://openchargealliance.org/wp-content/uploads/2024/12/Schermafbeelding-2024-12-19-174143-768x597.png" media="(min-width: 36em)">
+                                <img height="597" 
+                                width="768" 
+                                alt="OCPP (IEC 63584) has officially been voted in as a CENELEC standard."
+                                src="https://openchargealliance.org/wp-content/uploads/2024/12/Schermafbeelding-2024-12-19-174143-576x448.png"
+                                class="img-fit">
+
+                            </picture>
+                        
+                                                <div class="text-img__text flow">
+                                                            <h2 class="hx-flow flow">
+                                                                            <strong class="hx-flow__label">
+                                            OCPP 2.0.1
+                                        </strong>
+                                                                        Open charge point protocol 2.0.1
+                                </h2>
+                            
+                            <p>OCPP 2.0 made its first appearance in 2018 as the successor to OCPP 1.6. However, OCA, in collaboration with the community, decided that version 2.0 would benefit from additional features. Thanks to the hard work of both the OCA team and the community, OCPP 2.0.1 was introduced in 2020 and is on its way to replacing OCPP 1.6 as the new industry standard for communication between <span data-contrast="none">the CS and CSMS. </span></p>
+<p><span data-contrast="none">OCPP 2.0.1 has the following improved/added functionalities in comparison to OCPP 1.6:  </span></p>
+<ul>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Device Management</span></i><span data-contrast="none"> Features to get and set configurations and also to monitor a Charging Station.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Improved transaction handling</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Added security</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Added smart charging functionalities</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Support for ISO 15118</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Display and messaging support</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+</ul>
+<ul>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Many additional improvements requested by the EV charging community </span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+</ul>
+<p><span data-contrast="none">Note that OCPP 1.6 and OCPP 2.0.1 are not compatible. </span><span data-olk-copy-source="MessageBody">OCPP 2.0.1 ed3 </span>was <a href="https://openchargealliance.org/ocpp-achieves-international-standard-status/" target="_blank" rel="noopener">approved as an IEC standard (IEC63584)</a><span style="color: #1c1c1c;"> in 2024.</span></p>
+
+                            
+                                                            <div class="flex-buttons">
+                                                                            <a rel='noopener noreferrer'
+                                        
+                                        target=""
+                                        href="/download-ocpp/" 
+                                        class="button">
+                                            Download
+                                        </a>
+                                                                            <a 
+                                        data-variant='secondary'
+                                        target=""
+                                        href="https://openchargealliance.org/test-tool/" 
+                                        class="button">
+                                            Test Tool
+                                        </a>
+                                                                            <a rel='noopener noreferrer'
+                                        data-variant='secondary'
+                                        target=""
+                                        href="/certification/certification-ocpp-2-0-1/" 
+                                        class="button">
+                                            Certification
+                                        </a>
+                                                                            <a rel='noopener noreferrer'
+                                        data-variant='secondary'
+                                        target=""
+                                        href="/whitepapers/" 
+                                        class="button">
+                                            Whitepapers
+                                        </a>
+                                                                    </div>
+                                                    </div>
+                    </div>
+                </div>
+            
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+            
+            
+                        
+                        
+                        
+                        
+                        
+            
+            
+                    
+                                        <div class="section text-img"
+                id=ExploreOCPP1.6 >
+                    <div class="container text-img__grid">
+                        
+                                                <div class="text-img__text flow">
+                                                            <h2 class="hx-flow flow">
+                                                                            <strong class="hx-flow__label">
+                                            OCPP 1.6
+                                        </strong>
+                                                                        Open Charge Point Protocol 1.6
+                                </h2>
+                            
+                            <p>OCPP 1.6 was released in 2015 and brought the protocol to a new level. Since then, downloads have steadily increased, and OCPP 1.6 is now widely implemented by CS and CSMS manufacturers around the world.</p>
+<p><span data-contrast="none">OCPP 1.6 functions are: </span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></p>
+<ul>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">OCPP 1.5</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Both SOAP and JSON versions</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Smart Charging support for load balancing and use of charge profiles</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">(Local) list management support</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Additional status</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Message sending requests such as CP time or status at the CP</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+<li data-leveltext="-" data-font="Open Sans" data-listid="2" data-list-defn-props="{&quot;335551671&quot;:0,&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Open Sans&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;-&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}" aria-setsize="-1" data-aria-posinset="0" data-aria-level="1"><i><span data-contrast="none">Minor improvements in specifications (In comparison to OCPP 1.5)</span></i><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}"> </span></li>
+</ul>
+
+                            
+                                                            <div class="flex-buttons">
+                                                                            <a rel='noopener noreferrer'
+                                        
+                                        target=""
+                                        href="/download-ocpp/" 
+                                        class="button">
+                                            Download
+                                        </a>
+                                                                            <a 
+                                        data-variant='secondary'
+                                        target=""
+                                        href="https://openchargealliance.org/test-tool/" 
+                                        class="button">
+                                            Test Tool 
+                                        </a>
+                                                                            <a rel='noopener noreferrer'
+                                        data-variant='secondary'
+                                        target=""
+                                        href="/certification/certification-ocpp-1-6/" 
+                                        class="button">
+                                            Certification
+                                        </a>
+                                                                            <a rel='noopener noreferrer'
+                                        data-variant='secondary'
+                                        target=""
+                                        href="/whitepapers/" 
+                                        class="button">
+                                            Whitepapers
+                                        </a>
+                                                                    </div>
+                                                    </div>
+                    </div>
+                </div>
+            
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+            
+            
+                        
+                        
+                        
+                        
+                        
+            
+            
+                    
+                        
+                        
+                        
+                        
+                        
+                                        <div class="section section--encase cta-large">
+                                        
+                    <div class="cta-large__body flow">
+                                                    <h2>Older OCPP versions</h2>
+                        
+                        <p>Click here to find the older versions of the OCPP protocols.</p>
+
+
+                                                    <div class="flex-buttons cta-large__buttons">
+                                                                    <a rel='noopener noreferrer'
+                                    
+                                    target=""
+                                    href="/protocols/archive/"
+                                    class="button">
+                                        Archive
+                                    </a>
+                                                            </div>
+                                            </div>
+                </div>
+            
+                        
+                        
+            
+            
+                        
+                        
+                        
+                        
+                        
+            
+            
+                    
+                        
+                        
+                        
+                        
+                        
+                                        <div class="section section--encase cta-large cta-large--last">
+                                                                <picture class="cta-large__picture">
+                            <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_004_2048px_sRGB-1920x1281.jpg" media="(min-width: 090em)">
+                            <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_004_2048px_sRGB-1440x960.jpg" media="(min-width: 075em)">
+                            <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_004_2048px_sRGB-1280x854.jpg" media="(min-width: 064em)">
+                            <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_004_2048px_sRGB-1024x683.jpg" media="(min-width: 048em)">
+                            <source srcset="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_004_2048px_sRGB-768x512.jpg" media="(min-width: 036em)">
+                            <img height="1366"
+                            width="2048"
+                            alt=""
+                            src="https://openchargealliance.org/wp-content/uploads/2023/09/230329_Plugfest_ElaadNL_004_2048px_sRGB-576x576.jpg"
+                            class="img-fit">
+
+                        </picture>
+                    
+                    <div class="cta-large__body flow">
+                                                    <h2>Join our community</h2>
+                        
+                        <p>Do you want to contribute to the OCPP protocol in a community with hundreds of EV experts?</p>
+<p>Become an OCA member! You will have acces to the latest information on OCPP, you can join one of the working groups, ask question to the community and network with like-minded professionals. Join us today to unlock the benefits of being part of the OCA community.</p>
+
+
+                                                    <div class="flex-buttons cta-large__buttons">
+                                                                    <a rel='noopener noreferrer'
+                                    
+                                    target=""
+                                    href="/join-us/"
+                                    class="button">
+                                        Join us now
+                                    </a>
+                                                            </div>
+                                            </div>
+                </div>
+            
+                        
+                        
+            
+            
+                        
+                        
+                        
+                        
+                        
+            
+            
+            </div>
+    </main>
+
+
+<footer class="footer" 
+id="themeFooter">
+    <div class="footer__grid container">
+
+        
+            <div class="footer__news"
+            id="footerNewsletter">
+                <h2 class="h3">
+                    OCA newsletter
+                </h2>
+
+                <div class="flex-buttons footer__links">
+
+                    
+                        <a   target="_blank" href="https://openchargealliance.org/subscribe-for-the-oca-newsletter/"
+                        class="button">
+                            <span>Subscribe to the OCA Newsletter</span>
+                        </a>
+
+                    
+                </div>
+
+            </div>
+
+        
+        <div class="footer__body">
+                            <div class="flex-keys">
+                                            <a aria-label="Linkedin"
+                        class="flex-keys__item"
+                        href="https://nl.linkedin.com/company/open-charge-alliance">
+                            <i class="fa-classic fa-brands fa-linkedin-in"></i>
+                        </a>
+                                            <a aria-label="Youtube"
+                        class="flex-keys__item"
+                        href="https://www.youtube.com/@openchargealliance">
+                            <i class="fa-classic fa-brands fa-youtube"></i>
+                        </a>
+                                    </div>
+            
+
+            <div class="footer-navs">
+                <ul id="footerMenu1" class="menu-footer"><li  id="menu-item-52745" class="menu-item menu-item-type-post_type menu-item-object-page menu-footer__nav menu-footer__nav-52745"><a href="https://openchargealliance.org/careers/" class="menu-footer__link">Careers</a></li>
+<li  id="menu-item-215" class="menu-item menu-item-type-post_type menu-item-object-page menu-footer__nav menu-footer__nav-215"><a href="https://openchargealliance.org/terms-of-service/" class="menu-footer__link">Terms of Service</a></li>
+<li  id="menu-item-216" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-footer__nav menu-footer__nav-216"><a href="https://openchargealliance.org/privacy-policy/" class="menu-footer__link">Privacy policy</a></li>
+</ul>
+
+                <p class="copyright-label">
+                    &copy; 2026 - All rights reserved
+                </p>
+            </div>
+
+            <a rel="noopener noreferrer"
+            href="https://smeders.nl"
+            class="footer-built"
+            target="_blank">
+                Website by
+                <span>Smeders</span>
+            </a>
+        </div>
+    </div>
+</footer>        <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/smeders/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!--Major-Tom-->
+<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
+<div id="cmplz-cookiebanner-container"><div id="cmplz-cookiebanner-1-optin" class="cmplz-cookiebanner cmplz-hidden banner-1 banner-a optin cmplz-bottom-left cmplz-categories-type-no" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optin">Manage consent</div>
+		<div class="cmplz-close" tabindex="0" role="button" aria-label="Close dialog">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512" width="20" height="20"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</div>
+	</div>
+
+	<div class="cmplz-divider cmplz-divider-header"></div>
+	<div class="cmplz-body">
+		<div class="cmplz-message" id="cmplz-message-1-optin"><p>To provide the best experiences, we use technologies such as cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent may adversely affect certain features and functions.</p></div>
+		<!-- categories start -->
+		<div class="cmplz-categories">
+			<div class="cmplz-category cmplz-functional">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-functional-1-optin">Functional</span>
+					<span class='cmplz-always-active'>
+						<span class="cmplz-banner-checkbox">
+							<input type="checkbox"
+									id="cmplz-functional-optin"
+									data-category="cmplz_functional"
+									class="cmplz-consent-checkbox cmplz-functional"
+									size="40"
+									value="1"/>
+							<label class="cmplz-label" for="cmplz-functional-optin"><span class="screen-reader-text">Functional</span></label>
+						</span>
+						Always active					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-functional-1-optin"
+							aria-labelledby="cmplz-title-functional-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-functional-1-optin" hidden>
+					<span class="cmplz-description-functional">Technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-preferences">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optin">Voorkeuren</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-preferences-optin"
+								data-category="cmplz_preferences"
+								class="cmplz-consent-checkbox cmplz-preferences"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-preferences-optin"><span class="screen-reader-text">Voorkeuren</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-preferences-1-optin"
+							aria-labelledby="cmplz-title-preferences-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-preferences-1-optin" hidden>
+					<span class="cmplz-description-preferences">De technische opslag of toegang is noodzakelijk voor het legitieme doel voorkeuren op te slaan die niet door de abonnee of gebruiker zijn aangevraagd.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-statistics">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optin">Statistics</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-statistics-optin"
+								data-category="cmplz_statistics"
+								class="cmplz-consent-checkbox cmplz-statistics"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-statistics-optin"><span class="screen-reader-text">Statistics</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-statistics-1-optin"
+							aria-labelledby="cmplz-title-statistics-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-statistics-1-optin" hidden>
+					<span class="cmplz-description-statistics">Technical storage or access used exclusively for statistical purposes.</span>
+					<span class="cmplz-description-statistics-anonymous">De technische opslag of toegang die uitsluitend wordt gebruikt voor anonieme statistische doeleinden. Zonder dagvaarding, vrijwillige naleving door je Internet Service Provider, of aanvullende gegevens van een derde partij, kan informatie die alleen voor dit doel wordt opgeslagen of opgehaald gewoonlijk niet worden gebruikt om je te identificeren.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-marketing">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optin">Marketing</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-marketing-optin"
+								data-category="cmplz_marketing"
+								class="cmplz-consent-checkbox cmplz-marketing"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-marketing-optin"><span class="screen-reader-text">Marketing</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-marketing-1-optin"
+							aria-labelledby="cmplz-title-marketing-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-marketing-1-optin" hidden>
+					<span class="cmplz-description-marketing">Technical storage or access is required to create user profiles for sending advertisements, or to track the user on a website or across several websites for similar marketing purposes.</span>
+				</div>
+			</div>
+		</div><!-- categories end -->
+			</div>
+
+	<div class="cmplz-links cmplz-information">
+		<ul>
+			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Manage options</a></li>
+			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Manage services</a></li>
+			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Manage {vendor_count} vendors</a></li>
+			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="Read more about TCF purposes on Cookie Database">Read more about these purposes</a></li>
+		</ul>
+			</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Accept</button>
+		<button class="cmplz-btn cmplz-deny">Decline</button>
+		<button class="cmplz-btn cmplz-view-preferences">Bekijk voorkeuren</button>
+		<button class="cmplz-btn cmplz-save-preferences">Save preferences</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Bekijk voorkeuren</a>
+			</div>
+
+
+	<div class="cmplz-documents cmplz-links">
+		<ul>
+			<li><a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a></li>
+		</ul>
+			</div>
+</div>
+</div>
+					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optin">Manage consent</button>
+
+</div>	<script>
+		if ( typeof vgo === 'function' ) {
+			document.addEventListener("cmplz_fire_categories", function (e) {
+				var consentedCategories = e.detail.categories;
+				if (cmplz_in_array('marketing', consentedCategories)) {
+					vgo('process', 'allowTracking');
+				}
+			});
+		}
+	</script>
+	<script id="site_tracking-js-extra">
+var php_data = {"ac_settings":{"tracking_actid":67253792,"site_tracking_default":1},"user_email":""};
+//# sourceURL=site_tracking-js-extra
+</script>
+<script id="site_tracking-js" src="https://openchargealliance.org/wp-content/plugins/activecampaign-subscription-forms/site_tracking.js?ver=7.2"></script>
+<script id="chatbot-script-js-after">
+(function() {
+        if (!window.chatbase || window.chatbase("getState") !== "initialized") {
+            window.chatbase = (...arguments) => {
+                if (!window.chatbase.q) {
+                    window.chatbase.q = []
+                }
+                window.chatbase.q.push(arguments)
+            };
+            window.chatbase = new Proxy(window.chatbase, {
+                get(target, prop) {
+                    if (prop === "q") {
+                        return target.q
+                    }
+                    return (...args) => target(prop, ...args)
+                }
+            })
+        }
+        const onLoad = function() {
+            const script = document.createElement("script");
+            script.src = "https://www.chatbase.co/embed.min.js";
+            script.id = "eVn8qOwRiprtNzrLpn2RG";
+            script.domain = "www.chatbase.co";
+            document.body.appendChild(script)
+        };
+        if (document.readyState === "complete") {
+            onLoad()
+        } else {
+            window.addEventListener("load", onLoad)
+        }
+    })();
+//# sourceURL=chatbot-script-js-after
+</script>
+<script id="script-fontawesome-kit-js" src="https://kit.fontawesome.com/8d4e458031.js?ver=1.4"></script>
+<script id="script-jquery-js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous" src="https://code.jquery.com/jquery-3.6.0.min.js?ver=1.4"></script>
+<script id="script-photoswipe-core-js" src="https://openchargealliance.org/wp-content/themes/smeders/includes/libraries/photoswipe/umd/photoswipe.umd.min.js?ver=1.4"></script>
+<script id="script-photoswipe-lightbox-js" src="https://openchargealliance.org/wp-content/themes/smeders/includes/libraries/photoswipe/umd/photoswipe-lightbox.umd.min.js?ver=1.4"></script>
+<script id="script-photoswipe-js" defer src="https://openchargealliance.org/wp-content/themes/smeders/js/photoswipe.js?ver=1.4"></script>
+<script id="script-menu-js" defer src="https://openchargealliance.org/wp-content/themes/smeders/js/menu.js?ver=1.4"></script>
+<script id="script-main-js" defer src="https://openchargealliance.org/wp-content/themes/smeders/js/main.js?ver=1.4"></script>
+<script data-wp-strategy="defer" defer id="script-toggle-js" defer src="https://openchargealliance.org/wp-content/themes/smeders/js/toggle.js?ver=1.4"></script>
+<script id="script-ajax-loader-js" src="https://openchargealliance.org/wp-content/themes/smeders/js/ajax-loader.js?ver=1.4"></script>
+<script id="script-ajax-archives-js-extra">
+var ajaxVars = {"id":"16","lang":"en","paged":"1","rest_url":"https://openchargealliance.org/wp-json/custom/v1/ajax-loader","lazy_load":"1","template_rest_url":"https://openchargealliance.org/wp-json/custom/v1/ajax-template","template_download_url":"https://openchargealliance.org/wp-json/custom/v1/ajax-download","posts_per_page":"3"};
+//# sourceURL=script-ajax-archives-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="script-ajax-archives-js" src="https://openchargealliance.org/wp-content/themes/smeders/js/ajax-archives.js?ver=1.4"></script>
+<script id="cmplz-cookiebanner-js-extra">
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"0","banner_version":"26","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://openchargealliance.org/wp-json/complianz/v1/","locale":"lang=en&locale=en_US","set_cookies_on_root":"0","cookie_domain":"","current_policy_id":"36","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"https://openchargealliance.org/wp-content/uploads/complianz/css/banner-1-optin.css?v=26","page_links":{"eu":{"cookie-statement":{"title":"Privacy policy","url":"https://openchargealliance.org/privacy-policy/"}}},"tm_categories":"1","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
+//# sourceURL=cmplz-cookiebanner-js-extra
+</script>
+<script defer id="cmplz-cookiebanner-js" src="https://openchargealliance.org/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1796113002"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://openchargealliance.org/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://openchargealliance.org/wp-includes/js/wp-emoji-loader.min.js
+</script>
+    </body>
+</html>

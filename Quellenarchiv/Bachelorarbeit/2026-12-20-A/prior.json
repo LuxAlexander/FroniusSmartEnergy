@@ -1,0 +1,6814 @@
+[
+ {
+  "title": "Electric Vehicle Charging: A Survey on the Security Issues and Challenges of the Open Charge Point Protocol (OCPP)",
+  "doi": "https://doi.org/10.1109/comst.2022.3184448",
+  "publication_year": 2022,
+  "primary_location": {
+   "id": "doi:10.1109/comst.2022.3184448",
+   "doi": "https://doi.org/10.1109/comst.2022.3184448",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/comst.2022.3184448",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S23688054",
+    "display_name": "IEEE Communications Surveys & Tutorials",
+    "issn_l": "1553-877X",
+    "issn": [
+     "1553-877X",
+     "2373-745X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "xinrui-top"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Communications Surveys &amp; Tutorials",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:arXiv.org:2207.01950",
+   "doi": "https://doi.org/10.48550/arxiv.2207.01950",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2207.01950",
+   "pdf_url": "https://arxiv.org/pdf/2207.01950",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    21,
+    54
+   ],
+   "increased": [
+    1,
+    29
+   ],
+   "use": [
+    2
+   ],
+   "of": [
+    3,
+    17,
+    23,
+    82,
+    136
+   ],
+   "smart": [
+    4,
+    102
+   ],
+   "Electric": [
+    5,
+    10
+   ],
+   "Vehicles": [
+    6,
+    11
+   ],
+   "(EVs)": [
+    7
+   ],
+   "and": [
+    8,
+    19,
+    51,
+    67,
+    109,
+    111,
+    127
+   ],
+   "Plug-in": [
+    9
+   ],
+   "(PEV)": [
+    12
+   ],
+   "opened": [
+    13
+   ],
+   "a": [
+    14,
+    49,
+    61
+   ],
+   "new": [
+    15
+   ],
+   "area": [
+    16
+   ],
+   "research": [
+    18,
+    130
+   ],
+   "development.": [
+    20
+   ],
+   "number": [
+    22
+   ],
+   "EV": [
+    24,
+    40
+   ],
+   "charging": [
+    25,
+    41,
+    103
+   ],
+   "sites": [
+    26
+   ],
+   "has": [
+    27
+   ],
+   "considerably": [
+    28
+   ],
+   "in": [
+    30,
+    35,
+    48,
+    72,
+    99
+   ],
+   "residential": [
+    31
+   ],
+   "as": [
+    32,
+    34
+   ],
+   "well": [
+    33
+   ],
+   "public": [
+    36
+   ],
+   "areas.": [
+    37
+   ],
+   "Within": [
+    38
+   ],
+   "these": [
+    39
+   ],
+   "sites,": [
+    42
+   ],
+   "various": [
+    43
+   ],
+   "entities": [
+    44,
+    95
+   ],
+   "need": [
+    45
+   ],
+   "to": [
+    46,
+    63
+   ],
+   "communicate": [
+    47
+   ],
+   "secure": [
+    50
+   ],
+   "efficient": [
+    52
+   ],
+   "way.": [
+    53
+   ],
+   "Open": [
+    55
+   ],
+   "Charge": [
+    56
+   ],
+   "Point": [
+    57
+   ],
+   "Protocol": [
+    58
+   ],
+   "(OCPP)": [
+    59
+   ],
+   "offers": [
+    60
+   ],
+   "way": [
+    62
+   ],
+   "coordinate": [
+    64
+   ],
+   "this": [
+    65,
+    90
+   ],
+   "communication": [
+    66
+   ],
+   "is": [
+    68
+   ],
+   "already": [
+    69
+   ],
+   "being": [
+    70
+   ],
+   "used": [
+    71
+   ],
+   "many": [
+    73
+   ],
+   "implementations.": [
+    74
+   ],
+   "However,": [
+    75
+   ],
+   "only": [
+    76
+   ],
+   "the": [
+    77,
+    83,
+    94,
+    133,
+    137
+   ],
+   "latest": [
+    78
+   ],
+   "OCPP": [
+    79,
+    126
+   ],
+   "2.0": [
+    80
+   ],
+   "version": [
+    81
+   ],
+   "protocol": [
+    84
+   ],
+   "includes": [
+    85
+   ],
+   "certain": [
+    86
+   ],
+   "security": [
+    87,
+    107,
+    123,
+    134
+   ],
+   "features.": [
+    88
+   ],
+   "In": [
+    89
+   ],
+   "article,": [
+    91
+   ],
+   "we": [
+    92,
+    105
+   ],
+   "present": [
+    93,
+    112
+   ],
+   "that": [
+    96,
+    114
+   ],
+   "take": [
+    97
+   ],
+   "part": [
+    98
+   ],
+   "an": [
+    100
+   ],
+   "OCPP-based": [
+    101
+   ],
+   "scenario,": [
+    104
+   ],
+   "identify": [
+    106,
+    121
+   ],
+   "issues": [
+    108,
+    124
+   ],
+   "threats": [
+    110
+   ],
+   "solutions": [
+    113
+   ],
+   "have": [
+    115
+   ],
+   "been": [
+    116
+   ],
+   "proposed": [
+    117
+   ],
+   "by": [
+    118
+   ],
+   "scholars.": [
+    119
+   ],
+   "We": [
+    120
+   ],
+   "open": [
+    122
+   ],
+   "for": [
+    125,
+    132
+   ],
+   "propose": [
+    128
+   ],
+   "future": [
+    129
+   ],
+   "directions": [
+    131
+   ],
+   "enhancement": [
+    135
+   ],
+   "protocol.": [
+    138
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5072353624",
+     "display_name": "Zacharenia Garofalaki",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2070-6855",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2070-6855"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I154757721",
+      "display_name": "University of Piraeus",
+      "ror": "https://ror.org/02qs84g94",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I154757721"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210094138",
+      "display_name": "University of West Attica",
+      "ror": "https://ror.org/00r2r5k05",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210094138"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Zacharenia Garofalaki",
+    "raw_affiliation_strings": [
+     "Department of Informatics, University of Piraeus, Piraeus, Greece",
+     "University of West Attica, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2070-6855",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Informatics, University of Piraeus, Piraeus, Greece",
+      "institution_ids": [
+       "https://openalex.org/I154757721"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of West Attica, Greece",
+      "institution_ids": [
+       "https://openalex.org/I4210094138"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5062791654",
+     "display_name": "Dimitrios Kosmanos",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9677-8594",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9677-8594"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I145722265",
+      "display_name": "University of Thessaly",
+      "ror": "https://ror.org/04v4g9h31",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I145722265"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dimitrios Kosmanos",
+    "raw_affiliation_strings": [
+     "Department of Electrical and Computer Engineering, University of Thessaly, Volos, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9677-8594",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Thessaly, Volos, Greece",
+      "institution_ids": [
+       "https://openalex.org/I145722265"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5065276782",
+     "display_name": "Sotiris Moschoyiannis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0164-8322",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0164-8322"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I28290843",
+      "display_name": "University of Surrey",
+      "ror": "https://ror.org/00ks66431",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I28290843"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sotiris Moschoyiannis",
+    "raw_affiliation_strings": [
+     "Department of Computer Science, University of Surrey, Guildford, U.K"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0164-8322",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Computer Science, University of Surrey, Guildford, U.K",
+      "institution_ids": [
+       "https://openalex.org/I28290843"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5091856999",
+     "display_name": "Dimitrios Kallergis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8824-7216",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8824-7216"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I154757721",
+      "display_name": "University of Piraeus",
+      "ror": "https://ror.org/02qs84g94",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I154757721"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210094138",
+      "display_name": "University of West Attica",
+      "ror": "https://ror.org/00r2r5k05",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210094138"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dimitrios Kallergis",
+    "raw_affiliation_strings": [
+     "Department of Informatics and Computer Engineering, University of West Attica, Aegaleo, Greece",
+     "University of West Attica, Greece",
+     "University of Piraeus, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8824-7216",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Informatics and Computer Engineering, University of West Attica, Aegaleo, Greece",
+      "institution_ids": [
+       "https://openalex.org/I4210094138"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of West Attica, Greece",
+      "institution_ids": [
+       "https://openalex.org/I4210094138"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Piraeus, Greece",
+      "institution_ids": [
+       "https://openalex.org/I154757721"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5000463728",
+     "display_name": "Christos Douligeris",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6849-6693",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6849-6693"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I154757721",
+      "display_name": "University of Piraeus",
+      "ror": "https://ror.org/02qs84g94",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I154757721"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Christos Douligeris",
+    "raw_affiliation_strings": [
+     "Department of Informatics, University of Piraeus, Piraeus, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6849-6693",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Informatics, University of Piraeus, Piraeus, Greece",
+      "institution_ids": [
+       "https://openalex.org/I154757721"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 243,
+  "q": 0
+ },
+ {
+  "title": "EV Smart Charging with Advance Reservation Extension to the OCPP Standard",
+  "doi": "https://doi.org/10.3390/en13123263",
+  "publication_year": 2020,
+  "primary_location": {
+   "id": "doi:10.3390/en13123263",
+   "doi": "https://doi.org/10.3390/en13123263",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/en13123263",
+   "pdf_url": "https://www.mdpi.com/1996-1073/13/12/3263/pdf?version=1592988935",
+   "source": {
+    "id": "https://openalex.org/S198098182",
+    "display_name": "Energies",
+    "issn_l": "1996-1073",
+    "issn": [
+     "1996-1073"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energies",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "doi:10.3390/en13123263",
+   "doi": "https://doi.org/10.3390/en13123263",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/en13123263",
+   "pdf_url": "https://www.mdpi.com/1996-1073/13/12/3263/pdf?version=1592988935",
+   "source": {
+    "id": "https://openalex.org/S198098182",
+    "display_name": "Energies",
+    "issn_l": "1996-1073",
+    "issn": [
+     "1996-1073"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energies",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "An": [
+    0
+   ],
+   "accurate": [
+    1
+   ],
+   "management": [
+    2,
+    66,
+    84
+   ],
+   "of": [
+    3,
+    21,
+    29,
+    39,
+    80
+   ],
+   "the": [
+    4,
+    19,
+    30,
+    37,
+    41,
+    44,
+    52,
+    78,
+    81,
+    86
+   ],
+   "interactions": [
+    5
+   ],
+   "among": [
+    6
+   ],
+   "end": [
+    7
+   ],
+   "user,": [
+    8
+   ],
+   "electric": [
+    9,
+    22
+   ],
+   "vehicle,": [
+    10
+   ],
+   "and": [
+    11,
+    61,
+    89,
+    102,
+    107
+   ],
+   "charging": [
+    12,
+    45,
+    64
+   ],
+   "station": [
+    13,
+    54,
+    65
+   ],
+   "during": [
+    14
+   ],
+   "recharge": [
+    15,
+    56
+   ],
+   "is": [
+    16
+   ],
+   "fundamental": [
+    17
+   ],
+   "for": [
+    18
+   ],
+   "diffusion": [
+    20
+   ],
+   "mobility.": [
+    23
+   ],
+   "The": [
+    24,
+    48,
+    63,
+    91
+   ],
+   "paper": [
+    25
+   ],
+   "proposes": [
+    26
+   ],
+   "an": [
+    27
+   ],
+   "extension": [
+    28
+   ],
+   "Open": [
+    31
+   ],
+   "Charge": [
+    32
+   ],
+   "Point": [
+    33
+   ],
+   "Protocol": [
+    34
+   ],
+   "standard": [
+    35
+   ],
+   "with": [
+    36,
+    51
+   ],
+   "aim": [
+    38
+   ],
+   "including": [
+    40
+   ],
+   "user": [
+    42,
+    49,
+    87
+   ],
+   "in": [
+    43,
+    112
+   ],
+   "optimization": [
+    46,
+    79
+   ],
+   "process.": [
+    47
+   ],
+   "negotiates": [
+    50
+   ],
+   "central": [
+    53
+   ],
+   "a": [
+    55,
+    99,
+    104
+   ],
+   "reservation": [
+    57
+   ],
+   "giving": [
+    58
+   ],
+   "his/her": [
+    59
+   ],
+   "preference": [
+    60
+   ],
+   "flexibility.": [
+    62,
+    74
+   ],
+   "system": [
+    67
+   ],
+   "provides": [
+    68
+   ],
+   "different": [
+    69
+   ],
+   "solutions": [
+    70
+   ],
+   "based": [
+    71
+   ],
+   "on": [
+    72,
+    98,
+    103
+   ],
+   "user’s": [
+    73
+   ],
+   "This": [
+    75
+   ],
+   "negotiation": [
+    76
+   ],
+   "allows": [
+    77
+   ],
+   "power": [
+    82
+   ],
+   "grid": [
+    83
+   ],
+   "considering": [
+    85
+   ],
+   "requests": [
+    88
+   ],
+   "constraints.": [
+    90
+   ],
+   "complete": [
+    92
+   ],
+   "architecture": [
+    93
+   ],
+   "has": [
+    94
+   ],
+   "been": [
+    95
+   ],
+   "designed,": [
+    96
+   ],
+   "implemented": [
+    97
+   ],
+   "web": [
+    100
+   ],
+   "server": [
+    101
+   ],
+   "smartphone": [
+    105
+   ],
+   "app,": [
+    106
+   ],
+   "tested.": [
+    108
+   ],
+   "Results": [
+    109
+   ],
+   "are": [
+    110
+   ],
+   "reported": [
+    111
+   ],
+   "this": [
+    113
+   ],
+   "work.": [
+    114
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5019854095",
+     "display_name": "Simone Orcioni",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2526-6422",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2526-6422"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I122534668",
+      "display_name": "Marche Polytechnic University",
+      "ror": "https://ror.org/00x69rs40",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I122534668"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Simone Orcioni",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria dell’Informazione, Università Politecnica delle Marche, 60131 Ancona, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2526-6422",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria dell’Informazione, Università Politecnica delle Marche, 60131 Ancona, Italy",
+      "institution_ids": [
+       "https://openalex.org/I122534668"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5020528874",
+     "display_name": "Massimo Conti",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7622-0857",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7622-0857"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I122534668",
+      "display_name": "Marche Polytechnic University",
+      "ror": "https://ror.org/00x69rs40",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I122534668"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Massimo Conti",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria dell’Informazione, Università Politecnica delle Marche, 60131 Ancona, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7622-0857",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria dell’Informazione, Università Politecnica delle Marche, 60131 Ancona, Italy",
+      "institution_ids": [
+       "https://openalex.org/I122534668"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 33,
+  "q": 0
+ },
+ {
+  "title": "An OCPP-Based Approach for Electric Vehicle Charging Management",
+  "doi": "https://doi.org/10.3390/en15186735",
+  "publication_year": 2022,
+  "primary_location": {
+   "id": "doi:10.3390/en15186735",
+   "doi": "https://doi.org/10.3390/en15186735",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/en15186735",
+   "pdf_url": "https://www.mdpi.com/1996-1073/15/18/6735/pdf?version=1663205903",
+   "source": {
+    "id": "https://openalex.org/S198098182",
+    "display_name": "Energies",
+    "issn_l": "1996-1073",
+    "issn": [
+     "1996-1073"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energies",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "doi:10.3390/en15186735",
+   "doi": "https://doi.org/10.3390/en15186735",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/en15186735",
+   "pdf_url": "https://www.mdpi.com/1996-1073/15/18/6735/pdf?version=1663205903",
+   "source": {
+    "id": "https://openalex.org/S198098182",
+    "display_name": "Energies",
+    "issn_l": "1996-1073",
+    "issn": [
+     "1996-1073"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energies",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    23
+   ],
+   "paper": [
+    1
+   ],
+   "proposes": [
+    2
+   ],
+   "a": [
+    3,
+    27,
+    45,
+    68
+   ],
+   "smart": [
+    4
+   ],
+   "system": [
+    5,
+    24
+   ],
+   "for": [
+    6,
+    14,
+    30
+   ],
+   "managing": [
+    7
+   ],
+   "the": [
+    8,
+    41,
+    54
+   ],
+   "operations": [
+    9,
+    51
+   ],
+   "of": [
+    10,
+    26,
+    49,
+    75
+   ],
+   "grid-connected": [
+    11
+   ],
+   "charging": [
+    12,
+    35,
+    42,
+    50,
+    62,
+    83
+   ],
+   "stations": [
+    13
+   ],
+   "electric": [
+    15
+   ],
+   "vehicles": [
+    16
+   ],
+   "(EV)": [
+    17
+   ],
+   "that": [
+    18
+   ],
+   "use": [
+    19
+   ],
+   "photovoltaic": [
+    20
+   ],
+   "(PV)": [
+    21
+   ],
+   "sources.": [
+    22
+   ],
+   "consists": [
+    25
+   ],
+   "mobile": [
+    28
+   ],
+   "application": [
+    29
+   ],
+   "EV": [
+    31
+   ],
+   "drivers": [
+    32
+   ],
+   "to": [
+    33,
+    39
+   ],
+   "make": [
+    34
+   ],
+   "reservations,": [
+    36
+   ],
+   "an": [
+    37
+   ],
+   "algorithm": [
+    38
+   ],
+   "optimize": [
+    40
+   ],
+   "schedule,": [
+    43
+   ],
+   "and": [
+    44
+   ],
+   "remote": [
+    46
+   ],
+   "execution": [
+    47
+   ],
+   "module": [
+    48
+   ],
+   "based": [
+    52
+   ],
+   "on": [
+    53
+   ],
+   "open": [
+    55
+   ],
+   "charge": [
+    56
+   ],
+   "point": [
+    57
+   ],
+   "protocol": [
+    58
+   ],
+   "(OCPP).": [
+    59
+   ],
+   "The": [
+    60,
+    73
+   ],
+   "optimal": [
+    61
+   ],
+   "schedule": [
+    63
+   ],
+   "was": [
+    64
+   ],
+   "obtained": [
+    65
+   ],
+   "by": [
+    66,
+    80
+   ],
+   "solving": [
+    67
+   ],
+   "binary": [
+    69
+   ],
+   "integer": [
+    70
+   ],
+   "programming": [
+    71
+   ],
+   "problem.": [
+    72
+   ],
+   "merits": [
+    74
+   ],
+   "our": [
+    76
+   ],
+   "solution": [
+    77
+   ],
+   "are": [
+    78
+   ],
+   "illustrated": [
+    79
+   ],
+   "simulating": [
+    81
+   ],
+   "different": [
+    82
+   ],
+   "demand": [
+    84
+   ],
+   "scenarios.": [
+    85
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5072252492",
+     "display_name": "Sara Hsaini",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6551-7607",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6551-7607"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210106663",
+      "display_name": "International University of Rabat",
+      "ror": "https://ror.org/01t9czq80",
+      "country_code": "MA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210106663"
+      ]
+     }
+    ],
+    "countries": [
+     "MA"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Sara Hsaini",
+    "raw_affiliation_strings": [
+     "TICLab, International University of Rabat, Rabat 11103, Morocco"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6551-7607",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "TICLab, International University of Rabat, Rabat 11103, Morocco",
+      "institution_ids": [
+       "https://openalex.org/I4210106663"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5057324156",
+     "display_name": "Mounir Ghogho",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0055-7867",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0055-7867"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130828816",
+      "display_name": "University of Leeds",
+      "ror": "https://ror.org/024mrxd33",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130828816"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210106663",
+      "display_name": "International University of Rabat",
+      "ror": "https://ror.org/01t9czq80",
+      "country_code": "MA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210106663"
+      ]
+     }
+    ],
+    "countries": [
+     "GB",
+     "MA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Mounir Ghogho",
+    "raw_affiliation_strings": [
+     "School of EEE, University of Leeds, Leeds LS2 9JT, UK",
+     "TICLab, International University of Rabat, Rabat 11103, Morocco"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0055-7867",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of EEE, University of Leeds, Leeds LS2 9JT, UK",
+      "institution_ids": [
+       "https://openalex.org/I130828816"
+      ]
+     },
+     {
+      "raw_affiliation_string": "TICLab, International University of Rabat, Rabat 11103, Morocco",
+      "institution_ids": [
+       "https://openalex.org/I4210106663"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5023376672",
+     "display_name": "My El Hassan Charaf",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0388-461X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0388-461X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I3121676899",
+      "display_name": "Université Ibn-Tofail",
+      "ror": "https://ror.org/02wj89n04",
+      "country_code": "MA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I3121676899"
+      ]
+     }
+    ],
+    "countries": [
+     "MA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "My El Hassan Charaf",
+    "raw_affiliation_strings": [
+     "LaRI Laboratory, Faculty of Sciences, Ibn Tofail University, Kenitra 14000, Morocco"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0388-461X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "LaRI Laboratory, Faculty of Sciences, Ibn Tofail University, Kenitra 14000, Morocco",
+      "institution_ids": [
+       "https://openalex.org/I3121676899"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 37,
+  "q": 0
+ },
+ {
+  "title": "Off-Grid Electric Vehicle Charging Station with Integrated Local Server OCPP Protocol as a Management System",
+  "doi": "https://doi.org/10.2478/ttj-2024-0024",
+  "publication_year": 2024,
+  "primary_location": {
+   "id": "doi:10.2478/ttj-2024-0024",
+   "doi": "https://doi.org/10.2478/ttj-2024-0024",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2478/ttj-2024-0024",
+   "pdf_url": "https://sciendo.com/pdf/10.2478/ttj-2024-0024",
+   "source": {
+    "id": "https://openalex.org/S2737575949",
+    "display_name": "Transport and Telecommunication Journal",
+    "issn_l": "1407-6160",
+    "issn": [
+     "1407-6160",
+     "1407-6179"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320322",
+    "host_organization_name": "De Gruyter Open",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320322",
+     "https://openalex.org/P4310313990"
+    ],
+    "host_organization_lineage_names": [
+     "De Gruyter Open",
+     "De Gruyter"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Transport and Telecommunication Journal",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "doi:10.2478/ttj-2024-0024",
+   "doi": "https://doi.org/10.2478/ttj-2024-0024",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2478/ttj-2024-0024",
+   "pdf_url": "https://sciendo.com/pdf/10.2478/ttj-2024-0024",
+   "source": {
+    "id": "https://openalex.org/S2737575949",
+    "display_name": "Transport and Telecommunication Journal",
+    "issn_l": "1407-6160",
+    "issn": [
+     "1407-6160",
+     "1407-6179"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320322",
+    "host_organization_name": "De Gruyter Open",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320322",
+     "https://openalex.org/P4310313990"
+    ],
+    "host_organization_lineage_names": [
+     "De Gruyter Open",
+     "De Gruyter"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Transport and Telecommunication Journal",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Electric": [
+    0
+   ],
+   "vehicles": [
+    1,
+    50,
+    114
+   ],
+   "are": [
+    2
+   ],
+   "widely": [
+    3
+   ],
+   "regarded": [
+    4
+   ],
+   "as": [
+    5,
+    116
+   ],
+   "pivotal": [
+    6
+   ],
+   "in": [
+    7,
+    217
+   ],
+   "driving": [
+    8
+   ],
+   "the": [
+    9,
+    28,
+    39,
+    48,
+    67,
+    77,
+    80,
+    146,
+    158,
+    170,
+    175,
+    192,
+    202,
+    208
+   ],
+   "sustainability": [
+    10
+   ],
+   "of": [
+    11,
+    30,
+    35,
+    79,
+    154,
+    184,
+    194,
+    204
+   ],
+   "transportation": [
+    12
+   ],
+   "networks": [
+    13
+   ],
+   "forward,": [
+    14
+   ],
+   "thanks": [
+    15
+   ],
+   "to": [
+    16,
+    19,
+    59,
+    73,
+    111,
+    223
+   ],
+   "their": [
+    17
+   ],
+   "capacity": [
+    18
+   ],
+   "diminish": [
+    20
+   ],
+   "carbon": [
+    21
+   ],
+   "emissions,": [
+    22
+   ],
+   "enhance": [
+    23
+   ],
+   "air": [
+    24
+   ],
+   "quality,": [
+    25
+   ],
+   "and": [
+    26,
+    38,
+    66,
+    120,
+    137,
+    157,
+    166,
+    173,
+    201
+   ],
+   "bolster": [
+    27
+   ],
+   "robustness": [
+    29
+   ],
+   "electricity": [
+    31
+   ],
+   "grids.": [
+    32
+   ],
+   "The": [
+    33,
+    122
+   ],
+   "accessibility": [
+    34
+   ],
+   "charging": [
+    36,
+    64,
+    94,
+    105,
+    135,
+    149,
+    159,
+    181,
+    199
+   ],
+   "infrastructure": [
+    37
+   ],
+   "subjective": [
+    40
+   ],
+   "norms": [
+    41
+   ],
+   "that": [
+    42,
+    71,
+    101
+   ],
+   "endorse": [
+    43
+   ],
+   "electric": [
+    44,
+    49,
+    62,
+    93,
+    103,
+    113,
+    117,
+    133,
+    147,
+    179
+   ],
+   "mobility": [
+    45
+   ],
+   "actively": [
+    46
+   ],
+   "shape": [
+    47
+   ],
+   "acceptance.": [
+    51
+   ],
+   "In": [
+    52
+   ],
+   "this": [
+    53
+   ],
+   "study,": [
+    54
+   ],
+   "Our": [
+    55,
+    98
+   ],
+   "main": [
+    56
+   ],
+   "goal": [
+    57
+   ],
+   "is": [
+    58
+   ],
+   "provide": [
+    60
+   ],
+   "off-grid": [
+    61,
+    102
+   ],
+   "vehicle": [
+    63,
+    104,
+    134,
+    148,
+    180
+   ],
+   "infrastructures": [
+    65
+   ],
+   "data": [
+    68,
+    124,
+    186,
+    205,
+    218,
+    224
+   ],
+   "communication": [
+    69,
+    125
+   ],
+   "protocols": [
+    70
+   ],
+   "connect": [
+    72
+   ],
+   "servers.": [
+    74
+   ],
+   "We": [
+    75
+   ],
+   "analyze": [
+    76
+   ],
+   "specifications": [
+    78,
+    176
+   ],
+   "OCPP": [
+    81,
+    123
+   ],
+   "(Open": [
+    82
+   ],
+   "Charge": [
+    83
+   ],
+   "Point": [
+    84
+   ],
+   "Protocol)": [
+    85
+   ],
+   "with": [
+    86
+   ],
+   "an": [
+    87
+   ],
+   "emphasis": [
+    88
+   ],
+   "on": [
+    89
+   ],
+   "its": [
+    90
+   ],
+   "applicabillity": [
+    91
+   ],
+   "for": [
+    92,
+    96,
+    151
+   ],
+   "stations": [
+    95,
+    136
+   ],
+   "vehicles.": [
+    97
+   ],
+   "research": [
+    99
+   ],
+   "concludes": [
+    100
+   ],
+   "systems": [
+    106,
+    141
+   ],
+   "can": [
+    107,
+    127
+   ],
+   "be": [
+    108
+   ],
+   "effectively": [
+    109
+   ],
+   "applied": [
+    110
+   ],
+   "small": [
+    112,
+    132
+   ],
+   "such": [
+    115
+   ],
+   "motorcycles,": [
+    118
+   ],
+   "scooters,": [
+    119
+   ],
+   "bicycles.": [
+    121
+   ],
+   "protocol": [
+    126
+   ],
+   "also": [
+    128
+   ],
+   "support": [
+    129
+   ],
+   "interactions": [
+    130
+   ],
+   "between": [
+    131,
+    191
+   ],
+   "central": [
+    138
+   ],
+   "server": [
+    139
+   ],
+   "management": [
+    140
+   ],
+   "(CSMS).": [
+    142
+   ],
+   "Furthermore,": [
+    143
+   ],
+   "we": [
+    144
+   ],
+   "tested": [
+    145
+   ],
+   "process": [
+    150
+   ],
+   "a": [
+    152,
+    188,
+    198,
+    212,
+    215
+   ],
+   "duration": [
+    153
+   ],
+   "two": [
+    155
+   ],
+   "hours,": [
+    156
+   ],
+   "station": [
+    160,
+    200
+   ],
+   "consistently": [
+    161
+   ],
+   "produced": [
+    162
+   ],
+   "stable": [
+    163
+   ],
+   "voltage,": [
+    164
+   ],
+   "current,": [
+    165
+   ],
+   "power": [
+    167
+   ],
+   "output,": [
+    168
+   ],
+   "matching": [
+    169
+   ],
+   "inverter": [
+    171
+   ],
+   "outputs": [
+    172
+   ],
+   "fulfilling": [
+    174
+   ],
+   "required": [
+    177
+   ],
+   "by": [
+    178,
+    207
+   ],
+   "adapters.": [
+    182
+   ],
+   "Analysis": [
+    183
+   ],
+   "throughput": [
+    185
+   ],
+   "indicates": [
+    187
+   ],
+   "positive": [
+    189
+   ],
+   "correlation": [
+    190
+   ],
+   "number": [
+    193
+   ],
+   "operational": [
+    195
+   ],
+   "ports": [
+    196
+   ],
+   "at": [
+    197
+   ],
+   "volume": [
+    203
+   ],
+   "processed": [
+    206
+   ],
+   "server.": [
+    209
+   ],
+   "However,": [
+    210
+   ],
+   "beyond": [
+    211
+   ],
+   "certain": [
+    213
+   ],
+   "threshold": [
+    214
+   ],
+   "decline": [
+    216
+   ],
+   "transactions": [
+    219
+   ],
+   "was": [
+    220
+   ],
+   "observed,": [
+    221
+   ],
+   "attributable": [
+    222
+   ],
+   "loss.": [
+    225
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5060729770",
+     "display_name": "Mokh. Sholihul Hadi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3342-282X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3342-282X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mokh. Sholihul Hadi",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering and Informatics ,. Universitas.Negeri . Malang Malang city , Indonesia , Jl Cakrawala 5, 65145"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering and Informatics ,. Universitas.Negeri . Malang Malang city , Indonesia , Jl Cakrawala 5, 65145",
+      "institution_ids": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5034968318",
+     "display_name": "Dityo Kreshna Argeshwara",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dityo Kreshna Argeshwara",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering and Informatics ,. Universitas.Negeri . Malang Malang city , Indonesia , Jl Cakrawala 5, 65145"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering and Informatics ,. Universitas.Negeri . Malang Malang city , Indonesia , Jl Cakrawala 5, 65145",
+      "institution_ids": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5079911427",
+     "display_name": "Siti Sendari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8681-7024",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8681-7024"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Siti Sendari",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering and Informatics ,. Universitas.Negeri . Malang Malang city , Indonesia , Jl Cakrawala 5, 65145"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering and Informatics ,. Universitas.Negeri . Malang Malang city , Indonesia , Jl Cakrawala 5, 65145",
+      "institution_ids": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5051757535",
+     "display_name": "Muhammad Alfian Mizar",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Muhammad Alfian Mizar",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering , Universitas Negeri Malang Malang city , Indonesia , Jl Cakrawala 5, 65145"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering , Universitas Negeri Malang Malang city , Indonesia , Jl Cakrawala 5, 65145",
+      "institution_ids": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5076365899",
+     "display_name": "Eli Hendrik Sanjaya",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6513-5198",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6513-5198"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Eli Hendrik Sanjaya",
+    "raw_affiliation_strings": [
+     "Department of Chemistry , Universitas Negeri Malang Malang city , Indonesia , Jl Cakrawala 5, 65145"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry , Universitas Negeri Malang Malang city , Indonesia , Jl Cakrawala 5, 65145",
+      "institution_ids": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5079519713",
+     "display_name": "Mhd Irvan",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-6229-5561",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-6229-5561"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I74801974",
+      "display_name": "The University of Tokyo",
+      "ror": "https://ror.org/057zh3y96",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I74801974"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mhd. Irvan",
+    "raw_affiliation_strings": [
+     "Graduate School of Information Science and Technology , The University of Tokyo , Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Graduate School of Information Science and Technology , The University of Tokyo , Japan",
+      "institution_ids": [
+       "https://openalex.org/I74801974"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 7,
+  "q": 0
+ },
+ {
+  "title": "Ensuring Compliance and Reliability in EV Charging Station Management Systems: A Novel Testing Tool for OCPP 1.6 Messages Conformance",
+  "doi": "https://doi.org/10.18280/jesa.560116",
+  "publication_year": 2023,
+  "primary_location": {
+   "id": "doi:10.18280/jesa.560116",
+   "doi": "https://doi.org/10.18280/jesa.560116",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.18280/jesa.560116",
+   "pdf_url": "https://iieta.org/download/file/fid/92760",
+   "source": {
+    "id": "https://openalex.org/S4210217094",
+    "display_name": "Journal Européen des Systèmes Automatisés",
+    "issn_l": "1269-6935",
+    "issn": [
+     "1269-6935",
+     "2116-7087"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310312982",
+    "host_organization_name": "International Information and Engineering Technology Association",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310312982"
+    ],
+    "host_organization_lineage_names": [
+     "International Information and Engineering Technology Association"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal Européen des Systèmes Automatisés",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "doi:10.18280/jesa.560116",
+   "doi": "https://doi.org/10.18280/jesa.560116",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.18280/jesa.560116",
+   "pdf_url": "https://iieta.org/download/file/fid/92760",
+   "source": {
+    "id": "https://openalex.org/S4210217094",
+    "display_name": "Journal Européen des Systèmes Automatisés",
+    "issn_l": "1269-6935",
+    "issn": [
+     "1269-6935",
+     "2116-7087"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310312982",
+    "host_organization_name": "International Information and Engineering Technology Association",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310312982"
+    ],
+    "host_organization_lineage_names": [
+     "International Information and Engineering Technology Association"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal Européen des Systèmes Automatisés",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    54,
+    132,
+    176
+   ],
+   "Open": [
+    1,
+    111
+   ],
+   "Charge": [
+    2,
+    112
+   ],
+   "Point": [
+    3
+   ],
+   "Protocol": [
+    4
+   ],
+   "(OCPP)": [
+    5
+   ],
+   "has": [
+    6,
+    123
+   ],
+   "been": [
+    7,
+    124
+   ],
+   "considered": [
+    8
+   ],
+   "the": [
+    9,
+    18,
+    23,
+    40,
+    43,
+    47,
+    57,
+    61,
+    70,
+    85,
+    93,
+    96,
+    101,
+    110,
+    119,
+    136,
+    146,
+    155,
+    180,
+    189,
+    201
+   ],
+   "de-facto": [
+    10
+   ],
+   "standard": [
+    11
+   ],
+   "for": [
+    12
+   ],
+   "communication": [
+    13
+   ],
+   "between": [
+    14,
+    95,
+    210
+   ],
+   "charge": [
+    15,
+    24,
+    211
+   ],
+   "points": [
+    16,
+    212
+   ],
+   "and": [
+    17,
+    66,
+    74,
+    100,
+    191,
+    206,
+    213
+   ],
+   "central": [
+    19,
+    44,
+    129,
+    171,
+    194,
+    214
+   ],
+   "management": [
+    20,
+    215
+   ],
+   "system": [
+    21,
+    45,
+    86,
+    130,
+    137,
+    172,
+    195
+   ],
+   "of": [
+    22,
+    42,
+    145,
+    154,
+    182,
+    193
+   ],
+   "points.": [
+    25
+   ],
+   "This": [
+    26,
+    197
+   ],
+   "paper": [
+    27
+   ],
+   "presents": [
+    28
+   ],
+   "a": [
+    29,
+    80
+   ],
+   "novel": [
+    30
+   ],
+   "messages": [
+    31,
+    71,
+    97,
+    185
+   ],
+   "testing": [
+    32,
+    72,
+    98,
+    121,
+    186
+   ],
+   "tool": [
+    33,
+    99,
+    122
+   ],
+   "based": [
+    34
+   ],
+   "on": [
+    35
+   ],
+   "OCPP": [
+    36,
+    102,
+    202
+   ],
+   "1.6": [
+    37,
+    103
+   ],
+   "to": [
+    38,
+    46,
+    77,
+    83,
+    126,
+    142,
+    200
+   ],
+   "evaluate": [
+    39
+   ],
+   "conformance": [
+    41,
+    199
+   ],
+   "field": [
+    48,
+    203
+   ],
+   "category": [
+    49,
+    204
+   ],
+   "definitions": [
+    50,
+    205
+   ],
+   "specified": [
+    51
+   ],
+   "by": [
+    52,
+    69,
+    109
+   ],
+   "OCPP.": [
+    53
+   ],
+   "authors": [
+    55
+   ],
+   "propose": [
+    56
+   ],
+   "test": [
+    58,
+    62,
+    81,
+    116,
+    139,
+    148,
+    157
+   ],
+   "method,": [
+    59
+   ],
+   "discuss": [
+    60
+   ],
+   "case": [
+    63,
+    82,
+    149,
+    158
+   ],
+   "scenarios": [
+    64
+   ],
+   "(positive": [
+    65
+   ],
+   "negative)": [
+    67
+   ],
+   "used": [
+    68
+   ],
+   "tool,": [
+    73
+   ],
+   "describe": [
+    75
+   ],
+   "how": [
+    76
+   ],
+   "set": [
+    78
+   ],
+   "up": [
+    79
+   ],
+   "examine": [
+    84
+   ],
+   "under": [
+    87,
+    138
+   ],
+   "test.": [
+    88
+   ],
+   "Additionally,": [
+    89
+   ],
+   "this": [
+    90
+   ],
+   "study": [
+    91
+   ],
+   "highlights": [
+    92
+   ],
+   "difference": [
+    94
+   ],
+   "Compliance": [
+    104
+   ],
+   "Testing": [
+    105
+   ],
+   "Tool": [
+    106
+   ],
+   "(OCTT)": [
+    107
+   ],
+   "provided": [
+    108
+   ],
+   "Alliance": [
+    113
+   ],
+   "(OCA).": [
+    114
+   ],
+   "To": [
+    115
+   ],
+   "its": [
+    117
+   ],
+   "reliability,": [
+    118
+   ],
+   "message": [
+    120
+   ],
+   "applied": [
+    125
+   ],
+   "an": [
+    127
+   ],
+   "open-source": [
+    128
+   ],
+   "platform.": [
+    131
+   ],
+   "result": [
+    133
+   ],
+   "shows": [
+    134
+   ],
+   "that": [
+    135,
+    164
+   ],
+   "is": [
+    140,
+    161
+   ],
+   "able": [
+    141
+   ],
+   "pass": [
+    143
+   ],
+   "100%": [
+    144
+   ],
+   "positive": [
+    147
+   ],
+   "scenarios,": [
+    150
+   ],
+   "but": [
+    151
+   ],
+   "only": [
+    152
+   ],
+   "33%": [
+    153
+   ],
+   "negative": [
+    156
+   ],
+   "scenarios.": [
+    159
+   ],
+   "It": [
+    160
+   ],
+   "worth": [
+    162
+   ],
+   "noting": [
+    163
+   ],
+   "similar": [
+    165
+   ],
+   "results": [
+    166
+   ],
+   "may": [
+    167
+   ],
+   "occur": [
+    168
+   ],
+   "in": [
+    169
+   ],
+   "other": [
+    170
+   ],
+   "platforms": [
+    173
+   ],
+   "as": [
+    174
+   ],
+   "well.": [
+    175
+   ],
+   "study's": [
+    177
+   ],
+   "findings": [
+    178
+   ],
+   "underscore": [
+    179
+   ],
+   "significance": [
+    181
+   ],
+   "using": [
+    183
+   ],
+   "comprehensive": [
+    184
+   ],
+   "tools": [
+    187
+   ],
+   "during": [
+    188
+   ],
+   "development": [
+    190
+   ],
+   "release": [
+    192
+   ],
+   "platforms.": [
+    196
+   ],
+   "ensures": [
+    198
+   ],
+   "promotes": [
+    207
+   ],
+   "reliable": [
+    208
+   ],
+   "interoperability": [
+    209
+   ],
+   "systems.": [
+    216
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5029047434",
+     "display_name": "Dwidharma Priyasta",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-0685-3258",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-0685-3258"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I11855966",
+      "display_name": "Diponegoro University",
+      "ror": "https://ror.org/056bjta22",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I11855966"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387154144",
+      "display_name": "National Research and Innovation Agency",
+      "ror": "https://ror.org/02hmjzt55",
+      "country_code": "ID",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I4387154144"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dwidharma Priyasta",
+    "raw_affiliation_strings": [
+     "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia",
+     "School of Postgraduate Studies, Diponegoro University, Semarang 50241, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I4387154144"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Postgraduate Studies, Diponegoro University, Semarang 50241, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I11855966"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5087289676",
+     "display_name": "Hadiyanto Hadiyanto",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0074-7078",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0074-7078"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I11855966",
+      "display_name": "Diponegoro University",
+      "ror": "https://ror.org/056bjta22",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I11855966"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hadiyanto",
+    "raw_affiliation_strings": [
+     "School of Postgraduate Studies , Diponegoro University , Semarang 50241 , Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Postgraduate Studies , Diponegoro University , Semarang 50241 , Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I11855966"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Reza Septiawan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387154144",
+      "display_name": "National Research and Innovation Agency",
+      "ror": "https://ror.org/02hmjzt55",
+      "country_code": "ID",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I4387154144"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Reza Septiawan",
+    "raw_affiliation_strings": [
+     "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I4387154144"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5035639926",
+     "display_name": "Fito Wigunanto Herminawan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3773-8781",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3773-8781"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387154144",
+      "display_name": "National Research and Innovation Agency",
+      "ror": "https://ror.org/02hmjzt55",
+      "country_code": "ID",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I4387154144"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fito Herminawan",
+    "raw_affiliation_strings": [
+     "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I4387154144"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5085352687",
+     "display_name": "Himawan Bayu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387154144",
+      "display_name": "National Research and Innovation Agency",
+      "ror": "https://ror.org/02hmjzt55",
+      "country_code": "ID",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I4387154144"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Himawan Bayu",
+    "raw_affiliation_strings": [
+     "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Electronics Research, National Research and Innovation Agency, Jakarta 10340, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I4387154144"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 7,
+  "q": 0
+ },
+ {
+  "title": "An IoT-based energy management system for AC microgrids with grid and security constraints",
+  "doi": "https://doi.org/10.1016/j.apenergy.2023.120904",
+  "publication_year": 2023,
+  "primary_location": {
+   "id": "doi:10.1016/j.apenergy.2023.120904",
+   "doi": "https://doi.org/10.1016/j.apenergy.2023.120904",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.apenergy.2023.120904",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S109565702",
+    "display_name": "Applied Energy",
+    "issn_l": "0306-2619",
+    "issn": [
+     "0306-2619",
+     "1872-9118"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw",
+     "xinrui-top"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Applied Energy",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:ris.utwente.nl:openaire/440cb6ff-dc48-4aff-bd27-5e168f2f821e",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://research.utwente.nl/files/351043313/1-s2.0-S0306261923002684-main.pdf",
+   "pdf_url": "https://ris.utwente.nl/ws/files/351043313/1-s2.0-S0306261923002684-main.pdf",
+   "source": {
+    "id": "https://openalex.org/S4406922991",
+    "display_name": "University of Twente Research Information",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Silva, J A A, López, J C, Guzman, C P, Arias, N B, Rider, M J & da Silva, L C P 2023, 'An IoT-based energy management system for AC microgrids with grid and security constraints', Applied energy, vol. 337, 120904. https://doi.org/10.1016/j.apenergy.2023.120904",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  "abstract_inverted_index": null,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5084190526",
+     "display_name": "Jéssica Alice A. Silva",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6042-1657",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6042-1657"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181391015",
+      "display_name": "Universidade Estadual de Campinas (UNICAMP)",
+      "ror": "https://ror.org/04wffgt70",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Jéssica Alice A. Silva",
+    "raw_affiliation_strings": [
+     "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6042-1657",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5022423233",
+     "display_name": "Juan Camilo López",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5646-8612",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5646-8612"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181391015",
+      "display_name": "Universidade Estadual de Campinas (UNICAMP)",
+      "ror": "https://ror.org/04wffgt70",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Juan Camilo López",
+    "raw_affiliation_strings": [
+     "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5646-8612",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048253759",
+     "display_name": "Cindy Paola Guzman",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9236-6629",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9236-6629"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121345201",
+      "display_name": "Instituto de Engenharia de Sistemas e Computadores Investigação e Desenvolvimento",
+      "ror": "https://ror.org/04mqy3p58",
+      "country_code": "PT",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I121345201",
+       "https://openalex.org/I4210125590"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I141596103",
+      "display_name": "University of Lisbon",
+      "ror": "https://ror.org/01c27hj86",
+      "country_code": "PT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I141596103"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210125590",
+      "display_name": "Institute for Systems Engineering and Computers",
+      "ror": "https://ror.org/033wn8m60",
+      "country_code": "PT",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4210125590"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387152517",
+      "display_name": "Instituto Superior Técnico",
+      "ror": "https://ror.org/03db2by73",
+      "country_code": "PT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I141596103",
+       "https://openalex.org/I4387152517"
+      ]
+     }
+    ],
+    "countries": [
+     "PT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cindy Paola Guzman",
+    "raw_affiliation_strings": [
+     "Department of Electrical and Computer Engineering, INESC-ID, Instituto Superior Técnico (IST), Universidade de Lisboa, Lisboa, Portugal"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9236-6629",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, INESC-ID, Instituto Superior Técnico (IST), Universidade de Lisboa, Lisboa, Portugal",
+      "institution_ids": [
+       "https://openalex.org/I121345201",
+       "https://openalex.org/I141596103",
+       "https://openalex.org/I4210125590",
+       "https://openalex.org/I4387152517"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5051732972",
+     "display_name": "Nataly Bañol Arias",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9711-4626",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9711-4626"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I94624287",
+      "display_name": "University of Twente",
+      "ror": "https://ror.org/006hf6230",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I94624287"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nataly Bañol Arias",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Mathematics and Computer Science (EEMCS), University of Twente, Enschede, Overijssel, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Mathematics and Computer Science (EEMCS), University of Twente, Enschede, Overijssel, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I94624287"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5001690975",
+     "display_name": "Marcos Julio Rider",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5484-1161",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5484-1161"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181391015",
+      "display_name": "Universidade Estadual de Campinas (UNICAMP)",
+      "ror": "https://ror.org/04wffgt70",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marcos J. Rider",
+    "raw_affiliation_strings": [
+     "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5484-1161",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5073315572",
+     "display_name": "Luiz C. P. da Silva",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181391015",
+      "display_name": "Universidade Estadual de Campinas (UNICAMP)",
+      "ror": "https://ror.org/04wffgt70",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Luiz C.P. da Silva",
+    "raw_affiliation_strings": [
+     "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Systems and Energy (DSE), School of Electrical and Computer Engineering (FEEC), State University of Campinas (UNICAMP), Campinas, SP, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I181391015"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 89,
+  "q": 2
+ },
+ {
+  "title": "Power Management Approach of Hybrid Energy Storage System for Electric Vehicle Charging Stations",
+  "doi": "https://doi.org/10.3390/smartcities7060156",
+  "publication_year": 2024,
+  "primary_location": {
+   "id": "doi:10.3390/smartcities7060156",
+   "doi": "https://doi.org/10.3390/smartcities7060156",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/smartcities7060156",
+   "pdf_url": "https://www.mdpi.com/2624-6511/7/6/156/pdf?version=1734952640",
+   "source": {
+    "id": "https://openalex.org/S4210184358",
+    "display_name": "Smart Cities",
+    "issn_l": "2624-6511",
+    "issn": [
+     "2624-6511"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Smart Cities",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "doi:10.3390/smartcities7060156",
+   "doi": "https://doi.org/10.3390/smartcities7060156",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/smartcities7060156",
+   "pdf_url": "https://www.mdpi.com/2624-6511/7/6/156/pdf?version=1734952640",
+   "source": {
+    "id": "https://openalex.org/S4210184358",
+    "display_name": "Smart Cities",
+    "issn_l": "2624-6511",
+    "issn": [
+     "2624-6511"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Smart Cities",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    87,
+    118
+   ],
+   "applicability": [
+    1
+   ],
+   "of": [
+    2,
+    26,
+    29,
+    42,
+    75,
+    78,
+    93,
+    100,
+    120
+   ],
+   "Hybrid": [
+    3,
+    63,
+    88
+   ],
+   "Energy": [
+    4,
+    34
+   ],
+   "Storage": [
+    5,
+    35
+   ],
+   "Systems": [
+    6,
+    36
+   ],
+   "(HESSs)": [
+    7
+   ],
+   "has": [
+    8
+   ],
+   "been": [
+    9
+   ],
+   "shown": [
+    10
+   ],
+   "in": [
+    11,
+    143,
+    146
+   ],
+   "multiple": [
+    12
+   ],
+   "application": [
+    13
+   ],
+   "fields,": [
+    14
+   ],
+   "such": [
+    15
+   ],
+   "as": [
+    16
+   ],
+   "Charging": [
+    17
+   ],
+   "Stations": [
+    18
+   ],
+   "(CSs),": [
+    19
+   ],
+   "grid": [
+    20
+   ],
+   "services,": [
+    21
+   ],
+   "and": [
+    22,
+    45,
+    70,
+    81,
+    85,
+    104,
+    111,
+    135
+   ],
+   "microgrids.": [
+    23
+   ],
+   "HESSs": [
+    24
+   ],
+   "consist": [
+    25
+   ],
+   "an": [
+    27
+   ],
+   "integration": [
+    28
+   ],
+   "two": [
+    30
+   ],
+   "or": [
+    31
+   ],
+   "more": [
+    32
+   ],
+   "single": [
+    33
+   ],
+   "(ESSs)": [
+    37
+   ],
+   "to": [
+    38,
+    106
+   ],
+   "combine": [
+    39
+   ],
+   "the": [
+    40,
+    47,
+    62,
+    66,
+    73,
+    79,
+    82,
+    91,
+    94,
+    98,
+    107,
+    113
+   ],
+   "benefits": [
+    41
+   ],
+   "each": [
+    43
+   ],
+   "ESS": [
+    44
+   ],
+   "improve": [
+    46
+   ],
+   "overall": [
+    48
+   ],
+   "system": [
+    49
+   ],
+   "performance.": [
+    50
+   ],
+   "In": [
+    51
+   ],
+   "this": [
+    52
+   ],
+   "work,": [
+    53
+   ],
+   "we": [
+    54,
+    139
+   ],
+   "propose": [
+    55
+   ],
+   "a": [
+    56
+   ],
+   "novel": [
+    57
+   ],
+   "power": [
+    58
+   ],
+   "management": [
+    59
+   ],
+   "controller": [
+    60
+   ],
+   "called": [
+    61
+   ],
+   "Controller": [
+    64,
+    89
+   ],
+   "for": [
+    65
+   ],
+   "efficient": [
+    67
+   ],
+   "HESS’s": [
+    68
+   ],
+   "charging": [
+    69
+   ],
+   "discharging,": [
+    71
+   ],
+   "considering": [
+    72
+   ],
+   "State": [
+    74
+   ],
+   "Charge": [
+    76
+   ],
+   "(SoC)": [
+    77
+   ],
+   "HESS": [
+    80
+   ],
+   "dynamic": [
+    83
+   ],
+   "supply": [
+    84
+   ],
+   "load.": [
+    86
+   ],
+   "optimises": [
+    90
+   ],
+   "use": [
+    92
+   ],
+   "HESS,": [
+    95
+   ],
+   "i.e.,": [
+    96,
+    131
+   ],
+   "minimises": [
+    97
+   ],
+   "amount": [
+    99
+   ],
+   "energy": [
+    101
+   ],
+   "drawn": [
+    102
+   ],
+   "from": [
+    103
+   ],
+   "discharged": [
+    105
+   ],
+   "grid,": [
+    108
+   ],
+   "thus": [
+    109
+   ],
+   "utilising": [
+    110
+   ],
+   "prioritising": [
+    112
+   ],
+   "provided": [
+    114
+   ],
+   "Photovoltaic": [
+    115
+   ],
+   "(PV)": [
+    116
+   ],
+   "power.": [
+    117
+   ],
+   "performance": [
+    119
+   ],
+   "our": [
+    121
+   ],
+   "proposal": [
+    122
+   ],
+   "was": [
+    123
+   ],
+   "assessed": [
+    124
+   ],
+   "via": [
+    125
+   ],
+   "simulation": [
+    126
+   ],
+   "using": [
+    127
+   ],
+   "various": [
+    128
+   ],
+   "evaluation": [
+    129
+   ],
+   "metrics,": [
+    130
+   ],
+   "Autarky,": [
+    132
+   ],
+   "charge/discharge": [
+    133
+   ],
+   "cycle,": [
+    134
+   ],
+   "Self-Consumption": [
+    136
+   ],
+   "(SC),": [
+    137
+   ],
+   "where": [
+    138
+   ],
+   "defined": [
+    140
+   ],
+   "24": [
+    141
+   ],
+   "scenarios": [
+    142
+   ],
+   "different": [
+    144
+   ],
+   "locations": [
+    145
+   ],
+   "Germany.": [
+    147
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5030636526",
+     "display_name": "Wiem Fekih Hassen",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-4081-332X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-4081-332X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I186354981",
+      "display_name": "University of Passau",
+      "ror": "https://ror.org/05ydjnb78",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I186354981"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Wiem Fekih Hassen",
+    "raw_affiliation_strings": [
+     "Chair of Distributed Information Systems, University of Passau, Innstraße 41, 94032 Passau, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0000-4081-332X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Chair of Distributed Information Systems, University of Passau, Innstraße 41, 94032 Passau, Germany",
+      "institution_ids": [
+       "https://openalex.org/I186354981"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5093091968",
+     "display_name": "Luis Schoppik",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0006-7869-7962",
+     "observed_orcids": [
+      "https://orcid.org/0009-0006-7869-7962"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I78650965",
+      "display_name": "Technische Universität Dresden",
+      "ror": "https://ror.org/042aqky30",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I78650965"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Luis Schoppik",
+    "raw_affiliation_strings": [
+     "TUD Dresden University of Technology, Mommsenstraße 9, 01062 Dresden, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "TUD Dresden University of Technology, Mommsenstraße 9, 01062 Dresden, Germany",
+      "institution_ids": [
+       "https://openalex.org/I78650965"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5031088778",
+     "display_name": "Sascha Schiegg",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6543-2715",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6543-2715"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I186354981",
+      "display_name": "University of Passau",
+      "ror": "https://ror.org/05ydjnb78",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I186354981"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Sascha Schiegg",
+    "raw_affiliation_strings": [
+     "Chair of Distributed Information Systems, University of Passau, Innstraße 41, 94032 Passau, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6543-2715",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Chair of Distributed Information Systems, University of Passau, Innstraße 41, 94032 Passau, Germany",
+      "institution_ids": [
+       "https://openalex.org/I186354981"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5000941917",
+     "display_name": "Armin Gerl",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9991-4539",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9991-4539"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I174004417",
+      "display_name": "Munich University of Applied Sciences",
+      "ror": "https://ror.org/012k1v959",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I174004417"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Armin Gerl",
+    "raw_affiliation_strings": [
+     "HM Munich University of Applied Sciences, Lothstraße 34, 80335 Munich, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9991-4539",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "HM Munich University of Applied Sciences, Lothstraße 34, 80335 Munich, Germany",
+      "institution_ids": [
+       "https://openalex.org/I174004417"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 12,
+  "q": 2
+ },
+ {
+  "title": "Open energy services: forecasting and optimization as a service for energy management applications at scale",
+  "doi": "https://doi.org/10.1017/dce.2025.14",
+  "publication_year": 2025,
+  "primary_location": {
+   "id": "doi:10.1017/dce.2025.14",
+   "doi": "https://doi.org/10.1017/dce.2025.14",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1017/dce.2025.14",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7A5636FA639225FB9AB3ADF6B521EC3E/S2632673625000140a.pdf/div-class-title-open-energy-services-forecasting-and-optimization-as-a-service-for-energy-management-applications-at-scale-div.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210183075",
+    "display_name": "Data-Centric Engineering",
+    "issn_l": "2632-6736",
+    "issn": [
+     "2632-6736"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-20",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310311721",
+    "host_organization_name": "Cambridge University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311721",
+     "https://openalex.org/P4310311702"
+    ],
+    "host_organization_lineage_names": [
+     "Cambridge University Press",
+     "University of Cambridge"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Data-Centric Engineering",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "doi:10.1017/dce.2025.14",
+   "doi": "https://doi.org/10.1017/dce.2025.14",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1017/dce.2025.14",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7A5636FA639225FB9AB3ADF6B521EC3E/S2632673625000140a.pdf/div-class-title-open-energy-services-forecasting-and-optimization-as-a-service-for-energy-management-applications-at-scale-div.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210183075",
+    "display_name": "Data-Centric Engineering",
+    "issn_l": "2632-6736",
+    "issn": [
+     "2632-6736"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-20",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310311721",
+    "host_organization_name": "Cambridge University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311721",
+     "https://openalex.org/P4310311702"
+    ],
+    "host_organization_lineage_names": [
+     "Cambridge University Press",
+     "University of Cambridge"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Data-Centric Engineering",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    92
+   ],
+   "article": [
+    1
+   ],
+   "aims": [
+    2
+   ],
+   "at": [
+    3,
+    43
+   ],
+   "facilitating": [
+    4
+   ],
+   "the": [
+    5,
+    22,
+    39,
+    47,
+    70,
+    78,
+    95,
+    100,
+    119,
+    122,
+    127,
+    130,
+    140,
+    169,
+    173
+   ],
+   "widespread": [
+    6
+   ],
+   "application": [
+    7
+   ],
+   "of": [
+    8,
+    24,
+    41,
+    49,
+    80,
+    99,
+    118,
+    121,
+    129,
+    154,
+    172
+   ],
+   "Energy": [
+    9,
+    71,
+    132
+   ],
+   "Management": [
+    10
+   ],
+   "Systems": [
+    11
+   ],
+   "(EMSs),": [
+    12
+   ],
+   "especially": [
+    13
+   ],
+   "in": [
+    14,
+    18
+   ],
+   "buildings": [
+    15
+   ],
+   "and": [
+    16,
+    45,
+    51,
+    148,
+    157,
+    168
+   ],
+   "cities,": [
+    17
+   ],
+   "order": [
+    19
+   ],
+   "to": [
+    20,
+    62,
+    137
+   ],
+   "support": [
+    21
+   ],
+   "realization": [
+    23
+   ],
+   "future": [
+    25
+   ],
+   "carbon-neutral": [
+    26
+   ],
+   "energy": [
+    27
+   ],
+   "systems.": [
+    28
+   ],
+   "We": [
+    29
+   ],
+   "claim": [
+    30
+   ],
+   "that": [
+    31,
+    46,
+    76
+   ],
+   "economic": [
+    32
+   ],
+   "viability": [
+    33
+   ],
+   "is": [
+    34,
+    112,
+    175
+   ],
+   "a": [
+    35,
+    55,
+    59,
+    108,
+    116,
+    163
+   ],
+   "severe": [
+    36
+   ],
+   "issue": [
+    37
+   ],
+   "for": [
+    38
+   ],
+   "utilization": [
+    40
+   ],
+   "EMSs": [
+    42
+   ],
+   "scale": [
+    44
+   ],
+   "provisioning": [
+    48
+   ],
+   "forecasting": [
+    50,
+    86,
+    147
+   ],
+   "optimization": [
+    52,
+    88,
+    149
+   ],
+   "algorithms": [
+    53
+   ],
+   "as": [
+    54,
+    160,
+    162
+   ],
+   "service": [
+    56,
+    141
+   ],
+   "can": [
+    57
+   ],
+   "make": [
+    58
+   ],
+   "major": [
+    60
+   ],
+   "contribution": [
+    61
+   ],
+   "achieving": [
+    63
+   ],
+   "it.": [
+    64
+   ],
+   "To": [
+    65
+   ],
+   "this": [
+    66
+   ],
+   "end,": [
+    67
+   ],
+   "we": [
+    68,
+    125
+   ],
+   "present": [
+    69,
+    126
+   ],
+   "Service": [
+    72
+   ],
+   "Generics": [
+    73
+   ],
+   "software": [
+    74
+   ],
+   "framework": [
+    75,
+    142,
+    156
+   ],
+   "allows": [
+    77
+   ],
+   "derivation": [
+    79
+   ],
+   "fully": [
+    81
+   ],
+   "functional": [
+    82
+   ],
+   "services": [
+    83
+   ],
+   "from": [
+    84,
+    106
+   ],
+   "existing": [
+    85
+   ],
+   "or": [
+    87
+   ],
+   "code": [
+    89
+   ],
+   "with": [
+    90,
+    103
+   ],
+   "ease.": [
+    91
+   ],
+   "work": [
+    93,
+    167
+   ],
+   "documents": [
+    94
+   ],
+   "strictly": [
+    96
+   ],
+   "systematic": [
+    97
+   ],
+   "development": [
+    98
+   ],
+   "framework,": [
+    101
+   ],
+   "beginning": [
+    102
+   ],
+   "requirement": [
+    104
+   ],
+   "analysis,": [
+    105
+   ],
+   "which": [
+    107
+   ],
+   "sophisticated": [
+    109
+   ],
+   "design": [
+    110
+   ],
+   "concept": [
+    111,
+    128
+   ],
+   "derived,": [
+    113
+   ],
+   "followed": [
+    114
+   ],
+   "by": [
+    115
+   ],
+   "description": [
+    117
+   ],
+   "implementation": [
+    120
+   ],
+   "framework.": [
+    123
+   ],
+   "Furthermore,": [
+    124
+   ],
+   "Open": [
+    131
+   ],
+   "Services": [
+    133
+   ],
+   "community,": [
+    134
+   ],
+   "our": [
+    135,
+    155,
+    166
+   ],
+   "effort": [
+    136
+   ],
+   "continuously": [
+    138
+   ],
+   "maintain": [
+    139
+   ],
+   "but": [
+    143
+   ],
+   "also": [
+    144
+   ],
+   "provide": [
+    145
+   ],
+   "ready-to-use": [
+    146
+   ],
+   "services.": [
+    150
+   ],
+   "Finally,": [
+    151
+   ],
+   "an": [
+    152
+   ],
+   "evaluation": [
+    153
+   ],
+   "community": [
+    158
+   ],
+   "concept,": [
+    159
+   ],
+   "well": [
+    161
+   ],
+   "demarcation": [
+    164
+   ],
+   "between": [
+    165
+   ],
+   "current": [
+    170
+   ],
+   "state": [
+    171
+   ],
+   "art,": [
+    174
+   ],
+   "presented.": [
+    176
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5010274305",
+     "display_name": "David Wölfle",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-6249-930X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-6249-930X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I143379178",
+      "display_name": "FZI Research Center for Information Technology",
+      "ror": "https://ror.org/04kdh6x72",
+      "country_code": "DE",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "David Wölfle",
+    "raw_affiliation_strings": [
+     "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0004-6249-930X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany",
+      "institution_ids": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5066643183",
+     "display_name": "Kevin Förderer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9115-670X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9115-670X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102335020",
+      "display_name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102335020",
+       "https://openalex.org/I1305996414"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Kevin Förderer",
+    "raw_affiliation_strings": [
+     "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9115-670X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I102335020"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5009877786",
+     "display_name": "Tobias Riedel",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-2335-7278",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-2335-7278"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I143379178",
+      "display_name": "FZI Research Center for Information Technology",
+      "ror": "https://ror.org/04kdh6x72",
+      "country_code": "DE",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Tobias Riedel",
+    "raw_affiliation_strings": [
+     "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0001-2335-7278",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany",
+      "institution_ids": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5049130308",
+     "display_name": "Natascha Fernengel",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0009-9473-186X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0009-9473-186X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102335020",
+      "display_name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102335020",
+       "https://openalex.org/I1305996414"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Natascha Fernengel",
+    "raw_affiliation_strings": [
+     "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0009-9473-186X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I102335020"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5094008675",
+     "display_name": "Lukas Landwich",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I143379178",
+      "display_name": "FZI Research Center for Information Technology",
+      "ror": "https://ror.org/04kdh6x72",
+      "country_code": "DE",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     }
+    ],
+    "raw_author_name": "Lukas Landwich",
+    "raw_affiliation_strings": [
+     "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany",
+      "institution_ids": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5001459055",
+     "display_name": "Ralf Mikut",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9100-5496",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9100-5496"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102335020",
+      "display_name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102335020",
+       "https://openalex.org/I1305996414"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Ralf Mikut",
+    "raw_affiliation_strings": [
+     "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9100-5496",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I102335020"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5014228448",
+     "display_name": "Veit Hagenmeyer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3572-9083",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3572-9083"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102335020",
+      "display_name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102335020",
+       "https://openalex.org/I1305996414"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Veit Hagenmeyer",
+    "raw_affiliation_strings": [
+     "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3572-9083",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Eggenstein-Leopoldshafen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I102335020"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5082605480",
+     "display_name": "Hartmut Schmeck",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4295-7631",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4295-7631"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I143379178",
+      "display_name": "FZI Research Center for Information Technology",
+      "ror": "https://ror.org/04kdh6x72",
+      "country_code": "DE",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Hartmut Schmeck",
+    "raw_affiliation_strings": [
+     "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4295-7631",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Intelligent Systems and Production Engineering, FZI Research Center for Information Technology, Karlsruhe, Germany",
+      "institution_ids": [
+       "https://openalex.org/I143379178"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 6,
+  "q": 2
+ },
+ {
+  "title": "A comprehensive review on electric vehicles smart charging: Solutions, strategies, technologies, and challenges",
+  "doi": "https://doi.org/10.1016/j.est.2022.105241",
+  "publication_year": 2022,
+  "primary_location": {
+   "id": "doi:10.1016/j.est.2022.105241",
+   "doi": "https://doi.org/10.1016/j.est.2022.105241",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.est.2022.105241",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764865925",
+    "display_name": "Journal of Energy Storage",
+    "issn_l": "2352-152X",
+    "issn": [
+     "2352-152X",
+     "2352-1538"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw",
+     "xinrui-top"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Energy Storage",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:pure.atira.dk:openaire/4f496fcd-2cc0-47d8-a599-67f1eb6db2f6",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://vbn.aau.dk/da/publications/4f496fcd-2cc0-47d8-a599-67f1eb6db2f6",
+   "pdf_url": "https://vbn.aau.dk/ws/files/626529192/1578272_Vahidinasab.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306401731",
+    "display_name": "VBN Forskningsportal (Aalborg Universitet)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I891191580",
+    "host_organization_name": "Aalborg University",
+    "host_organization_lineage": [
+     "https://openalex.org/I891191580"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Sadeghian , O, Oshnoei, A, Mohammadi-Ivatloo, B, Vahidinasab, V & Anvari-Moghaddam, A 2022, 'A Comprehensive Review on Electric Vehicles Smart Charging : Solutions, Strategies, Technologies, and Challenges', Journal of Energy Storage, vol. 54, 105241, pp. 1-24. https://doi.org/10.1016/j.est.2022.105241",
+   "raw_type": "info:eu-repo/semantics/review"
+  },
+  "abstract_inverted_index": null,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5009375221",
+     "display_name": "Omid Sadeghian",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5825-4287",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5825-4287",
+      "https://orcid.org/0009-0000-1906-7916"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I41832843",
+      "display_name": "University of Tabriz",
+      "ror": "https://ror.org/01papkj44",
+      "country_code": "IR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I41832843"
+      ]
+     }
+    ],
+    "countries": [
+     "IR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Omid Sadeghian",
+    "raw_affiliation_strings": [
+     "Faculty of Electrical and Computer Engineering, University of Tabriz, Tabriz 5166616471, Iran"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Electrical and Computer Engineering, University of Tabriz, Tabriz 5166616471, Iran",
+      "institution_ids": [
+       "https://openalex.org/I41832843"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5026606772",
+     "display_name": "Arman Oshnoei",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2615-6965",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2615-6965",
+      "https://orcid.org/0000-0003-3178-6643"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I891191580",
+      "display_name": "Aalborg University",
+      "ror": "https://ror.org/04m5j1k67",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I891191580"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Arman Oshnoei",
+    "raw_affiliation_strings": [
+     "Department of Energy (AAU Energy), Aalborg University, 9220 Aalborg, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Energy (AAU Energy), Aalborg University, 9220 Aalborg, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I891191580"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5016541935",
+     "display_name": "Behnam Mohammadi‐Ivatloo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0255-8353",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0255-8353",
+      "https://orcid.org/0000-0002-9230-8250",
+      "https://orcid.org/0000-0002-4637-2075"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I41832843",
+      "display_name": "University of Tabriz",
+      "ror": "https://ror.org/01papkj44",
+      "country_code": "IR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I41832843"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I53210213",
+      "display_name": "Istanbul Commerce University",
+      "ror": "https://ror.org/02v3kkq53",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I53210213"
+      ]
+     }
+    ],
+    "countries": [
+     "IR",
+     "TR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Behnam Mohammadi-ivatloo",
+    "raw_affiliation_strings": [
+     "Faculty of Electrical and Computer Engineering, University of Tabriz, Tabriz 5166616471, Iran",
+     "Information Technologies Application and Research Center, Istanbul Ticaret University, Istanbul, Turkey"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Electrical and Computer Engineering, University of Tabriz, Tabriz 5166616471, Iran",
+      "institution_ids": [
+       "https://openalex.org/I41832843"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Information Technologies Application and Research Center, Istanbul Ticaret University, Istanbul, Turkey",
+      "institution_ids": [
+       "https://openalex.org/I53210213"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5061146009",
+     "display_name": "Vahid Vahidinasab",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0779-8727",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0779-8727"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I52590639",
+      "display_name": "Nottingham Trent University",
+      "ror": "https://ror.org/04xyxjd90",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I52590639"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Vahid Vahidinasab",
+    "raw_affiliation_strings": [
+     "Department of Engineering, School of Science and Technology, Nottingham Trent University, Nottingham NG11 8NS, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Engineering, School of Science and Technology, Nottingham Trent University, Nottingham NG11 8NS, UK",
+      "institution_ids": [
+       "https://openalex.org/I52590639"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101892452",
+     "display_name": "Amjad Anvari‐Moghaddam",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5505-3252",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5505-3252"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I891191580",
+      "display_name": "Aalborg University",
+      "ror": "https://ror.org/04m5j1k67",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I891191580"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Amjad Anvari-Moghaddam",
+    "raw_affiliation_strings": [
+     "Department of Energy (AAU Energy), Aalborg University, 9220 Aalborg, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Energy (AAU Energy), Aalborg University, 9220 Aalborg, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I891191580"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 547,
+  "q": 3
+ },
+ {
+  "title": "Enhancing smart charging in electric vehicles by addressing paused and delayed charging problems",
+  "doi": "https://doi.org/10.1038/s41467-024-48477-w",
+  "publication_year": 2024,
+  "primary_location": {
+   "id": "doi:10.1038/s41467-024-48477-w",
+   "doi": "https://doi.org/10.1038/s41467-024-48477-w",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41467-024-48477-w",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S64187185",
+    "display_name": "Nature Communications",
+    "issn_l": "2041-1723",
+    "issn": [
+     "2041-1723"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw",
+     "xinrui-top"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature Communications",
+   "raw_type": "journal-article"
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41467-024-48477-w",
+   "doi": "https://doi.org/10.1038/s41467-024-48477-w",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41467-024-48477-w",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S64187185",
+    "display_name": "Nature Communications",
+    "issn_l": "2041-1723",
+    "issn": [
+     "2041-1723"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw",
+     "xinrui-top"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature Communications",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Smart": [
+    0
+   ],
+   "charging": [
+    1,
+    11,
+    27,
+    32,
+    42,
+    59,
+    64,
+    104,
+    127,
+    133
+   ],
+   "of": [
+    2,
+    92,
+    109
+   ],
+   "electric": [
+    3,
+    15
+   ],
+   "vehicles": [
+    4
+   ],
+   "can": [
+    5
+   ],
+   "alleviate": [
+    6
+   ],
+   "grid": [
+    7
+   ],
+   "congestion": [
+    8
+   ],
+   "and": [
+    9,
+    86,
+    88,
+    125,
+    143
+   ],
+   "reduce": [
+    10
+   ],
+   "costs.": [
+    12
+   ],
+   "However,": [
+    13
+   ],
+   "various": [
+    14,
+    82
+   ],
+   "vehicle": [
+    16
+   ],
+   "models": [
+    17,
+    37,
+    112
+   ],
+   "currently": [
+    18
+   ],
+   "lack": [
+    19
+   ],
+   "the": [
+    20,
+    90,
+    131
+   ],
+   "technical": [
+    21,
+    103
+   ],
+   "capabilities": [
+    22
+   ],
+   "to": [
+    23,
+    80,
+    146
+   ],
+   "effectively": [
+    24
+   ],
+   "implement": [
+    25
+   ],
+   "smart": [
+    26,
+    132
+   ],
+   "since": [
+    28
+   ],
+   "they": [
+    29,
+    51
+   ],
+   "cannot": [
+    30
+   ],
+   "handle": [
+    31
+   ],
+   "pauses": [
+    33
+   ],
+   "or": [
+    34
+   ],
+   "delays.": [
+    35
+   ],
+   "These": [
+    36
+   ],
+   "enter": [
+    38
+   ],
+   "sleep": [
+    39
+   ],
+   "mode": [
+    40
+   ],
+   "when": [
+    41,
+    62
+   ],
+   "is": [
+    43
+   ],
+   "interrupted,": [
+    44
+   ],
+   "preventing": [
+    45
+   ],
+   "resumption": [
+    46
+   ],
+   "afterwards.": [
+    47
+   ],
+   "To": [
+    48
+   ],
+   "avoid": [
+    49
+   ],
+   "this,": [
+    50
+   ],
+   "should": [
+    52
+   ],
+   "be": [
+    53,
+    67
+   ],
+   "continuously": [
+    54
+   ],
+   "charged": [
+    55
+   ],
+   "with": [
+    56,
+    71
+   ],
+   "their": [
+    57
+   ],
+   "minimum": [
+    58
+   ],
+   "power,": [
+    60
+   ],
+   "even": [
+    61
+   ],
+   "a": [
+    63
+   ],
+   "pause": [
+    65
+   ],
+   "would": [
+    66,
+    129
+   ],
+   "desirable,": [
+    68
+   ],
+   "for": [
+    69,
+    135
+   ],
+   "instance": [
+    70
+   ],
+   "high": [
+    72
+   ],
+   "electricity": [
+    73
+   ],
+   "prices.": [
+    74
+   ],
+   "This": [
+    75
+   ],
+   "research": [
+    76
+   ],
+   "examines": [
+    77
+   ],
+   "this": [
+    78,
+    97,
+    115
+   ],
+   "problem": [
+    79
+   ],
+   "inform": [
+    81
+   ],
+   "stakeholders,": [
+    83
+   ],
+   "including": [
+    84
+   ],
+   "policymakers": [
+    85
+   ],
+   "manufacturers,": [
+    87
+   ],
+   "stimulates": [
+    89
+   ],
+   "adoption": [
+    91
+   ],
+   "proactive": [
+    93
+   ],
+   "measures": [
+    94
+   ],
+   "that": [
+    95,
+    106,
+    122
+   ],
+   "address": [
+    96
+   ],
+   "problem.": [
+    98
+   ],
+   "Here,": [
+    99
+   ],
+   "we": [
+    100,
+    120,
+    139
+   ],
+   "demonstrate": [
+    101
+   ],
+   "through": [
+    102
+   ],
+   "tests": [
+    105
+   ],
+   "around": [
+    107
+   ],
+   "one-third": [
+    108
+   ],
+   "tested": [
+    110
+   ],
+   "car": [
+    111
+   ],
+   "suffer": [
+    113
+   ],
+   "from": [
+    114
+   ],
+   "issue.": [
+    116
+   ],
+   "Through": [
+    117
+   ],
+   "model": [
+    118
+   ],
+   "simulations": [
+    119
+   ],
+   "indicate": [
+    121
+   ],
+   "eliminating": [
+    123
+   ],
+   "paused": [
+    124
+   ],
+   "delayed": [
+    126
+   ],
+   "problems": [
+    128
+   ],
+   "double": [
+    130
+   ],
+   "potential": [
+    134
+   ],
+   "all": [
+    136
+   ],
+   "applications.": [
+    137
+   ],
+   "Lastly,": [
+    138
+   ],
+   "propose": [
+    140
+   ],
+   "concrete": [
+    141
+   ],
+   "legal": [
+    142
+   ],
+   "practical": [
+    144
+   ],
+   "solutions": [
+    145
+   ],
+   "eliminate": [
+    147
+   ],
+   "these": [
+    148
+   ],
+   "problems.": [
+    149
+   ]
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5024940004",
+     "display_name": "Nico Brinkel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9973-2890",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9973-2890"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I193662353",
+      "display_name": "Utrecht University",
+      "ror": "https://ror.org/04pp8hn57",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Nico Brinkel",
+    "raw_affiliation_strings": [
+     "Copernicus Institute of Sustainable Development, Utrecht University, Princetonlaan 8a, 3584 CB, Utrecht, The Netherlands. n.b.g.brinkel@uu.nl",
+     "Copernicus Institute of Sustainable Development, Utrecht University, Princetonlaan 8a, 3584 CB, Utrecht, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9973-2890",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Copernicus Institute of Sustainable Development, Utrecht University, Princetonlaan 8a, 3584 CB, Utrecht, The Netherlands. n.b.g.brinkel@uu.nl",
+      "institution_ids": [
+       "https://openalex.org/I193662353"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Copernicus Institute of Sustainable Development, Utrecht University, Princetonlaan 8a, 3584 CB, Utrecht, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5072941982",
+     "display_name": "Thijs van Wijk",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7167-4542",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7167-4542"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Thijs van Wijk",
+    "raw_affiliation_strings": [
+     "ElaadNL, Westervoortsedijk 73, 6827 AV, Arnhem, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ElaadNL, Westervoortsedijk 73, 6827 AV, Arnhem, The Netherlands",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5080643308",
+     "display_name": "Anoeska Buijze",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9080-1068",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9080-1068"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I193662353",
+      "display_name": "Utrecht University",
+      "ror": "https://ror.org/04pp8hn57",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Anoeska Buijze",
+    "raw_affiliation_strings": [
+     "Faculty of Law, Economics and Governance, Utrecht Centre for Water, Oceans and Sustainability Law, Utrecht University, Newtonlaan 201, 3584 BH, Utrecht, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9080-1068",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Law, Economics and Governance, Utrecht Centre for Water, Oceans and Sustainability Law, Utrecht University, Newtonlaan 201, 3584 BH, Utrecht, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5034657547",
+     "display_name": "Nanda Kishor Panda",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9647-4424",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9647-4424"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98358874",
+      "display_name": "Delft University of Technology",
+      "ror": "https://ror.org/02e2c7k09",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nanda Kishor Panda",
+    "raw_affiliation_strings": [
+     "Department of Electrical Sustainable Energy, Delft University of Technology, Mekelweg 4, 2628 CD, Delft, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9647-4424",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Sustainable Energy, Delft University of Technology, Mekelweg 4, 2628 CD, Delft, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5092794188",
+     "display_name": "Jelle Meersmans",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jelle Meersmans",
+    "raw_affiliation_strings": [
+     "Enervalis, Lummense Kiezel 51, 3500, Hasselt, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Enervalis, Lummense Kiezel 51, 3500, Hasselt, Belgium",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5092794187",
+     "display_name": "Peter Markotić",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Peter Markotić",
+    "raw_affiliation_strings": [
+     "ElaadNL, Westervoortsedijk 73, 6827 AV, Arnhem, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ElaadNL, Westervoortsedijk 73, 6827 AV, Arnhem, The Netherlands",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5092794189",
+     "display_name": "Bart van der Ree",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I193662353",
+      "display_name": "Utrecht University",
+      "ror": "https://ror.org/04pp8hn57",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bart van der Ree",
+    "raw_affiliation_strings": [
+     "Utrecht Sustainability Institute, Postbus 85057, 3508 AB, Utrecht, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Utrecht Sustainability Institute, Postbus 85057, 3508 AB, Utrecht, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Henk Fidder",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Henk Fidder",
+    "raw_affiliation_strings": [
+     "Stedin Groep, Blaak 8, 3011 TA, Rotterdam, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stedin Groep, Blaak 8, 3011 TA, Rotterdam, The Netherlands",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074437702",
+     "display_name": "Baerte de Brey",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Baerte de Brey",
+    "raw_affiliation_strings": [
+     "ElaadNL, Westervoortsedijk 73, 6827 AV, Arnhem, The Netherlands",
+     "Stedin Groep, Blaak 8, 3011 TA, Rotterdam, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ElaadNL, Westervoortsedijk 73, 6827 AV, Arnhem, The Netherlands",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Stedin Groep, Blaak 8, 3011 TA, Rotterdam, The Netherlands",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5087480106",
+     "display_name": "Simon H. Tindemans",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8369-7568",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8369-7568"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98358874",
+      "display_name": "Delft University of Technology",
+      "ror": "https://ror.org/02e2c7k09",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Simon Tindemans",
+    "raw_affiliation_strings": [
+     "Department of Electrical Sustainable Energy, Delft University of Technology, Mekelweg 4, 2628 CD, Delft, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8369-7568",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Sustainable Energy, Delft University of Technology, Mekelweg 4, 2628 CD, Delft, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5037919259",
+     "display_name": "Tarek A. AlSkaif",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1780-4553",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1780-4553"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I913481162",
+      "display_name": "Wageningen University & Research",
+      "ror": "https://ror.org/04qw24q55",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I913481162"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tarek AlSkaif",
+    "raw_affiliation_strings": [
+     "Information Technology Group (INF), Wageningen University and Research (WUR), 6706 KN, Wageningen, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1780-4553",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Information Technology Group (INF), Wageningen University and Research (WUR), 6706 KN, Wageningen, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I913481162"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5074791797",
+     "display_name": "Wilfried G.J.H.M. van Sark",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4738-1088",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4738-1088"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I193662353",
+      "display_name": "Utrecht University",
+      "ror": "https://ror.org/04pp8hn57",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wilfried van Sark",
+    "raw_affiliation_strings": [
+     "Copernicus Institute of Sustainable Development, Utrecht University, Princetonlaan 8a, 3584 CB, Utrecht, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4738-1088",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Copernicus Institute of Sustainable Development, Utrecht University, Princetonlaan 8a, 3584 CB, Utrecht, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ]
+   }
+  ],
+  "cited_by_count": 75,
+  "q": 6
+ }
+]

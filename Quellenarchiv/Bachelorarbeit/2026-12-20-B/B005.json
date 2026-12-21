@@ -1,0 +1,24 @@
+{
+ "crossref": {
+  "doi": "10.3390/wevj11010021",
+  "title": "Impact of Smart Charging for Consumers in a Real World Pilot",
+  "authors": [
+   "Bons",
+   "Buatois",
+   "Ligthart",
+   "Geerts",
+   "Piersma",
+   "van den Hoed"
+  ],
+  "year": 2020,
+  "venue": "World Electric Vehicle Journal",
+  "abstract": "A smart charging profile was implemented on 39 public charging stations in Amsterdam on which the current level available for electric vehicle (EV) charging was limited during peak hours on the electricity grid (07:00–08:30 and 17:00–20:00) and was increased during the rest of the day. The impact of this profile was measured on three indicators: average charging power, amount of transferred energy and share of positively and negatively affected sessions. The results are distinguished for different categories of electric vehicles with different charging characteristics (number of phases and maximum current). The results depend heavily on this categorisation and are a realistic measurement of the impact of smart charging under real world conditions. The average charging power increased as a result of the new profile and a reduction in the amount of transferred energy was detected during the evening hours, causing outstanding demand which was solved at an accelerated rate after limitations were lifted. For the whole population, 4% of the sessions were positively affected (charged a larger volume of energy) and 5% were negatively affected. These numbers are dominated by the large share of plug-in hybrid electric vehicles (PHEVs) in Amsterdam which are technically not able to profit from the higher current levels. For new generation electric vehicles, 14% of the sessions were positively affected and the percentage of negatively affected sessions was 5%."
+ },
+ "via": [
+  "A074forward"
+ ],
+ "source": "https://www.mdpi.com/2032-6653/11/1/21/pdf?version=1585204459",
+ "resolved": "https://mdpi-res.com/d_attachment/wevj/wevj-11-00021/article_deploy/wevj-11-00021-v2.pdf",
+ "time": "2026-12-20T21:28:04.196752+01:00",
+ "sha256": "aeafdb97a29ba1bf83d58a946094caa2af495e34e348a7720d6832ff6b065b91"
+}

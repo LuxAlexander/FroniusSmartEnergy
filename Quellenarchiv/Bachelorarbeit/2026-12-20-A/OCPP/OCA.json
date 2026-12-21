@@ -1,0 +1,8 @@
+{
+ "source": "https://openchargealliance.org/protocols/open-charge-point-protocol/",
+ "resolved": "https://openchargealliance.org/protocols/open-charge-point-protocol/",
+ "captured": "2026-12-20T20:37:08.582877+01:00",
+ "sha256": "bca1512430e35b601130b625293f80861a0025bfde6e7e356ea210256b1eb36d",
+ "mime": "text/html",
+ "match": "OCPP 1.6"
+}

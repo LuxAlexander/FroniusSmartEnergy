@@ -1,0 +1,102 @@
+{
+ "url": "https://api.openalex.org/works?per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cbest_oa_location&filter=openalex%3AW2600560474%7CW2809079346%7CW2898088104%7CW2944365849%7CW4254737183",
+ "time": "2026-12-20T21:26:33.553646+01:00",
+ "count": 5,
+ "results": [
+  {
+   "id": "https://openalex.org/W4254737183",
+   "doi": "https://doi.org/10.1787/35fb60bd-en",
+   "title": "Global EV Outlook 2019: Scaling-up the transition to electric mobility",
+   "publication_year": 2019,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W2898088104",
+   "doi": "https://doi.org/10.1016/j.apenergy.2018.10.010",
+   "title": "Electric vehicles’ impacts on residential electric local profiles – A stochastic modelling approach considering socio-economic, behavioural and spatial factors",
+   "publication_year": 2018,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W2809079346",
+   "doi": "https://doi.org/10.1016/j.enpol.2018.06.011",
+   "title": "Assessment of public charging infrastructure push and pull rollout strategies: The case of the Netherlands",
+   "publication_year": 2018,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W2600560474",
+   "doi": "https://doi.org/10.1109/eem.2017.7982006",
+   "title": "Using electric vehicles as flexible resource in power systems: A case study in the Netherlands",
+   "publication_year": 2017,
+   "best_oa_location": {
+    "id": "pmh:oai:orbi.ulg.ac.be:2268/207722",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://orbi.uliege.be/handle/2268/207722",
+    "pdf_url": "https://orbi.uliege.be/bitstream/2268/207722/1/EEM2017_paper.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306401300",
+     "display_name": "ORBi (University of Liège)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I157674565",
+     "host_organization_name": "University of Liège",
+     "host_organization_lineage": [
+      "https://openalex.org/I157674565"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Proceedings of the 14th International Conference on the European Energy Market (2017-06); 14th International Conference on the European Energy Market (EEM), from 6-6-2017 to 9-6-2017",
+    "raw_type": "http://purl.org/coar/resource_type/c_5794"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2944365849",
+   "doi": null,
+   "title": "Flexibility system design for electric vehicles: performing congestion management for the DSO",
+   "publication_year": 2018,
+   "best_oa_location": {
+    "id": "pmh:oai:ris.utwente.nl:openaire/6b503782-9151-463c-a440-e356d0c2c48b",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://research.utwente.nl/en/publications/6b503782-9151-463c-a440-e356d0c2c48b",
+    "pdf_url": "https://ris.utwente.nl/ws/files/102269285/Amstel_van_PDEng_Thesis.pdf",
+    "source": {
+     "id": "https://openalex.org/S4406922991",
+     "display_name": "University of Twente Research Information",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "van Amstel, M S 2018, 'Flexibility system design for electric vehicles : performing congestion management for the DSO', University of Twente, Enschede.",
+    "raw_type": "info:eu-repo/semantics/other"
+   }
+  }
+ ]
+}

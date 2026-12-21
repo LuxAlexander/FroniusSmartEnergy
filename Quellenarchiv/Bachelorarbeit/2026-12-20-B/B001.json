@@ -1,0 +1,25 @@
+{
+ "crossref": {
+  "doi": "10.25019/p7m8qk48",
+  "title": "Integrating OpenEMS Edge into smart home energy systems",
+  "authors": [
+   "SACHIAN",
+   "FLORESCU",
+   "NICULAE",
+   "SUCIU",
+   "IONESCU",
+   "RASU"
+  ],
+  "year": 2026,
+  "venue": "International Conference on Machine Intelligence &amp; Security for Smart Cities (TRUST) Proceedings",
+  "abstract": "The rapid digitalization of residential environments has increased the need for reliable and secure systems capable of managing high-frequency data streams from connected devices. This paper demonstrates the integration of an OpenEMS Edge instance in a smart home use case to enable localized data processing,encryption, and secure transmission from embedded devices. While previous approaches to home energy management have relied primarily on cloud-centric architectures, recent studies emphasize the advantages of edge computing in reducing latency and preserving user privacy. OpenEMS has been applied in industrial environments, but its adaptation to residential scenarios remains limited. The proposed system employs AESbased encryption at the microcontroller level and FPGA-accelerated decryption to ensure confidentiality of sensor data prior to transmission. Data is forwarded to the OpenEMS Edge instance, which handles integration, persistence, and communication through open standards such as MQTT. A simulation environment, implemented in Python, dynamically updates encrypted sensor readings and validates interoperability with theOpenEMS data model. The implementation demonstrates low-latency, privacy-preserving data exchange between devices and the energy management layer, confirming the feasibility of secure, real-time control within residential networks. The approach can be extended to broader Internet of Energy applications, offering improved resilience and scalability for smart grid integration. This research contributes to a reproducible opensource framework that combines edge computing, encryption, and standardized communication for secure andefficient smart home energy management."
+ },
+ "via": [
+  "EMS0",
+  "EMS1"
+ ],
+ "source": "https://scrd.eu/index.php/trust/article/download/1367/980",
+ "resolved": "https://scrd.eu/index.php/trust/article/download/1367/980",
+ "time": "2026-12-20T21:27:48.910738+01:00",
+ "sha256": "e41d5624a0bfd263e0b68d4cd3218a2f507fb3c2d77357ef0dd2a79aa99e93c9"
+}

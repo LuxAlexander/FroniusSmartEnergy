@@ -1,0 +1,4029 @@
+{
+ "url": "https://api.openalex.org/works?per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cbest_oa_location&search=%22OpenEMS%22+AND+%22Edge%22&filter=has_doi%3Atrue%2Cis_retracted%3Afalse",
+ "time": "2026-12-20T21:26:36.344534+01:00",
+ "count": 94,
+ "results": [
+  {
+   "id": "https://openalex.org/W7155702698",
+   "doi": "https://doi.org/10.1007/978-981-95-7330-1_27",
+   "title": "Research on Power Allocation Strategies for Distribution Systems in Ultra-Fast Charging Scenarios for Electric Vehicles",
+   "publication_year": 2026,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W7129056832",
+   "doi": "https://doi.org/10.82331/erts.2026.14",
+   "title": "Porting OpenEMS and Apache StreamPipes energy management software to freshly developed RISC-V system software stacks",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:HAL:hal-05513744v1",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hal.science/hal-05513744",
+    "pdf_url": "https://hal.science/hal-05513744/document",
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405252976",
+     "host_organization_name": "Centre pour la Communication Scientifique Directe",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405252976"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "https://conference-erts.org/",
+    "raw_type": "info:eu-repo/semantics/conferenceObject"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7252496133",
+   "doi": "https://doi.org/10.48550/arxiv.2612.23474",
+   "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2612.23474",
+    "doi": "https://doi.org/10.48550/arxiv.2612.23474",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2612.23474",
+    "pdf_url": "https://arxiv.org/pdf/2612.23474",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7221638101",
+   "doi": "https://doi.org/10.3389/fanpr.2026.1935948",
+   "title": "Self-calibrating multi-fidelity active learning for microstrip patch optimization across substrates and bands",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.3389/fanpr.2026.1935948",
+    "doi": "https://doi.org/10.3389/fanpr.2026.1935948",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3389/fanpr.2026.1935948",
+    "pdf_url": "https://www.frontiersin.org/journals/antennas-and-propagation/articles/10.3389/fanpr.2026.1935948/pdf",
+    "source": {
+     "id": "https://openalex.org/S4387284856",
+     "display_name": "Frontiers in Antennas and Propagation",
+     "issn_l": "2813-4680",
+     "issn": [
+      "2813-4680"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320527",
+     "host_organization_name": "Frontiers Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320527"
+     ],
+     "host_organization_lineage_names": [
+      "Frontiers Media"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Frontiers in Antennas and Propagation",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7168170086",
+   "doi": "https://doi.org/10.1109/smacd70206.2026.11647761",
+   "title": "A 2.4 GHz LC-VCO Fractional-N Phase Locked Loop Open-Source Design in 130-nm BiCMOS",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2607.08852",
+    "doi": "https://doi.org/10.48550/arxiv.2607.08852",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2607.08852",
+    "pdf_url": "https://arxiv.org/pdf/2607.08852",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7147034215",
+   "doi": "https://doi.org/10.5281/zenodo.19335633",
+   "title": "U2Demo_D1.3_Open-source tools assessment",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.5281/zenodo.19335633",
+    "doi": "https://doi.org/10.5281/zenodo.19335633",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.19335633",
+    "pdf_url": "https://zenodo.org/records/19335634/files/Deliverable%20D%201.3%20-%20Open%20source%20tools%20assessment.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article-journal"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7240032857",
+   "doi": "https://doi.org/10.25019/p7m8qk48",
+   "title": "Integrating OpenEMS Edge into smart home energy systems",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.25019/p7m8qk48",
+    "doi": "https://doi.org/10.25019/p7m8qk48",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.25019/p7m8qk48",
+    "pdf_url": "https://scrd.eu/index.php/trust/article/download/1367/980",
+    "source": {
+     "id": "https://openalex.org/S7407155133",
+     "display_name": "International Conference on Machine Intelligence & Security for Smart Cities (TRUST) Proceedings",
+     "issn_l": "3061-2330",
+     "issn": [
+      "3061-2330",
+      "3061-2411"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Conference on Machine Intelligence &amp; Security for Smart Cities (TRUST) Proceedings",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7160418337",
+   "doi": "https://doi.org/10.1038/s41598-026-47217-y",
+   "title": "IoT-Enhanced virtual power plants with edge computing and blockchain security for sustainable smart grid management",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.1038/s41598-026-47217-y",
+    "doi": "https://doi.org/10.1038/s41598-026-47217-y",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1038/s41598-026-47217-y",
+    "pdf_url": "https://www.nature.com/articles/s41598-026-47217-y_reference.pdf",
+    "source": {
+     "id": "https://openalex.org/S196734849",
+     "display_name": "Scientific Reports",
+     "issn_l": "2045-2322",
+     "issn": [
+      "2045-2322"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319908",
+     "host_organization_name": "Nature Portfolio",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319908",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Nature Portfolio",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Scientific Reports",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4221157603",
+   "doi": "https://doi.org/10.48550/arxiv.2201.11208",
+   "title": "OpenEMS: an open-source Package for Two-Stage Stochastic and Robust Optimization for Ambulance Location and Routing with Applications to Austin-Travis County EMS Data",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2201.11208",
+    "doi": "https://doi.org/10.48550/arxiv.2201.11208",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2201.11208",
+    "pdf_url": "https://arxiv.org/pdf/2201.11208",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4285142731",
+   "doi": "https://doi.org/10.1007/978-981-16-7610-9_12",
+   "title": "Optimization of Patch Antenna with Koch Fractal DGS Using PSO",
+   "publication_year": 2022,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W7222913944",
+   "doi": "https://doi.org/10.20944/preprints202610.1672.v1",
+   "title": "Comparison of MoM, FEM and FDTD Solvers for the Design of Coaxial Probe-Fed Broadband Patch Antennas in 5.9 GHz V2X Frequency Band",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.20944/preprints202610.1672.v1",
+    "doi": "https://doi.org/10.20944/preprints202610.1672.v1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.20944/preprints202610.1672.v1",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S6309402219",
+     "display_name": "Preprints.org",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3134097495",
+   "doi": "https://doi.org/10.1109/picc51425.2020.9362370",
+   "title": "Hybrid Fractal Antenna for Wireless Applications",
+   "publication_year": 2020,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W7249648069",
+   "doi": "https://doi.org/10.1007/s00502-026-01500-y",
+   "title": "Recent advances in mmWave BiCMOS IC design: automated, open-source, and bleeding edge",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.1007/s00502-026-01500-y",
+    "doi": "https://doi.org/10.1007/s00502-026-01500-y",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/s00502-026-01500-y",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00502-026-01500-y.pdf",
+    "source": {
+     "id": "https://openalex.org/S36874608",
+     "display_name": "e+i Elektrotechnik und Informationstechnik",
+     "issn_l": "0932-383X",
+     "issn": [
+      "0932-383X",
+      "1613-7620"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "e+i Elektrotechnik und Informationstechnik",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7225432974",
+   "doi": "https://doi.org/10.48550/arxiv.2611.08331",
+   "title": "Electromagnetically Consistent Monostatic ISAC Beamforming: Mutual Coupling, Active Mismatch and Tx-Rx Leakage in Compact Dipole Arrays",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2611.08331",
+    "doi": "https://doi.org/10.48550/arxiv.2611.08331",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2611.08331",
+    "pdf_url": "https://arxiv.org/pdf/2611.08331",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3001772469",
+   "doi": "https://doi.org/10.1063/5.0002984",
+   "title": "First characterization of a superconducting filter-bank spectrometer for hyper-spectral microwave atmospheric sounding with transition edge sensor readout",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.1063/5.0002984",
+    "doi": "https://doi.org/10.1063/5.0002984",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1063/5.0002984",
+    "pdf_url": "https://aip.scitation.org/doi/pdf/10.1063/5.0002984",
+    "source": {
+     "id": "https://openalex.org/S187991544",
+     "display_name": "Journal of Applied Physics",
+     "issn_l": "0021-8979",
+     "issn": [
+      "0021-8979",
+      "1089-7550",
+      "1520-8850"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320257",
+     "host_organization_name": "American Institute of Physics",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320257"
+     ],
+     "host_organization_lineage_names": [
+      "American Institute of Physics"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Applied Physics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7147004173",
+   "doi": "https://doi.org/10.5281/zenodo.19349981",
+   "title": "AI-Driven Smart Energy Management Platform for Renewable Energy Optimisation",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.5281/zenodo.19349981",
+    "doi": "https://doi.org/10.5281/zenodo.19349981",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.19349981",
+    "pdf_url": "https://zenodo.org/records/19349982/files/AI-Driven%20Smart%20Energy%20Management%20Platform%20for%20Renewable.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "JournalArticle"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7164733729",
+   "doi": "https://doi.org/10.5281/zenodo.20690156",
+   "title": "OpenHBM: A Formally-Verified Open-Source HBM4 Memory Controller with Harness-Gated AI-Assisted RTL Development",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.5281/zenodo.20690156",
+    "doi": "https://doi.org/10.5281/zenodo.20690156",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.20690156",
+    "pdf_url": "https://zenodo.org/records/20690157/files/OpenHBM_ArXiv.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Preprint"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4414140423",
+   "doi": "https://doi.org/10.1016/j.rineng.2025.107093",
+   "title": "Q-GRID SMART: A blockchain-enabled smart home energy management and analytics system",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.rineng.2025.107093",
+    "doi": "https://doi.org/10.1016/j.rineng.2025.107093",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.rineng.2025.107093",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590123025031482/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210226253",
+     "display_name": "Results in Engineering",
+     "issn_l": "2590-1230",
+     "issn": [
+      "2590-1230"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-20",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Results in Engineering",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4415972454",
+   "doi": "https://doi.org/10.1016/j.joitmc.2025.100678",
+   "title": "Open innovation in industrial demand response: A computing continuum approach to overcoming technological barriers",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.joitmc.2025.100678",
+    "doi": "https://doi.org/10.1016/j.joitmc.2025.100678",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.joitmc.2025.100678",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2199853125002136/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210222123",
+     "display_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+     "issn_l": "2199-8531",
+     "issn": [
+      "2199-8531"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Open Innovation: Technology, Market, and Complexity",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4303444730",
+   "doi": "https://doi.org/10.1016/j.iot.2022.100626",
+   "title": "An overview of IoT architectures, technologies, and existing open-source projects",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.iot.2022.100626",
+    "doi": "https://doi.org/10.1016/j.iot.2022.100626",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.iot.2022.100626",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S254266052200107X/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210174276",
+     "display_name": "Internet of Things",
+     "issn_l": "2542-6605",
+     "issn": [
+      "2542-6605",
+      "2543-1536"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Internet of Things",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4322755931",
+   "doi": "https://doi.org/10.1016/j.apenergy.2023.120904",
+   "title": "An IoT-based energy management system for AC microgrids with grid and security constraints",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "pmh:oai:ris.utwente.nl:openaire/440cb6ff-dc48-4aff-bd27-5e168f2f821e",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://research.utwente.nl/files/351043313/1-s2.0-S0306261923002684-main.pdf",
+    "pdf_url": "https://ris.utwente.nl/ws/files/351043313/1-s2.0-S0306261923002684-main.pdf",
+    "source": {
+     "id": "https://openalex.org/S4406922991",
+     "display_name": "University of Twente Research Information",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Silva, J A A, López, J C, Guzman, C P, Arias, N B, Rider, M J & da Silva, L C P 2023, 'An IoT-based energy management system for AC microgrids with grid and security constraints', Applied energy, vol. 337, 120904. https://doi.org/10.1016/j.apenergy.2023.120904",
+    "raw_type": "info:eu-repo/semantics/article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2745195065",
+   "doi": "https://doi.org/10.5162/sensor2017/b1.3",
+   "title": "Characterization of the spatial resolution capability of a novel carbon fiber strain sensor based on characteristic impedance measurements",
+   "publication_year": 2017,
+   "best_oa_location": {
+    "id": "doi:10.5162/sensor2017/b1.3",
+    "doi": "https://doi.org/10.5162/sensor2017/b1.3",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5162/sensor2017/b1.3",
+    "pdf_url": "https://www.ama-science.org/proceedings/getFile/ZwHlZj==",
+    "source": {
+     "id": "https://openalex.org/S4306524419",
+     "display_name": "SENSOR International Conference on Sensors and Measurement Technology (SENSOR)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings Sensor 2017",
+    "raw_type": "proceedings-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2992410651",
+   "doi": "https://doi.org/10.3390/electronics8121506",
+   "title": "Open-Source Software for Electromagnetic Scattering Simulation: The Case of Antenna Design",
+   "publication_year": 2019,
+   "best_oa_location": {
+    "id": "doi:10.3390/electronics8121506",
+    "doi": "https://doi.org/10.3390/electronics8121506",
+    "is_oa": true,
+    "landing_page_url": "http://dx.doi.org/10.3390/electronics8121506",
+    "pdf_url": "https://www.mdpi.com/2079-9292/8/12/1506/pdf?version=1575866443",
+    "source": {
+     "id": "https://openalex.org/S4210202905",
+     "display_name": "Electronics",
+     "issn_l": "2079-9292",
+     "issn": [
+      "2079-9292"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Electronics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4417498983",
+   "doi": "https://doi.org/10.3390/su18010029",
+   "title": "Multi-Criteria Decision Analysis Framework for Evaluating Tools Supporting Renewable Energy Communities",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.3390/su18010029",
+    "doi": "https://doi.org/10.3390/su18010029",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/su18010029",
+    "pdf_url": "https://www.mdpi.com/2071-1050/18/1/29/pdf?version=1766144905",
+    "source": {
+     "id": "https://openalex.org/S10134376",
+     "display_name": "Sustainability",
+     "issn_l": "2071-1050",
+     "issn": [
+      "2071-1050"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sustainability",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4280613471",
+   "doi": "https://doi.org/10.1186/s42162-022-00189-5",
+   "title": "An ICT architecture for enabling ancillary services in Distributed Renewable Energy Sources based on the SGAM framework",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.1186/s42162-022-00189-5",
+    "doi": "https://doi.org/10.1186/s42162-022-00189-5",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1186/s42162-022-00189-5",
+    "pdf_url": "https://energyinformatics.springeropen.com/track/pdf/10.1186/s42162-022-00189-5",
+    "source": {
+     "id": "https://openalex.org/S3035173479",
+     "display_name": "Energy Informatics",
+     "issn_l": "2520-8942",
+     "issn": [
+      "2520-8942"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energy Informatics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4281685190",
+   "doi": "https://doi.org/10.1063/5.0095038",
+   "title": "Experimental study of electromagnetic wave scattering from a gyrotropic gaseous plasma column",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "pmh:oai:osti.gov:1979098",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://www.osti.gov/biblio/1979098",
+    "pdf_url": "https://www.osti.gov/servlets/purl/1979098",
+    "source": {
+     "id": "https://openalex.org/S4306402487",
+     "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I139351228",
+     "host_organization_name": "Office of Scientific and Technical Information",
+     "host_organization_lineage": [
+      "https://openalex.org/I139351228"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W4297899611",
+   "doi": "https://doi.org/10.48550/arxiv.2209.10260",
+   "title": "Efficient Non-Uniform Structured Mesh Generation Algorithm for Computational Electromagnetics",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2209.10260",
+    "doi": "https://doi.org/10.48550/arxiv.2209.10260",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2209.10260",
+    "pdf_url": "https://arxiv.org/pdf/2209.10260",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7162077705",
+   "doi": "https://doi.org/10.48550/arxiv.2605.21496",
+   "title": "HealthCraft: A Reinforcement Learning Safety Environment for Emergency Medicine",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2605.21496",
+    "doi": "https://doi.org/10.48550/arxiv.2605.21496",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2605.21496",
+    "pdf_url": "https://arxiv.org/pdf/2605.21496",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7223146555",
+   "doi": "https://doi.org/10.48550/arxiv.2610.28496",
+   "title": "Delayed Convergence of S-Parameter Sensitivities to Design Parameters in FDTD Simulations",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2610.28496",
+    "doi": "https://doi.org/10.48550/arxiv.2610.28496",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2610.28496",
+    "pdf_url": "https://arxiv.org/pdf/2610.28496",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2071466090",
+   "doi": "https://doi.org/10.1109/ederc.2014.6924381",
+   "title": "Spider: A Synchronous Parameterized and Interfaced Dataflow-based RTOS for multicore DSPS",
+   "publication_year": 2014,
+   "best_oa_location": {
+    "id": "pmh:oai:HAL:hal-01067052v1",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hal.science/hal-01067052",
+    "pdf_url": "https://hal.science/hal-01067052v1/file/ederc2014.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405252976",
+     "host_organization_name": "Centre pour la Communication Scientifique Directe",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405252976"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "EDERC, Sep 2014, Milan, Italy. pp.167",
+    "raw_type": "info:eu-repo/semantics/conferenceObject"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7168251292",
+   "doi": "https://doi.org/10.1016/j.aiig.2026.100255",
+   "title": "AOTEM: An efficient adaptive octree embedding solver for airborne transient electromagnetic response",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.aiig.2026.100255",
+    "doi": "https://doi.org/10.1016/j.aiig.2026.100255",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.aiig.2026.100255",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666544126000717/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210202500",
+     "display_name": "Artificial Intelligence in Geosciences",
+     "issn_l": "2666-5441",
+     "issn": [
+      "2666-5441"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "norway-1",
+      "oarl"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Artificial Intelligence in Geosciences",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7242583339",
+   "doi": "https://doi.org/10.70882/aw405w82",
+   "title": "SAR and Absorbed Power Density in a Layered Head Model from Copper, CNT and Graphene 5G Patch Antennas",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:ojs2.atbuscienceforum.com.ng:article/759",
+    "doi": "https://doi.org/10.70882/aw405w82",
+    "is_oa": true,
+    "landing_page_url": "https://atbuscienceforum.com.ng/index.php/jpas/article/view/759",
+    "pdf_url": "https://atbuscienceforum.com.ng/index.php/jpas/article/download/759/705",
+    "source": {
+     "id": "https://openalex.org/S4210210550",
+     "display_name": "Science Forum (Journal of Pure and Applied Sciences)",
+     "issn_l": "1119-4618",
+     "issn": [
+      "1119-4618"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I169864488",
+     "host_organization_name": "Abubakar Tafawa Balewa University",
+     "host_organization_lineage": [
+      "https://openalex.org/I169864488"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "1119-4618",
+    "raw_type": "info:eu-repo/semantics/article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4393074899",
+   "doi": "https://doi.org/10.1007/s00170-024-13372-7",
+   "title": "Artificial-intelligence-enabled dynamic demand response system for maximizing the use of renewable electricity in production processes",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.1007/s00170-024-13372-7",
+    "doi": "https://doi.org/10.1007/s00170-024-13372-7",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/s00170-024-13372-7",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00170-024-13372-7.pdf",
+    "source": {
+     "id": "https://openalex.org/S77056576",
+     "display_name": "The International Journal of Advanced Manufacturing Technology",
+     "issn_l": "0268-3768",
+     "issn": [
+      "0268-3768",
+      "1433-3015"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The International Journal of Advanced Manufacturing Technology",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4389047847",
+   "doi": "https://doi.org/10.1063/5.0170262",
+   "title": "Optical Kerr nonlinearity of dielectric nanohole array metasurfaces with different hole shapes near the anapole state",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "doi:10.2139/ssrn.4348829",
+    "doi": "https://doi.org/10.2139/ssrn.4348829",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.2139/ssrn.4348829",
+    "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4348829",
+    "source": {
+     "id": "https://openalex.org/S4210172589",
+     "display_name": "SSRN Electronic Journal",
+     "issn_l": "1556-5068",
+     "issn": [
+      "1556-5068"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1318003438",
+     "host_organization_name": "RELX Group (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/I1318003438"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4297943854",
+   "doi": "https://doi.org/10.5281/zenodo.7125366",
+   "title": "D5.3 Integrative energy dispatching optimisation",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "pmh:oai:zenodo.org:7125367",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://zenodo.org/record/7125367",
+    "pdf_url": "https://zenodo.org/records/7125367/files/D5.3_20210830_v1.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "info:eu-repo/semantics/report"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2608265599",
+   "doi": "https://doi.org/10.5755/j01.eie.23.2.17999",
+   "title": "Design and Modelling of an Enclosed Array of Square Spiral Antennas for Microwave Tomography",
+   "publication_year": 2017,
+   "best_oa_location": {
+    "id": "doi:10.5755/j01.eie.23.2.17999",
+    "doi": "https://doi.org/10.5755/j01.eie.23.2.17999",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5755/j01.eie.23.2.17999",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S30479993",
+     "display_name": "Elektronika ir Elektrotechnika",
+     "issn_l": "1392-1215",
+     "issn": [
+      "1392-1215",
+      "2029-5731"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "poland-40",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310317509",
+     "host_organization_name": "Kaunas University of Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310317509"
+     ],
+     "host_organization_lineage_names": [
+      "Kaunas University of Technology"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Elektronika ir Elektrotechnika",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4318473676",
+   "doi": "https://doi.org/10.3390/app13031636",
+   "title": "Evaluation of Materials and Structures with a Multistatic Ultra-Wideband Impulse Radar: A Concept Validation",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "doi:10.3390/app13031636",
+    "doi": "https://doi.org/10.3390/app13031636",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/app13031636",
+    "pdf_url": "https://www.mdpi.com/2076-3417/13/3/1636/pdf?version=1675825572",
+    "source": {
+     "id": "https://openalex.org/S4210205812",
+     "display_name": "Applied Sciences",
+     "issn_l": "2076-3417",
+     "issn": [
+      "2076-3417"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Applied Sciences",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4415155181",
+   "doi": "https://doi.org/10.48550/arxiv.2504.09118",
+   "title": "Optimizing FDTD Solvers for Electromagnetics: A Compiler-Guided Approach with High-Level Tensor Abstractions",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2504.09118",
+    "doi": "https://doi.org/10.48550/arxiv.2504.09118",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2504.09118",
+    "pdf_url": "https://arxiv.org/pdf/2504.09118",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4413751513",
+   "doi": "https://doi.org/10.1016/j.compind.2025.104354",
+   "title": "Semantic middleware for demand response systems: Enhancing data interoperability in green electricity management for manufacturing",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.compind.2025.104354",
+    "doi": "https://doi.org/10.1016/j.compind.2025.104354",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.compind.2025.104354",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0166361525001198/pdf",
+    "source": {
+     "id": "https://openalex.org/S60779006",
+     "display_name": "Computers in Industry",
+     "issn_l": "0166-3615",
+     "issn": [
+      "0166-3615",
+      "1872-6194"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computers in Industry",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4307537223",
+   "doi": "https://doi.org/10.48550/arxiv.2210.15482",
+   "title": "Study and Design of Reconfigurable Intelligent Surfaces",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2210.15482",
+    "doi": "https://doi.org/10.48550/arxiv.2210.15482",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2210.15482",
+    "pdf_url": "https://arxiv.org/pdf/2210.15482",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3127180589",
+   "doi": "https://doi.org/10.3390/electronics10040415",
+   "title": "Broadband RF Phased Array Design with MEEP: Comparisons to Array Theory in Two and Three Dimensions",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/electronics10040415",
+    "doi": "https://doi.org/10.3390/electronics10040415",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/electronics10040415",
+    "pdf_url": "https://www.mdpi.com/2079-9292/10/4/415/pdf?version=1613990419",
+    "source": {
+     "id": "https://openalex.org/S4210202905",
+     "display_name": "Electronics",
+     "issn_l": "2079-9292",
+     "issn": [
+      "2079-9292"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Electronics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4415035408",
+   "doi": "https://doi.org/10.48550/arxiv.2505.18188",
+   "title": "Improving Generative Inverse Design of Rectangular Patch Antennas with Test Time Optimization",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2505.18188",
+    "doi": "https://doi.org/10.48550/arxiv.2505.18188",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2505.18188",
+    "pdf_url": "https://arxiv.org/pdf/2505.18188",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4386525198",
+   "doi": "https://doi.org/10.3390/cli11090184",
+   "title": "Modeling Approaches for Residential Energy Consumption: A Literature Review",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "doi:10.3390/cli11090184",
+    "doi": "https://doi.org/10.3390/cli11090184",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/cli11090184",
+    "pdf_url": "https://www.mdpi.com/2225-1154/11/9/184/pdf?version=1694091405",
+    "source": {
+     "id": "https://openalex.org/S2736420981",
+     "display_name": "Climate",
+     "issn_l": "2225-1154",
+     "issn": [
+      "2225-1154"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Climate",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7233930777",
+   "doi": "https://doi.org/10.3390/electronics15225338",
+   "title": "TRISTAN and ISOLDE: European Pathways to High-Performance RISC-V Systems",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.3390/electronics15225338",
+    "doi": "https://doi.org/10.3390/electronics15225338",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/electronics15225338",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210202905",
+     "display_name": "Electronics",
+     "issn_l": "2079-9292",
+     "issn": [
+      "2079-9292"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Electronics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4412382099",
+   "doi": "https://doi.org/10.1017/dce.2025.14",
+   "title": "Open energy services: forecasting and optimization as a service for energy management applications at scale",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1017/dce.2025.14",
+    "doi": "https://doi.org/10.1017/dce.2025.14",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1017/dce.2025.14",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7A5636FA639225FB9AB3ADF6B521EC3E/S2632673625000140a.pdf/div-class-title-open-energy-services-forecasting-and-optimization-as-a-service-for-energy-management-applications-at-scale-div.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210183075",
+     "display_name": "Data-Centric Engineering",
+     "issn_l": "2632-6736",
+     "issn": [
+      "2632-6736"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "oarl",
+      "poland-20",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310311721",
+     "host_organization_name": "Cambridge University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311721",
+      "https://openalex.org/P4310311702"
+     ],
+     "host_organization_lineage_names": [
+      "Cambridge University Press",
+      "University of Cambridge"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Data-Centric Engineering",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2296730406",
+   "doi": "https://doi.org/10.1145/2830018.2830025",
+   "title": "SDSLc: a multi-target domain-specific compiler for stencil computations",
+   "publication_year": 2015,
+   "best_oa_location": {
+    "id": "doi:10.1145/2830018.2830025",
+    "doi": "https://doi.org/10.1145/2830018.2830025",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/2830018.2830025",
+    "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=2830025&type=pdf",
+    "source": {
+     "id": "https://openalex.org/S7407120748",
+     "display_name": "International Workshop on Domain-Specific Languages and High-Level Frameworks for High Performance Computing (WOLFHPC)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 5th International Workshop on Domain-Specific Languages and High-Level Frameworks for High Performance Computing",
+    "raw_type": "proceedings-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4310526123",
+   "doi": "https://doi.org/10.1017/s175907872200126x",
+   "title": "Terahertz non-destructive testing of power generator bars with a dielectric waveguide antenna",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.1017/s175907872200126x",
+    "doi": "https://doi.org/10.1017/s175907872200126x",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1017/s175907872200126x",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/476EC7FBBBB91E4D295EADB873A43318/S175907872200126Xa.pdf/div-class-title-terahertz-non-destructive-testing-of-power-generator-bars-with-a-dielectric-waveguide-antenna-div.pdf",
+    "source": {
+     "id": "https://openalex.org/S153794155",
+     "display_name": "International Journal of Microwave and Wireless Technologies",
+     "issn_l": "1759-0787",
+     "issn": [
+      "1759-0787",
+      "1759-0795"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310311721",
+     "host_organization_name": "Cambridge University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311721",
+      "https://openalex.org/P4310311702"
+     ],
+     "host_organization_lineage_names": [
+      "Cambridge University Press",
+      "University of Cambridge"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Microwave and Wireless Technologies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7203606089",
+   "doi": "https://doi.org/10.1155/ijap/2733569",
+   "title": "CST vs HFSS: A Comparative Analysis for Antenna and Microwave Engineering",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.1155/ijap/2733569",
+    "doi": "https://doi.org/10.1155/ijap/2733569",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1155/ijap/2733569",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/ijap/2733569",
+    "source": {
+     "id": "https://openalex.org/S153101029",
+     "display_name": "International Journal of Antennas and Propagation",
+     "issn_l": "1687-5869",
+     "issn": [
+      "1687-5869",
+      "1687-5877"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319869",
+     "host_organization_name": "Hindawi Publishing Corporation",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319869",
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Hindawi Publishing Corporation",
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Antennas and Propagation",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2024730117",
+   "doi": "https://doi.org/10.2165/00003495-200565080-00005",
+   "title": "Bacterial Meningitis in Children: Critical Review of Current Concepts",
+   "publication_year": 2005,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4414752475",
+   "doi": "https://doi.org/10.55730/1300-0632.4145",
+   "title": "Electromagnetic simulations of antennas on GPUs for machine learning applications",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.55730/1300-0632.4145",
+    "doi": "https://doi.org/10.55730/1300-0632.4145",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.55730/1300-0632.4145",
+    "pdf_url": "https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=4145&context=elektrik",
+    "source": {
+     "id": "https://openalex.org/S32837994",
+     "display_name": "TURKISH JOURNAL OF ELECTRICAL ENGINEERING & COMPUTER SCIENCES",
+     "issn_l": "1300-0632",
+     "issn": [
+      "1300-0632",
+      "1303-6203"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "ddh",
+      "doaj",
+      "dongbi-c",
+      "poland-40",
+      "russia-white-list-3",
+      "tr-dizin"
+     ],
+     "host_organization": "https://openalex.org/P4310318422",
+     "host_organization_name": "Scientific and Technological Research Council of Turkey (TUBITAK)",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310318422"
+     ],
+     "host_organization_lineage_names": [
+      "Scientific and Technological Research Council of Turkey (TUBITAK)"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Turkish Journal of Electrical Engineering and Computer Sciences",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4313467545",
+   "doi": "https://doi.org/10.48175/ijarsct-7749",
+   "title": "Analytical Study of a Rectangular Microstrip Patch Antenna",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.48175/ijarsct-7749",
+    "doi": "https://doi.org/10.48175/ijarsct-7749",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.48175/ijarsct-7749",
+    "pdf_url": "https://doi.org/10.48175/ijarsct-7749",
+    "source": {
+     "id": "https://openalex.org/S4210201094",
+     "display_name": "International Journal of Advanced Research in Science Communication and Technology",
+     "issn_l": "2581-9429",
+     "issn": [
+      "2581-9429"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core"
+     ],
+     "host_organization": "https://openalex.org/P4376906117",
+     "host_organization_name": "Shivkrupa Publication's",
+     "host_organization_lineage": [
+      "https://openalex.org/P4376906117"
+     ],
+     "host_organization_lineage_names": [
+      "Shivkrupa Publication's"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Advanced Research in Science, Communication and Technology",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2775169738",
+   "doi": "https://doi.org/10.48550/arxiv.1712.01630",
+   "title": "Subrelativistic electron source for Dielectric Laser Acceleration, elements of design",
+   "publication_year": 2017,
+   "best_oa_location": {
+    "id": "pmh:oai:HAL:hal-03919816v1",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hal.science/hal-03919816",
+    "pdf_url": "https://arxiv.org/pdf/1712.01630",
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405252976",
+     "host_organization_name": "Centre pour la Communication Scientifique Directe",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405252976"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "2023",
+    "raw_type": "info:eu-repo/semantics/preprint"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4416422374",
+   "doi": "https://doi.org/10.48550/arxiv.2503.22214",
+   "title": "Interpretable Deep Learning Paradigm for Airborne Transient Electromagnetic Inversion",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2503.22214",
+    "doi": "https://doi.org/10.48550/arxiv.2503.22214",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2503.22214",
+    "pdf_url": "https://arxiv.org/pdf/2503.22214",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7252563562",
+   "doi": "https://doi.org/10.3390/engproc2026168074",
+   "title": "Machine Learning Techniques for Antenna Design and Optimization in 5G, 6G, and IoT Systems: A Review",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.3390/engproc2026168074",
+    "doi": "https://doi.org/10.3390/engproc2026168074",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/engproc2026168074",
+    "pdf_url": "https://www.mdpi.com/2673-4591/168/1/74/pdf",
+    "source": null,
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ICATH 2026",
+    "raw_type": "proceedings-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7216308463",
+   "doi": "https://doi.org/10.20998/2522-9052.2026.4.07",
+   "title": "INTELLIGENT MONITORING AND DIAGNOSTIC SYSTEM FOR IMPROVING THE RELIABILITY OF POWER GENERATION, STORAGE AND DISTRIBUTION SYSTEMS IN SOLAR PLANTS",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.20998/2522-9052.2026.4.07",
+    "doi": "https://doi.org/10.20998/2522-9052.2026.4.07",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.20998/2522-9052.2026.4.07",
+    "pdf_url": "https://ais.khpi.edu.ua/article/download/372718/356282",
+    "source": {
+     "id": "https://openalex.org/S4210239596",
+     "display_name": "Advanced Information Systems",
+     "issn_l": "2522-9052",
+     "issn": [
+      "2522-9052"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "doaj"
+     ],
+     "host_organization": "https://openalex.org/P4310322073",
+     "host_organization_name": "National Technical University \"Kharkiv Polytechnic Institute\"",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310322073"
+     ],
+     "host_organization_lineage_names": [
+      "National Technical University \"Kharkiv Polytechnic Institute\""
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc",
+    "license_id": "https://openalex.org/licenses/cc-by-nc",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Advanced Information Systems",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4393342541",
+   "doi": "https://doi.org/10.1002/adpr.202300343",
+   "title": "Silicon Photonic Filters: A Pathway from Basics to Applications",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.1002/adpr.202300343",
+    "doi": "https://doi.org/10.1002/adpr.202300343",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/adpr.202300343",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210188503",
+     "display_name": "Advanced Photonics Research",
+     "issn_l": "2699-9293",
+     "issn": [
+      "2699-9293"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-1",
+      "poland-20"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Advanced Photonics Research",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4416392410",
+   "doi": "https://doi.org/10.3390/metrology5040069",
+   "title": "A Highly Efficient, Low-Cost Microwave Resonator for Exciting a Diamond Sample from a Miniaturized Quantum Magnetometer",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.3390/metrology5040069",
+    "doi": "https://doi.org/10.3390/metrology5040069",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/metrology5040069",
+    "pdf_url": "https://www.mdpi.com/2673-8244/5/4/69/pdf?version=1763357408",
+    "source": {
+     "id": "https://openalex.org/S4210204100",
+     "display_name": "Metrology",
+     "issn_l": "2673-8244",
+     "issn": [
+      "2673-8244"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "jufo-1"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Metrology",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7171364511",
+   "doi": "https://doi.org/10.48550/arxiv.2607.22407",
+   "title": "Electromagnetic Simulations",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2607.22407",
+    "doi": "https://doi.org/10.48550/arxiv.2607.22407",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2607.22407",
+    "pdf_url": "https://arxiv.org/pdf/2607.22407",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7147536945",
+   "doi": "https://doi.org/10.70675/ad6bd080z2a9az4f97za38bz9e26df403cc0",
+   "title": "Runtime multicore scheduling techniques for dispatching parameterized signal and vision dataflow applications on heterogeneous MPSoCs",
+   "publication_year": 2015,
+   "best_oa_location": {
+    "id": "doi:10.70675/ad6bd080z2a9az4f97za38bz9e26df403cc0",
+    "doi": "https://doi.org/10.70675/ad6bd080z2a9az4f97za38bz9e26df403cc0",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.70675/ad6bd080z2a9az4f97za38bz9e26df403cc0",
+    "pdf_url": "https://theses.hal.science/tel-01301642/document",
+    "source": {
+     "id": "https://openalex.org/S4406923047",
+     "display_name": "theses.fr (ABES)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Rennes, INSA",
+    "raw_type": "dissertation"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7201869654",
+   "doi": "https://doi.org/10.3390/en19163718",
+   "title": "Systematic Review of Software and Algorithms for the Implementation of Renewable Energy Communities (RECs)",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.3390/en19163718",
+    "doi": "https://doi.org/10.3390/en19163718",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en19163718",
+    "pdf_url": "https://www.mdpi.com/1996-1073/19/16/3718/pdf?version=1786105997",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4392729249",
+   "doi": "https://doi.org/10.1055/a-2262-8050",
+   "title": "Utilization of Polydioxanone Plate for Endoscopic Anterior Skull Base Repair: Operative Technique and Long-Term Cohort Outcomes",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "pmh:oai:pubmedcentral.nih.gov:11913538",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913538/",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913538/pdf/10-1055-a-2262-8050.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "J Neurol Surg B Skull Base",
+    "raw_type": "Text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4387114306",
+   "doi": "https://doi.org/10.1128/msphere.00162-23",
+   "title": "Vaborbactam increases meropenem susceptibility in Pseudomonas aeruginosa clinical isolates displaying MexXY and AmpC upregulation",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "doi:10.1128/msphere.00162-23",
+    "doi": "https://doi.org/10.1128/msphere.00162-23",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1128/msphere.00162-23",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210207018",
+     "display_name": "mSphere",
+     "issn_l": "2379-5042",
+     "issn": [
+      "2379-5042"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320263",
+     "host_organization_name": "American Society for Microbiology",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320263"
+     ],
+     "host_organization_lineage_names": [
+      "American Society for Microbiology"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "mSphere",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7127637668",
+   "doi": "https://doi.org/10.48550/arxiv.2602.03437",
+   "title": "Accelerated Electromagnetic Simulation of MRI RF Interactions with Graphene Microtransistor-Based Neural Probes for Electrophysiology-fMRI Integration",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2602.03437",
+    "doi": "https://doi.org/10.48550/arxiv.2602.03437",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2602.03437",
+    "pdf_url": "https://arxiv.org/pdf/2602.03437",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4389362949",
+   "doi": "https://doi.org/10.1038/s41467-023-43516-4",
+   "title": "National genomic surveillance integrating standardized quantitative susceptibility testing clarifies antimicrobial resistance in Enterobacterales",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "doi:10.1038/s41467-023-43516-4",
+    "doi": "https://doi.org/10.1038/s41467-023-43516-4",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1038/s41467-023-43516-4",
+    "pdf_url": "https://www.nature.com/articles/s41467-023-43516-4.pdf",
+    "source": {
+     "id": "https://openalex.org/S64187185",
+     "display_name": "Nature Communications",
+     "issn_l": "2041-1723",
+     "issn": [
+      "2041-1723"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-a",
+      "doyens",
+      "jufo-3",
+      "ki-jl-3",
+      "medline",
+      "norway-2",
+      "oarl",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310319908",
+     "host_organization_name": "Nature Portfolio",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319908",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Nature Portfolio",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nature Communications",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4293579400",
+   "doi": "https://doi.org/10.1002/ces2.10157",
+   "title": "Probing multimode applicator of microwave heating system for E‐field distribution using a silicon carbide sensor and a shielded thermocouple",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.1002/ces2.10157",
+    "doi": "https://doi.org/10.1002/ces2.10157",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/ces2.10157",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ces2.10157",
+    "source": {
+     "id": "https://openalex.org/S4210181343",
+     "display_name": "International Journal of Ceramic Engineering & Science",
+     "issn_l": "2578-3270",
+     "issn": [
+      "2578-3270"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-1",
+      "poland-20"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Ceramic Engineering &amp; Science",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7225573893",
+   "doi": "https://doi.org/10.3390/electronics15245843",
+   "title": "Broadband RF Design with MEEP: A Set of 3D-Printed Open-Source RF Horns in the Multi-GHz Bandwidth",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.3390/electronics15245843",
+    "doi": "https://doi.org/10.3390/electronics15245843",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/electronics15245843",
+    "pdf_url": "https://www.mdpi.com/2079-9292/15/24/5843/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210202905",
+     "display_name": "Electronics",
+     "issn_l": "2079-9292",
+     "issn": [
+      "2079-9292"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Electronics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7214926734",
+   "doi": "https://doi.org/10.35784/iapgos.9029",
+   "title": "A modular monolith architecture for high-availability electric vehicle charging station management software",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.35784/iapgos.9029",
+    "doi": "https://doi.org/10.35784/iapgos.9029",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.35784/iapgos.9029",
+    "pdf_url": "https://ph.pollub.pl/index.php/iapgos/article/download/9029/5623",
+    "source": {
+     "id": "https://openalex.org/S4210231673",
+     "display_name": "Informatyka Automatyka Pomiary w Gospodarce i Ochronie Środowiska",
+     "issn_l": "2083-0157",
+     "issn": [
+      "2083-0157",
+      "2391-6761"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "ddh",
+      "doaj",
+      "poland-20",
+      "russia-white-list-4"
+     ],
+     "host_organization": "https://openalex.org/P4310317259",
+     "host_organization_name": "Lublin University of Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310317259"
+     ],
+     "host_organization_lineage_names": [
+      "Lublin University of Technology"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Informatyka, Automatyka, Pomiary w Gospodarce i Ochronie Środowiska",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4406047621",
+   "doi": "https://doi.org/10.1109/mcsoc64144.2024.00032",
+   "title": "A Toolchain for Deterministic Parallelism on an Embedded Bare-metal Platform",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "pmh:oai:HAL:lirmm-04885137v1",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-04885137",
+    "pdf_url": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-04885137v1/document",
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405252976",
+     "host_organization_name": "Centre pour la Communication Scientifique Directe",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405252976"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "MCSoC 2024 - IEEE 17th International Symposium on Embedded Multicore/Many-core Systems-on-Chip, Dec 2024, Kuala Lumpur, Malaysia. pp.129-136, &#x27E8;10.1109/MCSoC64144.2024.00032&#x27E9;",
+    "raw_type": "info:eu-repo/semantics/conferenceObject"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4414768547",
+   "doi": "https://doi.org/10.3390/en18195243",
+   "title": "Advancing Renewable-Dominant Power Systems Through Internet of Things and Artificial Intelligence: A Comprehensive Review",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.3390/en18195243",
+    "doi": "https://doi.org/10.3390/en18195243",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en18195243",
+    "pdf_url": "https://www.mdpi.com/1996-1073/18/19/5243/pdf?version=1759404584",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4399911983",
+   "doi": "https://doi.org/10.48550/arxiv.2406.12904",
+   "title": "Meent: Differentiable Electromagnetic Simulator for Machine Learning",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2406.12904",
+    "doi": "https://doi.org/10.48550/arxiv.2406.12904",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2406.12904",
+    "pdf_url": "https://arxiv.org/pdf/2406.12904",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4312080223",
+   "doi": "https://doi.org/10.1186/s42162-022-00246-z",
+   "title": "An adapter-based architecture for evaluating candidate solutions in energy system scheduling",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.1186/s42162-022-00246-z",
+    "doi": "https://doi.org/10.1186/s42162-022-00246-z",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1186/s42162-022-00246-z",
+    "pdf_url": "https://energyinformatics.springeropen.com/counter/pdf/10.1186/s42162-022-00246-z",
+    "source": {
+     "id": "https://openalex.org/S3035173479",
+     "display_name": "Energy Informatics",
+     "issn_l": "2520-8942",
+     "issn": [
+      "2520-8942"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energy Informatics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7153603623",
+   "doi": "https://doi.org/10.1038/s41467-026-80349-3",
+   "title": "Systemic 5-fluorouracil drives competitive release of multidrug‑resistant virulent Enterococcus faecalis lineages in the gut",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.1038/s41467-026-80349-3",
+    "doi": "https://doi.org/10.1038/s41467-026-80349-3",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1038/s41467-026-80349-3",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-80349-3_reference.pdf",
+    "source": {
+     "id": "https://openalex.org/S64187185",
+     "display_name": "Nature Communications",
+     "issn_l": "2041-1723",
+     "issn": [
+      "2041-1723"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-a",
+      "doyens",
+      "jufo-3",
+      "ki-jl-3",
+      "medline",
+      "norway-2",
+      "oarl",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310319908",
+     "host_organization_name": "Nature Portfolio",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319908",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Nature Portfolio",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nature Communications",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W1978033746",
+   "doi": "https://doi.org/10.1515/bmt-2013-0097",
+   "title": "Resonant marker design and fabrication techniques for device visualization during interventional magnetic resonance imaging",
+   "publication_year": 2014,
+   "best_oa_location": {
+    "id": "doi:10.1515/bmt-2013-0097",
+    "doi": "https://doi.org/10.1515/bmt-2013-0097",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1515/bmt-2013-0097",
+    "pdf_url": "https://www.degruyter.com/document/doi/10.1515/bmt-2013-0097/pdf",
+    "source": {
+     "id": "https://openalex.org/S186193465",
+     "display_name": "Biomedizinische Technik/Biomedical Engineering",
+     "issn_l": "0013-5585",
+     "issn": [
+      "0013-5585",
+      "1862-278X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310313990",
+     "host_organization_name": "De Gruyter",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310313990"
+     ],
+     "host_organization_lineage_names": [
+      "De Gruyter"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Biomedical Engineering / Biomedizinische Technik",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2377593130",
+   "doi": "https://doi.org/10.14279/depositonce-5125",
+   "title": "Cylindrical and nonconformal material interfaces in the finite integration technique",
+   "publication_year": 2016,
+   "best_oa_location": {
+    "id": "pmh:oai:depositonce.tu-berlin.de:11303/5454",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://depositonce.tu-berlin.de/handle/11303/5454",
+    "pdf_url": "https://depositonce.tu-berlin.de/bitstreams/a6ed41af-71f8-4783-9f7e-0c4f50a80a99/download",
+    "source": {
+     "id": "https://openalex.org/S4406922277",
+     "display_name": "DepositOnce",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Doctoral Thesis"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4401659828",
+   "doi": "https://doi.org/10.1093/femsmc/xtae024",
+   "title": "Escherichia coli in urban marine sediments: interpreting virulence, biofilm formation, halotolerance, and antibiotic resistance to infer contamination or naturalization",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.1093/femsmc/xtae024",
+    "doi": "https://doi.org/10.1093/femsmc/xtae024",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1093/femsmc/xtae024",
+    "pdf_url": "https://academic.oup.com/femsmicrobes/advance-article-pdf/doi/10.1093/femsmc/xtae024/58821607/xtae024.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210200803",
+     "display_name": "FEMS Microbes",
+     "issn_l": "2633-6685",
+     "issn": [
+      "2633-6685"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "oarl"
+     ],
+     "host_organization": "https://openalex.org/P4310311648",
+     "host_organization_name": "Oxford University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311648",
+      "https://openalex.org/P4310311647"
+     ],
+     "host_organization_lineage_names": [
+      "Oxford University Press",
+      "University of Oxford"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc",
+    "license_id": "https://openalex.org/licenses/cc-by-nc",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "FEMS Microbes",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4379376211",
+   "doi": "https://doi.org/10.1128/spectrum.00858-23",
+   "title": "Biapenem, a Carbapenem Antibiotic, Elicits Mycobacteria Specific Immune Responses and Reduces the Recurrence of Tuberculosis",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "doi:10.1128/spectrum.00858-23",
+    "doi": "https://doi.org/10.1128/spectrum.00858-23",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1128/spectrum.00858-23",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764766708",
+     "display_name": "Microbiology Spectrum",
+     "issn_l": "2165-0497",
+     "issn": [
+      "2165-0497"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "doyens",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320263",
+     "host_organization_name": "American Society for Microbiology",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320263"
+     ],
+     "host_organization_lineage_names": [
+      "American Society for Microbiology"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Microbiology Spectrum",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4415096651",
+   "doi": "https://doi.org/10.1002/ente.202501297",
+   "title": "Enhancing Energy Efficiency in the Wood Furniture Sector Through Industry 4.0: Real‐Time Implementation and Case Study",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1002/ente.202501297",
+    "doi": "https://doi.org/10.1002/ente.202501297",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/ente.202501297",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.202501297",
+    "source": {
+     "id": "https://openalex.org/S2765059294",
+     "display_name": "Energy Technology",
+     "issn_l": "2194-4288",
+     "issn": [
+      "2194-4288",
+      "2194-4296"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energy Technology",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4417190661",
+   "doi": "https://doi.org/10.1038/s41467-025-66413-4",
+   "title": "Differential gut transmission of IncP plasmid clades involving hypervirulent Klebsiella pneumoniae reveals plasmid-specific ecological adaptation",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1038/s41467-025-66413-4",
+    "doi": "https://doi.org/10.1038/s41467-025-66413-4",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1038/s41467-025-66413-4",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S64187185",
+     "display_name": "Nature Communications",
+     "issn_l": "2041-1723",
+     "issn": [
+      "2041-1723"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-a",
+      "doyens",
+      "jufo-3",
+      "ki-jl-3",
+      "medline",
+      "norway-2",
+      "oarl",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310319908",
+     "host_organization_name": "Nature Portfolio",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319908",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Nature Portfolio",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nature Communications",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4416191181",
+   "doi": "https://doi.org/10.1002/bit.70098",
+   "title": "Characterizing Spatiotemporal Expansion of Pseudomonas aeruginosa Communities in Polymer and Mucin Gel Environments",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1002/bit.70098",
+    "doi": "https://doi.org/10.1002/bit.70098",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/bit.70098",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bit.70098",
+    "source": {
+     "id": "https://openalex.org/S151564723",
+     "display_name": "Biotechnology and Bioengineering",
+     "issn_l": "0006-3592",
+     "issn": [
+      "0006-3592",
+      "1097-0290"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc",
+    "license_id": "https://openalex.org/licenses/cc-by-nc",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Biotechnology and Bioengineering",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4281572093",
+   "doi": "https://doi.org/10.1016/j.lansea.2022.05.002",
+   "title": "Optimizing antibiotic use in Indonesia: A systematic review and evidence synthesis to inform opportunities for intervention",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.lansea.2022.05.002",
+    "doi": "https://doi.org/10.1016/j.lansea.2022.05.002",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.lansea.2022.05.002",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2772368222000130/pdf",
+    "source": {
+     "id": "https://openalex.org/S4393919553",
+     "display_name": "The Lancet Regional Health - Southeast Asia",
+     "issn_l": "2772-3682",
+     "issn": [
+      "2772-3682"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-d",
+      "norway-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The Lancet Regional Health - Southeast Asia",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4394723952",
+   "doi": "https://doi.org/10.2172/2335495",
+   "title": "High-Power Electric Vehicle Charging Hub Integration Platform (eCHIP): Design Guidelines and Specifications for DC Distribution-Based Charging Hub",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.2172/2335495",
+    "doi": "https://doi.org/10.2172/2335495",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.2172/2335495",
+    "pdf_url": "https://www.osti.gov/servlets/purl/2335495",
+    "source": {
+     "id": "https://openalex.org/S4306402487",
+     "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I139351228",
+     "host_organization_name": "Office of Scientific and Technical Information",
+     "host_organization_lineage": [
+      "https://openalex.org/I139351228"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Renewable Energy Laboratory (NREL), Golden, CO (United States)",
+    "raw_type": "report"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2254893911",
+   "doi": "https://doi.org/10.22459/wtv.10.2011",
+   "title": "Working Together in Vanuatu : Research Histories, Collaborations, Projects and Reflections",
+   "publication_year": 2011,
+   "best_oa_location": {
+    "id": "doi:10.22459/wtv.10.2011",
+    "doi": "https://doi.org/10.22459/wtv.10.2011",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.22459/wtv.10.2011",
+    "pdf_url": "https://press-files.anu.edu.au/downloads/press/p146521/pdf/book.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306462841",
+     "display_name": "ANU Press eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310310988",
+     "host_organization_name": "ANU Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310988"
+     ],
+     "host_organization_lineage_names": [
+      "ANU Press"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "edited-book"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7225724341",
+   "doi": "https://doi.org/10.48550/arxiv.2611.11469",
+   "title": "RealEmbedBench: Benchmarking LLMs on Real-World Application-Layer Embedded Software Tasks",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2611.11469",
+    "doi": "https://doi.org/10.48550/arxiv.2611.11469",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2611.11469",
+    "pdf_url": "https://arxiv.org/pdf/2611.11469",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2561123872",
+   "doi": "https://doi.org/10.25560/31384",
+   "title": "Investigating spatio-temporal dynamics of non-linear dispersive nano-plasmonics with advanced time-domain simulation methods",
+   "publication_year": 2015,
+   "best_oa_location": {
+    "id": "doi:10.25560/31384",
+    "doi": "https://doi.org/10.25560/31384",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.25560/31384",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407050757",
+     "display_name": "Imperial College Research Computing Service Data Repository",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I47508984",
+     "host_organization_name": "Imperial College London",
+     "host_organization_lineage": [
+      "https://openalex.org/I47508984"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article-journal"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7116677891",
+   "doi": "https://doi.org/10.11648/j.sjee.20251304.11",
+   "title": "Optimisation of Building Energy Management in the Tropics Using Artificial Intelligence Algorithms: Scientific Review",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.11648/j.sjee.20251304.11",
+    "doi": "https://doi.org/10.11648/j.sjee.20251304.11",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.11648/j.sjee.20251304.11",
+    "pdf_url": "https://article.sciencepg.com/pdf/j.sjee.20251304.11",
+    "source": {
+     "id": "https://openalex.org/S4210170960",
+     "display_name": "Science Journal of Energy Engineering",
+     "issn_l": "2376-810X",
+     "issn": [
+      "2376-810X",
+      "2376-8126"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319272",
+     "host_organization_name": "Science Publishing Group",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319272"
+     ],
+     "host_organization_lineage_names": [
+      "Science Publishing Group"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Science Journal of Energy Engineering",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2950698358",
+   "doi": "https://doi.org/10.1021/acs.est.9b01453",
+   "title": "Next-Generation Multifunctional Carbon–Metal Nanohybrids for Energy and Environmental Applications",
+   "publication_year": 2019,
+   "best_oa_location": {
+    "id": "pmh:oai:alma.31UKB_LEU:9940741452102711",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/135775",
+    "pdf_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/135775/1?col=81522199420002711",
+    "source": {
+     "id": "https://openalex.org/S4306400850",
+     "display_name": "Leiden Repository (Leiden University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I121797337",
+     "host_organization_name": "Leiden University",
+     "host_organization_lineage": [
+      "https://openalex.org/I121797337"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": "Environmental Science & Technology, Vol. 53, no. 13, p. 7265-7287",
+    "raw_type": "http://purl.org/coar/resource_type/c_6501"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7129083838",
+   "doi": "https://doi.org/10.48550/arxiv.2602.13154",
+   "title": "Anarchist Automation: A Pacifist Sociotechnical Framework for Freedom, Decentralization, and Universal Care",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2602.13154",
+    "doi": "https://doi.org/10.48550/arxiv.2602.13154",
+    "is_oa": true,
+    "landing_page_url": "https://arxiv.org/abs/2602.13154",
+    "pdf_url": "https://arxiv.org/pdf/2602.13154",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2973729712",
+   "doi": "https://doi.org/10.13097/archive-ouverte/unige:122990",
+   "title": "Imipenem Heteroresistance in Nontypeable Haemophilus influenzae",
+   "publication_year": 2019,
+   "best_oa_location": {
+    "id": "pmh:oai:unige.ch:unige:122990",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://archive-ouverte.unige.ch/unige:122990",
+    "pdf_url": "https://access.archive-ouverte.unige.ch/access/metadata/d14095dc-618c-46cb-803d-b270c6707447/download",
+    "source": {
+     "id": "https://openalex.org/S4306402259",
+     "display_name": "Archive ouverte UNIGE (University of Geneva)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I114457229",
+     "host_organization_name": "University of Geneva",
+     "host_organization_lineage": [
+      "https://openalex.org/I114457229"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "info:eu-repo/semantics/doctoralThesis"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7213861057",
+   "doi": "https://doi.org/10.37099/mtu.dc.etdr/2139",
+   "title": "OPEN SOURCE TOOLS FOR ECOLOGICAL RESEARCH",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.37099/mtu.dc.etdr/2139",
+    "doi": "https://doi.org/10.37099/mtu.dc.etdr/2139",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.37099/mtu.dc.etdr/2139",
+    "pdf_url": "https://digitalcommons.mtu.edu/cgi/viewcontent.cgi?article=3296&context=etdr",
+    "source": {
+     "id": "https://openalex.org/S4377196391",
+     "display_name": "Digital Commons - Michigan Tech (Michigan Technological University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I11957088",
+     "host_organization_name": "Michigan Technological University",
+     "host_organization_lineage": [
+      "https://openalex.org/I11957088"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Michigan Technological University",
+    "raw_type": "dissertation"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7158205704",
+   "doi": "https://doi.org/10.5281/zenodo.19592936",
+   "title": "D.3.1: DEDALUS technological enablers for multi-value and energy carrieragnostic residential Demand Response (1st technology release)",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.5281/zenodo.19592936",
+    "doi": "https://doi.org/10.5281/zenodo.19592936",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.19592936",
+    "pdf_url": "https://zenodo.org/records/19592938/files/DEDALUS%20-%20D3.1.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article-journal"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3167333391",
+   "doi": "https://doi.org/10.1016/j.ejphar.2021.174248",
+   "title": "Interferon therapy in patients with SARS, MERS, and COVID-19: A systematic review and meta-analysis of clinical studies",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "pmh:oai:pubmedcentral.nih.gov:8195694",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8195694/",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8195694/pdf/",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Eur J Pharmacol",
+    "raw_type": "Text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3131663526",
+   "doi": "https://doi.org/10.3390/books978-3-03928-173-2",
+   "title": "Recent Trends in Phosphate Mining and Beneficiation and Related Waste Management",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.3390/books978-3-03928-173-2",
+    "doi": "https://doi.org/10.3390/books978-3-03928-173-2",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/books978-3-03928-173-2",
+    "pdf_url": "https://doi.org/10.3390/books978-3-03928-173-2",
+    "source": {
+     "id": "https://openalex.org/S4306463611",
+     "display_name": "MDPI eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "ebook platform"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "edited-book"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7204932740",
+   "doi": "https://doi.org/10.25924/opus-7427",
+   "title": "Enterprise Knowledge Graphs als Integrationsansatz für semantische Interoperabilität in Smart Factories",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.25924/opus-7427",
+    "doi": "https://doi.org/10.25924/opus-7427",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.25924/opus-7427",
+    "pdf_url": "https://opus.fhv.at/files/7427/Masterarbeit_Mario_SCHNEIDER.pdf",
+    "source": {
+     "id": "https://openalex.org/S7407051343",
+     "display_name": "FH Vorarlberg Opus",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article-journal"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4244009388",
+   "doi": "https://doi.org/10.5772/56704",
+   "title": "Infection Control",
+   "publication_year": 2013,
+   "best_oa_location": {
+    "id": "doi:10.5772/56704",
+    "doi": "https://doi.org/10.5772/56704",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5772/56704",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463447",
+     "display_name": "InTech eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310322558",
+     "host_organization_name": "IntechOpen",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310322558"
+     ],
+     "host_organization_lineage_names": [
+      "IntechOpen"
+     ],
+     "type": "ebook platform"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "edited-book"
+   }
+  }
+ ]
+}

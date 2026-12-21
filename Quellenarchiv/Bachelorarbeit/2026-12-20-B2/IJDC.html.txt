@@ -1,0 +1,64 @@
+A Framework for the Preservation of a Docker Container
+| International Journal of Digital Curation
+Skip to main content
+Skip to main navigation menu
+Skip to site footer
+Open Menu
+International Journal of Digital Curation
+Home
+About
+About
+Journal Policies
+Editorial Masthead
+Contact
+Publication Ethics
+Issues
+Current
+Archives
+Submissions
+Author Guidelines
+Peer Review Process
+Announcements
+Search
+Register
+Login
+Home
+/
+Archives
+/
+Vol. 12 No. 2 (2017)
+/
+General Articles
+A Framework for the Preservation of a Docker Container
+Authors
+Iain Emsley
+University of Oxford, Oxford e-Research Centre
+http://orcid.org/0000-0002-5805-1367 (unauthenticated)
+David De Roure
+University of Oxford, Oxford eResearch Centre
+https://orcid.org/0000-0001-9074-3016 (unauthenticated)
+DOI:
+https://doi.org/10.2218/ijdc.v12i2.509
+Abstract
+Reliably building and maintaining systems across environments is a continuing problem. A project or experiment may run for years. Software and hardware may change as can the operating system. Containerisation is a technology that is used in a variety of companies, such as Google, Amazon and IBM, and scientific projects to rapidly deploy a set of services repeatably. Using Dockerfiles to ensure that a container is built repeatably, to allow conformance and easy updating when changes take place are becoming common within projects. Its seen as part of sustainable software development. Containerisation technology occupies a dual space: it is both a repository of software and software itself. In considering Docker in this fashion, we should verify that the Dockerfile can be reproduced. Using a subset of the Dockerfile specification, a domain specific language is created to ensure that Docker files can be reused at a later stage to recreate the original environment. We provide a simple framework to address the question of the preservation of containers and its environment. We present experiments on an existing Dockerfile and conclude with a discussion of future work. Taking our work, a pipeline was implemented to check that a defined Dockerfile conforms to our desired model, extracts the Docker and operating system details. This will help the reproducibility of results by creating the machine environment and package versions. It also helps development and testing through ensuring that the system is repeatably built and that any changes in the software environment can be equally shared in the Dockerfile. This work supports not only the citation process it also the open scientific one by providing environmental details of the work. As a part of the pipeline to create the container, we capture the processes used and put them into the W3C PROV ontology. This provides the potential for providing it with a persistent identifier and traceability of the processes used to preserve the metadata. Our future work will look at the question of linking this output to a workflow ontology to preserve the complete workflow with the commands and parameters to be given to the containers. We see this provenance within the build process useful to provide a complete overview of the workflow.
+Downloads
+Download data is not yet available.
+Downloads
+PDF
+Published
+2018-04-02
+Issue
+Vol. 12 No. 2 (2017)
+Section
+General Articles
+License
+Copyright for papers and articles published in this journal is retained by the authors, with first publication rights granted to the University of Edinburgh. It is a condition of publication that authors license their paper or article under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
+Latest publications
+Information
+For Readers
+For Authors
+For Librarians
+International Journal of Digital Curation | ISSN 1746-8256 (Online)
+IJDC is an Open Access journal. All material is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence, unless otherwise stated.
+Published by The University of Edinburgh through Edinburgh Diamond .
+Contact | Privacy Policy | Cookies | Website Accessibility Statement

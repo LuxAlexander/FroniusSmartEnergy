@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		A Framework for the Preservation of a Docker Container
+							| International Journal of Digital Curation
+			</title>
+
+	
+<link rel="icon" href="https://ijdc.net/public/journals/1/favicon_en.png" />
+<meta name="csrf-token" content="xrRlIIwB19JboZJMlWqMJIPV2oy65ELJ3IgrBhOQ" />
+<meta name="generator" content="Open Journal Systems 3.5.0.7" />
+<meta name="keywords" content="IJDC, International Journal of Digital Curation, curation, preservation, digital curation, digital preservation, DCC" />
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+<meta name="DC.Creator.PersonalName" content="Iain Emsley"/>
+<meta name="DC.Creator.PersonalName" content="David De Roure"/>
+<meta name="DC.Date.created" scheme="ISO8601" content="2018-04-02"/>
+<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2017-08-11"/>
+<meta name="DC.Date.issued" scheme="ISO8601" content="2017-12-30"/>
+<meta name="DC.Date.modified" scheme="ISO8601" content="2021-07-13"/>
+<meta name="DC.Description" xml:lang="en" content="Reliably building and maintaining systems across environments is a continuing problem. A project or experiment may run for years. Software and hardware may change as can the operating system. Containerisation is a technology that is used in a variety of companies, such as Google, Amazon and IBM, and scientific projects to rapidly deploy a set of services repeatably. Using Dockerfiles to ensure that a container is built repeatably, to allow conformance and easy updating when changes take place are becoming common within projects. Its seen as part of sustainable software development. Containerisation technology occupies a dual space: it is both a repository of software and software itself. In considering Docker in this fashion, we should verify that the Dockerfile can be reproduced. Using a subset of the Dockerfile specification, a domain specific language is created to ensure that Docker files can be reused at a later stage to recreate the original environment. We provide a simple framework to address the question of the preservation of containers and its environment. We present experiments on an existing Dockerfile and conclude with a discussion of future work. Taking our work, a pipeline was implemented to check that a defined Dockerfile conforms to our desired model, extracts the Docker and operating system details. This will help the reproducibility of results by creating the machine environment and package versions. It also helps development and testing through ensuring that the system is repeatably built and that any changes in the software environment can be equally shared in the Dockerfile. This work supports not only the citation process it also the open scientific one by providing environmental details of the work. As a part of the pipeline to create the container, we capture the processes used and put them into the W3C PROV ontology. This provides the potential for providing it with a persistent identifier and traceability of the processes used to preserve the metadata. Our future work will look at the question of linking this output to a workflow ontology to preserve the complete workflow with the commands and parameters to be given to the containers. We see this provenance within the build process useful to provide a complete overview of the workflow."/>
+<meta name="DC.Format" scheme="IMT" content="application/pdf"/>
+<meta name="DC.Identifier" content="509"/>
+<meta name="DC.Identifier.pageNumber" content="125-135"/>
+<meta name="DC.Identifier.DOI" content="10.2218/ijdc.v12i2.509"/>
+<meta name="DC.Identifier.URI" content="https://ijdc.net/index.php/ijdc/article/view/509"/>
+<meta name="DC.Language" scheme="rfc5646" content="en"/>
+<meta name="DC.Rights" content="Copyright (c) 2018 International Journal of Digital Curation"/>
+<meta name="DC.Source" content="International Journal of Digital Curation"/>
+<meta name="DC.Source.ISSN" content="1746-8256"/>
+<meta name="DC.Source.Issue" content="2"/>
+<meta name="DC.Source.Volume" content="12"/>
+<meta name="DC.Source.URI" content="https://ijdc.net/index.php/ijdc/ijdc"/>
+<meta name="DC.Title" content="A Framework for the Preservation of a Docker Container"/>
+<meta name="DC.Type" content="Text.Serial.Journal"/>
+<meta name="DC.Type.articleType" content="General Articles"/>
+<meta name="gs_meta_revision" content="1.1"/>
+<meta name="citation_journal_title" content="International Journal of Digital Curation"/>
+<meta name="citation_journal_abbrev" content="IJDC"/>
+<meta name="citation_issn" content="1746-8256"/> 
+<meta name="citation_author" content="Iain Emsley"/>
+<meta name="citation_author_institution" content="University of Oxford, Oxford e-Research Centre"/>
+<meta name="citation_author" content="David De Roure"/>
+<meta name="citation_author_institution" content="University of Oxford, Oxford eResearch Centre"/>
+<meta name="citation_title" content="A Framework for the Preservation of a Docker Container"/>
+<meta name="citation_language" content="en"/>
+<meta name="citation_date" content="2017"/>
+<meta name="citation_volume" content="12"/>
+<meta name="citation_issue" content="2"/>
+<meta name="citation_firstpage" content="125"/>
+<meta name="citation_lastpage" content="135"/>
+<meta name="citation_doi" content="10.2218/ijdc.v12i2.509"/>
+<meta name="citation_abstract_html_url" content="https://ijdc.net/index.php/ijdc/article/view/509"/>
+<meta name="citation_abstract" xml:lang="en" content="Reliably building and maintaining systems across environments is a continuing problem. A project or experiment may run for years. Software and hardware may change as can the operating system. Containerisation is a technology that is used in a variety of companies, such as Google, Amazon and IBM, and scientific projects to rapidly deploy a set of services repeatably. Using Dockerfiles to ensure that a container is built repeatably, to allow conformance and easy updating when changes take place are becoming common within projects. Its seen as part of sustainable software development. Containerisation technology occupies a dual space: it is both a repository of software and software itself. In considering Docker in this fashion, we should verify that the Dockerfile can be reproduced. Using a subset of the Dockerfile specification, a domain specific language is created to ensure that Docker files can be reused at a later stage to recreate the original environment. We provide a simple framework to address the question of the preservation of containers and its environment. We present experiments on an existing Dockerfile and conclude with a discussion of future work. Taking our work, a pipeline was implemented to check that a defined Dockerfile conforms to our desired model, extracts the Docker and operating system details. This will help the reproducibility of results by creating the machine environment and package versions. It also helps development and testing through ensuring that the system is repeatably built and that any changes in the software environment can be equally shared in the Dockerfile. This work supports not only the citation process it also the open scientific one by providing environmental details of the work. As a part of the pipeline to create the container, we capture the processes used and put them into the W3C PROV ontology. This provides the potential for providing it with a persistent identifier and traceability of the processes used to preserve the metadata. Our future work will look at the question of linking this output to a workflow ontology to preserve the complete workflow with the commands and parameters to be given to the containers. We see this provenance within the build process useful to provide a complete overview of the workflow."/>
+<meta name="citation_pdf_url" content="https://ijdc.net/index.php/ijdc/article/download/509/488"/>
+<link rel="alternate" type="application/atom+xml" href="https://ijdc.net/index.php/ijdc/gateway/plugin/WebFeedGatewayPlugin/atom">
+<link rel="alternate" type="application/rdf+xml" href="https://ijdc.net/index.php/ijdc/gateway/plugin/WebFeedGatewayPlugin/rss">
+<link rel="alternate" type="application/rss+xml" href="https://ijdc.net/index.php/ijdc/gateway/plugin/WebFeedGatewayPlugin/rss2">
+	<link rel="stylesheet" href="https://ijdc.net/index.php/ijdc/$$$call$$$/page/page/css?name=stylesheet" type="text/css" /><link rel="stylesheet" href="https://ijdc.net/lib/pkp/styles/fontawesome/fontawesome.css?v=3.5.0.7" type="text/css" /><link rel="stylesheet" href="https://ijdc.net/plugins/themes/default/js/lib/swiper/swiper-bundle.min.css?v=3.5.0.7" type="text/css" />
+</head>
+<body class="pkp_page_article pkp_op_view" dir="ltr">
+
+	<div class="pkp_structure_page">
+
+				<header class="pkp_structure_head" id="headerNavigationContainer" role="banner">
+						 <nav class="cmp_skip_to_content" aria-label="Jump to content links">
+	<a href="#pkp_content_main">Skip to main content</a>
+	<a href="#siteNav">Skip to main navigation menu</a>
+		<a href="#pkp_content_footer">Skip to site footer</a>
+</nav>
+
+			<div class="pkp_head_wrapper">
+
+				<div class="pkp_site_name_wrapper">
+					<button class="pkp_site_nav_toggle">
+						<span>Open Menu</span>
+					</button>
+										<div class="pkp_site_name">
+																<a href="						https://ijdc.net/index.php/ijdc/index
+					" class="is_text">International Journal of Digital Curation</a>
+										</div>
+				</div>
+
+				
+				<nav class="pkp_site_nav_menu" aria-label="Site Navigation">
+					<a id="siteNav"></a>
+					<div class="pkp_navigation_primary_row">
+						<div class="pkp_navigation_primary_wrapper">
+																				<ul id="navigationPrimary" class="pkp_navigation_primary pkp_nav_list">
+								<li class="">
+				<a href="https://ijdc.net/">
+					Home
+				</a>
+							</li>
+								<li class="">
+				<a href="https://ijdc.net/index.php/ijdc/about">
+					About
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/about">
+										About
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/policies">
+										Journal Policies
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/about/editorialMasthead">
+										Editorial Masthead
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/about/contact">
+										Contact
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journals.ed.ac.uk/index/publication-ethics">
+										Publication Ethics
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://ijdc.net/index.php/ijdc/issue/current">
+					Issues
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/issue/current">
+										Current
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/issue/archive">
+										Archives
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://ijdc.net/index.php/ijdc/about/submissions">
+					Submissions
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/about/submissions">
+										Author Guidelines
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://ijdc.net/index.php/ijdc/review-process">
+										Peer Review Process
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://ijdc.net/index.php/ijdc/announcement">
+					Announcements
+				</a>
+							</li>
+			</ul>
+
+				
+
+																						<div class="pkp_navigation_search_wrapper">
+									<a href="https://ijdc.net/index.php/ijdc/search" class="pkp_search pkp_search_desktop">
+										<span class="fa fa-search" aria-hidden="true"></span>
+										Search
+									</a>
+								</div>
+													</div>
+					</div>
+					<div class="pkp_navigation_user_wrapper" id="navigationUserWrapper">
+							<ul id="navigationUser" class="pkp_navigation_user pkp_nav_list">
+								<li class="profile">
+				<a href="https://ijdc.net/index.php/ijdc/user/register">
+					Register
+				</a>
+							</li>
+								<li class="profile">
+				<a href="https://ijdc.net/index.php/ijdc/login">
+					Login
+				</a>
+							</li>
+										</ul>
+
+					</div>
+				</nav>
+			</div><!-- .pkp_head_wrapper -->
+		</header><!-- .pkp_structure_head -->
+
+						<div class="pkp_structure_content has_sidebar">
+			<div class="pkp_structure_main" role="main">
+				<a id="pkp_content_main"></a>
+
+<div class="page page_article">
+			<nav class="cmp_breadcrumbs" role="navigation" aria-label="You are here:">
+	<ol>
+		<li>
+			<a href="https://ijdc.net/index.php/ijdc/index">
+				Home
+			</a>
+			<span class="separator">/</span>
+		</li>
+		<li>
+			<a href="https://ijdc.net/index.php/ijdc/issue/archive">
+				Archives
+			</a>
+			<span class="separator">/</span>
+		</li>
+					<li>
+				<a href="https://ijdc.net/index.php/ijdc/issue/view/25">
+					Vol. 12 No. 2 (2017)
+				</a>
+				<span class="separator">/</span>
+			</li>
+				<li class="current" aria-current="page">
+			<span aria-current="page">
+									General Articles
+							</span>
+		</li>
+	</ol>
+</nav>
+	
+		  	 <article class="obj_article_details">
+
+		
+	<h1 class="page_title">
+		A Framework for the Preservation of a Docker Container
+	</h1>
+
+	
+	<div class="row">
+		<div class="main_entry">
+
+							<section class="item authors">
+					<h2 class="pkp_screen_reader">Authors</h2>
+					<ul class="authors">
+											<li>
+							<span class="name">
+								Iain Emsley
+							</span>
+															<span class="affiliation">
+																																																		<span>University of Oxford, Oxford e-Research Centre</span>																																																	</span>
+																																				<span class="orcid">
+																			<svg class="orcid_icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M29.474 16c0 7.442-6.032 13.474-13.474 13.474S2.526 23.442 2.526 16 8.558 2.526 16 2.526 29.474 8.558 29.474 16Z" fill="#fff"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M32 16c0 8.837-7.163 16-16 16S0 24.837 0 16 7.163 0 16 0s16 7.163 16 16ZM16 29.474c7.442 0 13.474-6.032 13.474-13.474S23.442 2.526 16 2.526 2.526 8.558 2.526 16 8.558 29.474 16 29.474Z" fill="#7FAA26"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M18.22 10.973h-4.547v11.6h4.569c3.8 0 6.133-2.82 6.133-5.8 0-1.365-.469-2.815-1.478-3.925-1.013-1.115-2.557-1.875-4.676-1.875Zm-.177 9.732h-2.347v-7.864h2.264c1.521 0 2.603.46 3.304 1.167.703.709 1.046 1.688 1.046 2.765 0 .654-.2 1.641-.83 2.46-.621.808-1.677 1.473-3.437 1.473Zm-.083-8.073c3.13 0 4.558 1.898 4.558 4.141 0-2.243-1.429-4.141-4.558-4.141h-2.472 2.472Zm6.205 4.017.001.124c0 2.869-2.242 5.591-5.924 5.591h-4.36V11.182v11.182h4.36c3.682 0 5.924-2.722 5.924-5.591l-.001-.124ZM9.5 11.005v11.588h2.024V11.005H9.5Zm1.815.208v11.172-11.172H9.71h1.606ZM10.512 10.15c.7 0 1.262-.575 1.262-1.263 0-.687-.561-1.262-1.262-1.262-.7 0-1.262.563-1.262 1.262 0 .688.561 1.262 1.262 1.262Zm.614-.408a1.044 1.044 0 0 0 0 0Z" fill="#7FAA26"/>
+</svg>
+
+																		<a href="http://orcid.org/0000-0002-5805-1367" target="_blank">
+										http://orcid.org/0000-0002-5805-1367 (unauthenticated)
+									</a>
+								</span>
+													</li>
+											<li>
+							<span class="name">
+								David De Roure
+							</span>
+															<span class="affiliation">
+																																																		<span>University of Oxford, Oxford eResearch Centre</span>																																																	</span>
+																																				<span class="orcid">
+																			<svg class="orcid_icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M29.474 16c0 7.442-6.032 13.474-13.474 13.474S2.526 23.442 2.526 16 8.558 2.526 16 2.526 29.474 8.558 29.474 16Z" fill="#fff"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M32 16c0 8.837-7.163 16-16 16S0 24.837 0 16 7.163 0 16 0s16 7.163 16 16ZM16 29.474c7.442 0 13.474-6.032 13.474-13.474S23.442 2.526 16 2.526 2.526 8.558 2.526 16 8.558 29.474 16 29.474Z" fill="#7FAA26"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M18.22 10.973h-4.547v11.6h4.569c3.8 0 6.133-2.82 6.133-5.8 0-1.365-.469-2.815-1.478-3.925-1.013-1.115-2.557-1.875-4.676-1.875Zm-.177 9.732h-2.347v-7.864h2.264c1.521 0 2.603.46 3.304 1.167.703.709 1.046 1.688 1.046 2.765 0 .654-.2 1.641-.83 2.46-.621.808-1.677 1.473-3.437 1.473Zm-.083-8.073c3.13 0 4.558 1.898 4.558 4.141 0-2.243-1.429-4.141-4.558-4.141h-2.472 2.472Zm6.205 4.017.001.124c0 2.869-2.242 5.591-5.924 5.591h-4.36V11.182v11.182h4.36c3.682 0 5.924-2.722 5.924-5.591l-.001-.124ZM9.5 11.005v11.588h2.024V11.005H9.5Zm1.815.208v11.172-11.172H9.71h1.606ZM10.512 10.15c.7 0 1.262-.575 1.262-1.263 0-.687-.561-1.262-1.262-1.262-.7 0-1.262.563-1.262 1.262 0 .688.561 1.262 1.262 1.262Zm.614-.408a1.044 1.044 0 0 0 0 0Z" fill="#7FAA26"/>
+</svg>
+
+																		<a href="https://orcid.org/0000-0001-9074-3016" target="_blank">
+										https://orcid.org/0000-0001-9074-3016 (unauthenticated)
+									</a>
+								</span>
+													</li>
+										</ul>
+				</section>
+			
+																	<section class="item doi">
+					<h2 class="label">
+												DOI: 
+					</h2>
+					<span class="value">
+						<a href="https://doi.org/10.2218/ijdc.v12i2.509">
+							https://doi.org/10.2218/ijdc.v12i2.509
+						</a>
+					</span>
+				</section>
+			
+						
+										<section class="item abstract">
+					<h2 class="label">Abstract</h2>
+					<p>Reliably building and maintaining systems across environments is a continuing problem. A project or experiment may run for years. Software and hardware may change as can the operating system. Containerisation is a technology that is used in a variety of companies, such as Google, Amazon and IBM, and scientific projects to rapidly deploy a set of services repeatably. Using Dockerfiles to ensure that a container is built repeatably, to allow conformance and easy updating when changes take place are becoming common within projects. Its seen as part of sustainable software development. Containerisation technology occupies a dual space: it is both a repository of software and software itself. In considering Docker in this fashion, we should verify that the Dockerfile can be reproduced. Using a subset of the Dockerfile specification, a domain specific language is created to ensure that Docker files can be reused at a later stage to recreate the original environment. We provide a simple framework to address the question of the preservation of containers and its environment. We present experiments on an existing Dockerfile and conclude with a discussion of future work. Taking our work, a pipeline was implemented to check that a defined Dockerfile conforms to our desired model, extracts the Docker and operating system details. This will help the reproducibility of results by creating the machine environment and package versions. It also helps development and testing through ensuring that the system is repeatably built and that any changes in the software environment can be equally shared in the Dockerfile. This work supports not only the citation process it also the open scientific one by providing environmental details of the work. As a part of the pipeline to create the container, we capture the processes used and put them into the W3C PROV ontology. This provides the potential for providing it with a persistent identifier and traceability of the processes used to preserve the metadata. Our future work will look at the question of linking this output to a workflow ontology to preserve the complete workflow with the commands and parameters to be given to the containers. We see this provenance within the build process useful to provide a complete overview of the workflow.</p>
+				</section>
+			
+			
+
+										
+				<section class="item downloads_chart">
+					<h2 class="label">
+						Downloads
+					</h2>
+					<div class="value">
+						<canvas class="usageStatsGraph" data-object-type="Submission" data-object-id="509"></canvas>
+						<div class="usageStatsUnavailable" data-object-type="Submission" data-object-id="509">
+							Download data is not yet available.
+						</div>
+					</div>
+				</section>
+			
+																										
+						
+		</div><!-- .main_entry -->
+
+		<div class="entry_details">
+
+						
+										<div class="item galleys">
+					<h2 class="pkp_screen_reader">
+						Downloads
+					</h2>
+					<ul class="value galleys_links">
+													<li>
+								
+	
+													
+
+<a class="obj_galley_link pdf" href="https://ijdc.net/index.php/ijdc/article/view/509/488">
+		
+	PDF
+
+	</a>
+							</li>
+											</ul>
+				</div>
+						
+						<div class="item published">
+				<section class="sub_item">
+					<h2 class="label">
+						Published
+					</h2>
+					<div class="value">
+																			<span>2018-04-02</span>
+																	</div>
+				</section>
+							</div>
+			
+						
+										<div class="item issue">
+
+											<section class="sub_item">
+							<h2 class="label">
+								Issue
+							</h2>
+							<div class="value">
+								<a class="title" href="https://ijdc.net/index.php/ijdc/issue/view/25">
+									Vol. 12 No. 2 (2017)
+								</a>
+							</div>
+						</section>
+					
+											<section class="sub_item">
+							<h2 class="label">
+								Section
+							</h2>
+							<div class="value">
+								General Articles
+							</div>
+						</section>
+					
+									</div>
+			
+																					
+										<div class="item copyright">
+					<h2 class="label">
+						License
+					</h2>
+										<p>Copyright for papers and articles published in this journal is retained by the authors, with first publication rights granted to the University of Edinburgh. It is a condition of publication that authors license their paper or article under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> licence.<br><br><a href="http://creativecommons.org/licenses/by/4.0/" rel="license"><img style="border-width: 0;" src="http://i.creativecommons.org/l/by/2.5/scotland/88x31.png" alt="Creative Commons License"></a></p>
+				</div>
+			
+			
+
+		</div><!-- .entry_details -->
+	</div><!-- .row -->
+
+</article>
+
+	
+
+</div><!-- .page -->
+
+	</div><!-- pkp_structure_main -->
+
+									<div class="pkp_structure_sidebar left" role="complementary">
+				<div class="pkp_block block_web_feed">
+	<h2 class="title">Latest publications</h2>
+	<div class="content">
+		<ul>
+			<li>
+				<a href="https://ijdc.net/index.php/ijdc/gateway/plugin/WebFeedGatewayPlugin/atom">
+					<img src="https://ijdc.net/lib/pkp/templates/images/atom.svg" alt="Atom logo">
+				</a>
+			</li>
+			<li>
+				<a href="https://ijdc.net/index.php/ijdc/gateway/plugin/WebFeedGatewayPlugin/rss2">
+					<img src="https://ijdc.net/lib/pkp/templates/images/rss20_logo.svg" alt="RSS2 logo">
+				</a>
+			</li>
+			<li>
+				<a href="https://ijdc.net/index.php/ijdc/gateway/plugin/WebFeedGatewayPlugin/rss">
+					<img src="https://ijdc.net/lib/pkp/templates/images/rss10_logo.svg" alt="RSS1 logo">
+				</a>
+			</li>
+		</ul>
+	</div>
+</div>
+<div class="pkp_block block_information">
+	<h2 class="title">Information</h2>
+	<div class="content">
+		<ul>
+							<li>
+					<a href="https://ijdc.net/index.php/ijdc/information/readers">
+						For Readers
+					</a>
+				</li>
+										<li>
+					<a href="https://ijdc.net/index.php/ijdc/information/authors">
+						For Authors
+					</a>
+				</li>
+										<li>
+					<a href="https://ijdc.net/index.php/ijdc/information/librarians">
+						For Librarians
+					</a>
+				</li>
+					</ul>
+	</div>
+</div>
+
+			</div><!-- pkp_sidebar.left -->
+			</div><!-- pkp_structure_content -->
+
+<div class="pkp_structure_footer_wrapper" role="contentinfo">
+	<a id="pkp_content_footer"></a>
+
+	<div class="pkp_structure_footer">
+
+					<div class="pkp_footer_content">
+				<div id="edfooter">
+<p><em><span class="value">International Journal of Digital Curation | </span></em><span class="value">ISSN 1746-8256 (Online)</span></p>
+<p><em>IJDC </em>is an Open Access journal. All material is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> licence, unless otherwise stated.</p>
+<div id="edFootLink">Published by <a href="https://www.ed.ac.uk/">The University of Edinburgh</a> through <a href="https://library.ed.ac.uk/research-support/edinburgh-diamond">Edinburgh Diamond</a>.</div>
+<p><a href="https://ijdc.net/index.php/ijdc/about/contact">Contact</a> | <a href="https://ijdc.net/index.php/ijdc/policies#privacy-consent">Privacy Policy</a> | <a title="Cookies" href="https://ijdc.net/index.php/ijdc/policies#Cookies">Cookies</a> | <a title="Website Accessibility Statement" href="https://ijdc.net/public/journals/1/ijdc_accessibility.html">Website Accessibility Statement</a></p>
+<p><a href="https://library.ed.ac.uk/" target="_blank" rel="noopener"><img src="https://open.journals.ed.ac.uk/public/site/images/ojs_admin/footer-logo---uoe-library---black---300x75px.png" alt="" width="300" height="75" /></a>      <a href="https://library.ed.ac.uk/research-support/edinburgh-diamond" target="_blank" rel="noopener"><img src="https://open.journals.ed.ac.uk/public/site/images/ojs_admin/footer-logo---edinburgh-diamond---black---250x75px.png" alt="" width="250" height="75" /></a></p>
+</div>
+			</div>
+		
+		<div class="pkp_brand_footer">
+			<a href="https://ijdc.net/index.php/ijdc/about/aboutThisPublishingSystem">
+				<img alt="More information about the publishing system, Platform and Workflow by OJS/PKP." src="https://ijdc.net/templates/images/ojs_brand.png">
+			</a>
+		</div>
+	</div>
+</div><!-- pkp_structure_footer_wrapper -->
+
+</div><!-- pkp_structure_page -->
+
+<script src="https://ijdc.net/js/build/jquery/jquery.min.js?v=3.5.0.7" type="text/javascript"></script><script src="https://ijdc.net/js/build/jquery-ui/jquery-ui.min.js?v=3.5.0.7" type="text/javascript"></script><script src="https://ijdc.net/plugins/themes/default/js/lib/popper/popper.js?v=3.5.0.7" type="text/javascript"></script><script src="https://ijdc.net/plugins/themes/default/js/lib/bootstrap/util.js?v=3.5.0.7" type="text/javascript"></script><script src="https://ijdc.net/plugins/themes/default/js/lib/bootstrap/dropdown.js?v=3.5.0.7" type="text/javascript"></script><script src="https://ijdc.net/plugins/themes/default/js/lib/swiper/swiper-bundle.min.js?v=3.5.0.7" type="text/javascript"></script><script type="text/javascript">var pkpDefaultThemeI18N = {"nextSlide":"Next slide","prevSlide":"Previous slide"}</script><script src="https://ijdc.net/plugins/themes/default/js/main.js?v=3.5.0.7" type="text/javascript"></script><script type="text/javascript">var pkpUsageStats = pkpUsageStats || {};pkpUsageStats.data = pkpUsageStats.data || {};pkpUsageStats.data.Submission = pkpUsageStats.data.Submission || {};pkpUsageStats.data.Submission[509] = {"data":{"2018":{"4":"112","5":"59","6":"52","7":"38","8":"41","9":"38","10":"54","11":"44","12":"44"},"2019":{"1":"32","2":"41","3":"27","4":"45","5":"22","6":"23","7":"21","8":"35","9":"15","10":"29","11":"26","12":"23"},"2020":{"1":"20","2":"24","3":"22","4":"27","5":"30","6":"25","7":"7","8":"38","9":"13","10":"23","11":"22","12":"23"},"2021":{"1":"30","2":"24","3":"19","4":"23","5":"42","6":"30","7":"24","8":"30","9":"30","10":"31","11":"23","12":"18"},"2022":{"1":"27","2":"29","3":"30","4":"18","5":"21","6":"16","7":"17","8":"12","9":"23","10":"26","11":"5","12":"21"},"2023":{"1":"26","2":"15","3":"13","4":"14","5":"15","6":"11","7":"19","8":"17","9":"18","10":"15","11":"9","12":"2"},"2024":{"1":"3","2":"5","3":"5","4":"6","5":"5","6":"4","7":"11","8":"7","9":"7","10":"1","11":0,"12":"7"},"2025":{"1":"1","2":"3","3":"16","4":"9","5":"7","6":"10","7":"19","8":"13","9":"14","10":"11","11":"13","12":"14"},"2026":{"1":"28","2":"4","3":"8","4":"9","5":"23","6":"163","7":"210","8":"122","9":"34","10":"35","11":"50","12":"23"}},"label":"All Downloads","color":"79,181,217","total":2738};</script><script src="https://ijdc.net/js/build/chart.js/chart.umd.js?v=3.5.0.7" type="text/javascript"></script><script type="text/javascript">var pkpUsageStats = pkpUsageStats || {};pkpUsageStats.locale = pkpUsageStats.locale || {};pkpUsageStats.locale.months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];pkpUsageStats.config = pkpUsageStats.config || {};pkpUsageStats.config.chartType = "bar";</script><script src="https://ijdc.net/lib/pkp/js/usage-stats-chart.js?v=3.5.0.7" type="text/javascript"></script><script type="text/javascript">
+(function (w, d, s, l, i) { w[l] = w[l] || []; var f = d.getElementsByTagName(s)[0],
+j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true;
+j.src = 'https://www.googletagmanager.com/gtag/js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+function gtag(){dataLayer.push(arguments)}; gtag('js', new Date()); gtag('config', i); })
+(window, document, 'script', 'dataLayer', 'UA-21721333-2');
+</script><script type="text/javascript">            var _paq = _paq || [];
+              _paq.push(['trackPageView']);
+              _paq.push(['enableLinkTracking']);
+              (function() {
+                var u="//matomo.journals.ed.ac.uk/";
+                _paq.push(['setTrackerUrl', u+'piwik.php']);
+                _paq.push(['setSiteId', 34]);
+                _paq.push(['setDocumentTitle', "ijdc"]);
+                var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+                g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+              })();</script>
+
+
+</body>
+</html>

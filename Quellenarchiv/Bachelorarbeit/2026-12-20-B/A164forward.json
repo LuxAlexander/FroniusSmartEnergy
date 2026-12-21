@@ -1,0 +1,254 @@
+{
+ "url": "https://api.openalex.org/works?per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cbest_oa_location&filter=cites%3AW4389274445",
+ "time": "2026-12-20T21:26:33.055958+01:00",
+ "count": 6,
+ "results": [
+  {
+   "id": "https://openalex.org/W4399588470",
+   "doi": "https://doi.org/10.3390/en17122873",
+   "title": "Electrical Vehicle Smart Charging Using the Open Charge Point Interface (OCPI) Protocol",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.3390/en17122873",
+    "doi": "https://doi.org/10.3390/en17122873",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en17122873",
+    "pdf_url": "https://www.mdpi.com/1996-1073/17/12/2873/pdf?version=1718178858",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4417050908",
+   "doi": "https://doi.org/10.3390/wevj16120655",
+   "title": "Short-Term Utilization Forecasting of Electric Vehicle Charging Infrastructures",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.3390/wevj16120655",
+    "doi": "https://doi.org/10.3390/wevj16120655",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/wevj16120655",
+    "pdf_url": "https://www.mdpi.com/2032-6653/16/12/655/pdf",
+    "source": {
+     "id": "https://openalex.org/S2913398011",
+     "display_name": "World Electric Vehicle Journal",
+     "issn_l": "2032-6653",
+     "issn": [
+      "2032-6653"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "World Electric Vehicle Journal",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4396895931",
+   "doi": "https://doi.org/10.3390/wevj15050216",
+   "title": "On the Aggregation and Monetization of Flexible Loads in the Context of EV Fleets",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.3390/wevj15050216",
+    "doi": "https://doi.org/10.3390/wevj15050216",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/wevj15050216",
+    "pdf_url": "https://www.mdpi.com/2032-6653/15/5/216/pdf?version=1715670125",
+    "source": {
+     "id": "https://openalex.org/S2913398011",
+     "display_name": "World Electric Vehicle Journal",
+     "issn_l": "2032-6653",
+     "issn": [
+      "2032-6653"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "World Electric Vehicle Journal",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7140208077",
+   "doi": "https://doi.org/10.1049/itr2.70198",
+   "title": "ReChat: A Task‐Based Chatbot for EV Charging Management Optimization",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.1049/itr2.70198",
+    "doi": "https://doi.org/10.1049/itr2.70198",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1049/itr2.70198",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S155689059",
+     "display_name": "IET Intelligent Transport Systems",
+     "issn_l": "1751-956X",
+     "issn": [
+      "1751-956X",
+      "1751-9578"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "ccf-c",
+      "cwts-core",
+      "doaj",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310311714",
+     "host_organization_name": "Institution of Engineering and Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311714"
+     ],
+     "host_organization_lineage_names": [
+      "Institution of Engineering and Technology"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IET Intelligent Transport Systems",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7163557601",
+   "doi": "https://doi.org/10.70675/ddabfbd0z2d78z4d69z91d5z6bfa82ce6eed",
+   "title": "Impacts of Charging Behaviors in Electric Vehicle Smart Charging",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:HAL:tel-05643668v1",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hal.science/tel-05643668v1",
+    "pdf_url": "https://theses.hal.science/tel-05643668v1/file/NGO_2026_archivage.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405252976",
+     "host_organization_name": "Centre pour la Communication Scientifique Directe",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405252976"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Electric power. Université Grenoble Alpes [2020-..], 2026. English. &#x27E8;NNT : 2026GRALT014&#x27E9;",
+    "raw_type": "info:eu-repo/semantics/doctoralThesis"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7223465485",
+   "doi": "https://doi.org/10.1016/j.ijcip.2026.100918",
+   "title": "Cyber-resilient detection-centric security and integrated control defence in microgrids: a comprehensive review",
+   "publication_year": 2026,
+   "best_oa_location": null
+  }
+ ]
+}

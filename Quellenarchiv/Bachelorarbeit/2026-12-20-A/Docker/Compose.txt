@@ -1,0 +1,552 @@
+Control startup and shutdown order in Compose | Docker Docs
+Skip to content AI & agents
+Application development
+Accounts & admin
+Learn
+Search or ask ⌘ K
+AI & agents
+Application development
+Accounts & admin
+Learn Search or ask Docker
+Search documentation
+Ask Docker
+Ctrl ↵
+Load more results
+!m.isStreaming)
+let question
+for (const message of this.messages) {
+if (message.role === 'user') question = message.content
+else message.question = question
+}
+this.$watch('$store.gordon.isOpen', async (isOpen) => {
+if (!isOpen || !this.isBrowserAssistant) return
+this.isBrowserAssistant = await this.$store.gordon.backend() === 'browser'
+if (this.isBrowserAssistant) {
+this.startAssistant().catch((err) => console.error('Gordon:', err))
+}
+})
+// Watch for query from store and populate input
+this.$watch('$store.gordon.query', (query) => {
+if (query) {
+this.currentQuestion = query
+const shouldAutoSubmit = this.$store.gordon.autoSubmit
+this.$nextTick(() => {
+if (shouldAutoSubmit) {
+this.askQuestion()
+} else {
+this.$refs.input?.focus()
+this.$refs.input?.select()
+}
+})
+// Clear the store query and autoSubmit flag after using them
+this.$store.gordon.query = ''
+this.$store.gordon.autoSubmit = false
+}
+})
+},
+getTurnCount() {
+return this.messages.filter(m => m.role === 'user').length
+},
+getRemainingTurns() {
+return this.maxTurnsPerThread - this.getTurnCount()
+},
+isThreadLimitReached() {
+return this.getTurnCount() >= this.maxTurnsPerThread
+},
+shouldShowCountdown() {
+const remaining = this.getRemainingTurns()
+return remaining > 0 && remaining {
+if (this.$refs.input) {
+this.$refs.input.style.height = 'auto'
+}
+})
+this.announcement = 'Preparing an answer.'
+this.isLoading = true
+this.error = null
+// Add placeholder for assistant response
+const responseIndex = this.messages.length
+this.messages.push({
+role: 'assistant',
+question,
+content: '',
+isStreaming: true,
+questionAnswerId: null,
+feedback: null,
+copied: false
+})
+const answer = this.messages[responseIndex]
+let announcement
+this.$nextTick(() => {
+if (this.messages[responseIndex] !== answer) return
+this.$refs.messagesContainer?.scrollTo({
+top: this.$refs.messagesContainer.scrollHeight,
+behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+})
+})
+try {
+await this.streamAnswer(responseIndex, answer)
+if (this.messages[responseIndex] !== answer) return
+const answerText = this.$markdownText(answer.content)
+announcement = 'Ask Docker: ' + (answerText || 'No answer received.')
+} catch (err) {
+if (err.name === 'AbortError') {
+// Stopped by the reader, or cleared: keep whatever arrived.
+if (answer.isStreaming) {
+answer.isStreaming = false
+answer.stopped = true
+}
+announcement = 'You stopped this answer.'
+return
+}
+if (this.messages[responseIndex] === answer) {
+if (err.message === 'RATE_LIMIT_EXCEEDED') {
+this.error = 'You\'ve exceeded your question quota for the day. Please come back tomorrow.'
+} else if (err.code === 'rate_limited') {
+this.error = err.message || 'You\'ve reached the question limit. Try again later.'
+} else {
+this.error = 'Failed to get response. Please try again.'
+}
+}
+console.error('Gordon API error:', err)
+} finally {
+this.assistantStatus = ''
+if (this.messages[responseIndex] === answer) {
+this.isLoading = false
+this.announcement = this.error || announcement
+if (this.error) this.messages.splice(responseIndex, 1)
+this.$nextTick(() => {
+if (!this.isLoading && this.$store.gordon.isOpen && document.activeElement === document.body) this.$refs.input?.focus()
+})
+}
+}
+},
+getSessionId() {
+let sessionId = this.$gordonStorage.getItem('gordon-session-id')
+if (!sessionId) {
+sessionId = `docs-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`
+this.$gordonStorage.setItem('gordon-session-id', sessionId)
+}
+return sessionId
+},
+// Each answer records its backend, so its vote goes to the backend that wrote it.
+async streamAnswer(responseIndex, answer) {
+this.isBrowserAssistant = await this.$store.gordon.backend() === 'browser'
+if (this.messages[responseIndex] !== answer) return
+if (!this.isBrowserAssistant) {
+answer.backend = 'legacy'
+await this.streamGordonResponse(responseIndex, answer)
+return
+}
+answer.backend = 'browser'
+try {
+await this.streamAssistantResponse(responseIndex, answer)
+} catch (err) {
+// The assistant couldn't run, or its route was closed (403): ask the docs AI service
+// instead, for the rest of this page view. A partial answer isn't asked again.
+const fallBack = err.code === 'unavailable' || err.status === 403
+if (!fallBack || answer.content || this.messages[responseIndex] !== answer) throw err
+console.error('Gordon: using the legacy chat:', err)
+this.$store.gordon.useLegacyBackend(err)
+this.isBrowserAssistant = false
+this.assistantStatus = ''
+answer.backend = 'legacy'
+await this.streamGordonResponse(responseIndex, answer)
+}
+},
+async streamGordonResponse(responseIndex, answer) {
+const fallback = this.$store.gordon.fallbackReason()
+// Build API request from messages, excluding the streaming placeholder
+// The placeholder is at responseIndex, so we take everything before it
+const conversationMessages = this.messages.slice(0, responseIndex).map((msg, i) => {
+const message = {
+role: msg.role,
+content: msg.content
+}
+// Add copilot_references to the last message (most recent user question)
+if (i === responseIndex - 1) {
+message.copilot_references = [
+{
+data: {
+origin: 'docs-website',
+email: 'docs@docker.com',
+uuid: this.getSessionId(),
+action: 'AskGordon',
+...(window.GORDON_CARDS_ENABLED && { ui: 'openui-v1' }),
+...(fallback && { fallback }),
+...(this.includePageContext && {
+page_url: this.pageContextUrl,
+page_title: "Control startup and shutdown order in Compose"
+})
+}
+}
+]
+}
+return message
+})
+const isNewConversation = !this.threadId
+const payload = {
+messages: conversationMessages,
+...(this.threadId && { thread_uuid: this.threadId })
+}
+const response = await fetch(window.GORDON_BASE_URL + '/public/ask', {
+method: 'POST',
+headers: { 'Content-Type': 'application/json' },
+body: JSON.stringify(payload)
+})
+if (!response.ok) {
+if (response.status === 429) {
+throw new Error('RATE_LIMIT_EXCEEDED')
+}
+throw new Error(`HTTP ${response.status}: ${response.statusText}`)
+}
+const reader = response.body.getReader()
+const decoder = new TextDecoder()
+let buffer = ''
+while (true) {
+const { done, value } = await reader.read()
+if (this.messages[responseIndex] !== answer) {
+await reader.cancel()
+return
+}
+buffer += done ? decoder.decode() : decoder.decode(value, { stream: true })
+const lines = buffer.split('\n')
+buffer = done ? '' : lines.pop()
+for (const line of lines) {
+if (!line.trim() || !line.startsWith('data: ')) continue
+const data = line.slice(6).trim()
+if (data === '[DONE]') continue
+try {
+const parsed = JSON.parse(data)
+// Capture thread_id for new conversations
+if (parsed.thread_id) {
+if (isNewConversation) {
+this.threadId = parsed.thread_id // $persist auto-saves to sessionStorage
+} else if (parsed.thread_id !== this.threadId) {
+console.warn('Backend returned unexpected thread_id:', parsed.thread_id)
+}
+continue
+}
+// Capture question_answer_id for feedback
+if (parsed.question_answer_id) {
+answer.questionAnswerId = parsed.question_answer_id
+continue
+}
+if (parsed.choices && parsed.choices[0]?.delta?.content) {
+const content = parsed.choices[0].delta.content
+answer.content += content
+this.$nextTick(() => {
+if (this.messages[responseIndex] !== answer) return
+const container = this.$refs.messagesContainer
+if (container) {
+const isNearBottom = container.scrollHeight - container.scrollTop - container.clientHeight {})
+return assistant
+},
+async streamAssistantResponse(responseIndex, answer) {
+this.abortController = new AbortController()
+try {
+const assistant = await this.startAssistant()
+const result = await assistant.send(
+{
+messages: this.messages.slice(0, responseIndex).map((msg) => ({
+role: msg.role,
+content: msg.content
+})),
+// An empty URL tells the assistant there's no current page to read.
+pageUrl: this.pageContextUrl,
+pageTitle: this.includePageContext ? "Control startup and shutdown order in Compose" : '',
+...(this.assistantThreadId && { threadId: this.assistantThreadId })
+},
+{
+signal: this.abortController.signal,
+onText: (text) => {
+this.assistantStatus = ''
+answer.content += text
+this.followAnswer(responseIndex, answer)
+},
+onThinking: () => {
+this.showAssistantStatus(responseIndex, answer, 'Thinking…')
+},
+onToolCall: (name) => {
+this.showAssistantStatus(responseIndex, answer,
+name === 'get_current_page' ? 'Reading this page…'
+: name === 'knowledge_base' ? 'Searching the docs…'
+: 'Thinking…')
+}
+}
+)
+// The chat may have been cleared while the answer finished.
+if (this.messages[responseIndex] === answer) {
+if (!this.assistantThreadId && result.threadId) {
+this.assistantThreadId = result.threadId
+}
+answer.answerId = result.answerId
+}
+} finally {
+this.abortController = null
+}
+answer.isStreaming = false
+},
+// Shown next to the loading dots until text arrives, and announced to screen readers.
+showAssistantStatus(responseIndex, answer, status) {
+if (this.messages[responseIndex] !== answer || answer.content) return
+if (status !== this.assistantStatus) this.announcement = status
+this.assistantStatus = status
+},
+stopAnswer() {
+this.abortController?.abort()
+},
+followAnswer(responseIndex, answer) {
+this.$nextTick(() => {
+if (this.messages[responseIndex] !== answer) return
+const container = this.$refs.messagesContainer
+if (container) {
+const isNearBottom = container.scrollHeight - container.scrollTop - container.clientHeight this.$refs.input?.focus())
+this.error = null
+}
+},
+formatMessageContent(message) {
+return this.$markdown(message.content, { streaming: message.isStreaming === true, tableLabel: message.question })
+},
+askFollowUp(event) {
+const chip = event.target.closest('[data-gordon-follow-up]')
+if (!chip || this.isLoading || this.isThreadLimitReached()) {
+return
+}
+this.currentQuestion = chip.dataset.gordonFollowUp
+this.$refs.input?.focus()
+this.askQuestion()
+},
+async getCopyText(content) {
+if (!content.includes('```openui-lang')) {
+return content
+}
+try {
+const cards = await this.$gordonCards()
+return cards.gordonAnswerToMarkdown(content)
+} catch (err) {
+console.error('Gordon cards:', err)
+return content
+}
+},
+async submitFeedback(messageIndex, feedbackType) {
+const message = this.messages[messageIndex]
+if (message.feedback === feedbackType) {
+return
+}
+// Clear any previous error
+message.feedbackError = null
+if (message.backend === 'browser') {
+await this.rateAnswer(message, feedbackType)
+return
+}
+if (!message.questionAnswerId) {
+message.feedbackError = 'Unable to submit feedback'
+console.error('No question_answer_id available for feedback')
+return
+}
+try {
+const response = await fetch(window.GORDON_BASE_URL + '/feedback', {
+method: 'POST',
+headers: { 'Content-Type': 'application/json' },
+body: JSON.stringify({
+id: message.questionAnswerId,
+feedback: feedbackType
+})
+})
+if (response.ok) {
+message.feedback = feedbackType // $persist auto-saves
+} else {
+message.feedbackError = 'Unable to submit feedback'
+console.error('Failed to submit feedback:', response.status, response.statusText)
+}
+} catch (err) {
+message.feedbackError = 'Unable to submit feedback'
+console.error('Error submitting feedback:', err)
+}
+},
+async rateAnswer(message, feedbackType) {
+try {
+const assistant = await this.$gordonAssistant()
+await assistant.rate({ answerId: message.answerId, feedback: feedbackType })
+message.feedback = feedbackType // $persist auto-saves
+} catch (err) {
+message.feedbackError = 'Unable to submit feedback'
+console.error('Error submitting feedback:', err)
+}
+},
+async copyAnswer(messageIndex) {
+const message = this.messages[messageIndex]
+if (!message.content) return
+message.copyError = ''
+try {
+await navigator.clipboard.writeText(await this.getCopyText(message.content))
+message.copied = true
+this.$nextTick(() => {
+setTimeout(() => {
+message.copied = false
+}, 2000)
+})
+} catch (err) {
+message.copyError = 'Could not copy. Select and copy the answer text instead.'
+console.error('Failed to copy:', err)
+}
+}
+}" x-cloak @keydown.escape.stop=$store.gordon.close()> Ask Docker
+Start a new chat
+What can I help you with?
+Get help with Docker and find answers in the documentation.
+Try asking
+Get started with Docker
+Docker Hardened Images
+MCP Toolkit
+Create an org
+0" class="relative flex flex-col gap-4">
+You stopped this answer.
+Was this helpful?
+Helpful
+Not quite
+Copy
+remaining in this thread.
+You've reached the maximum of
+questions per thread. For
+better answer quality, start a new thread.
+Start a new thread
+Share feedback
+Do not paste passwords, tokens, or private configuration.
+Answers are generated based on the documentation.
+Docs / Application development / Docker Compose / Control startup order Control startup and shutdown order in Compose
+Learn how to manage service startup and shutdown order in Docker Compose using depends_on and healthchecks.
+Copy Markdown
+View
+Markdown
+On this page:
+Docker Compose Overview Introduction to Compose
+How Compose works
+Why use Compose?
+History and development
+Install Plugin
+Standalone (Legacy)
+Uninstall
+Quickstart
+How-tos
+Specify a project name
+Use service profiles
+Use AI models in Compose
+Control startup order
+Use environment variables Set environment variables
+Environment variables precedence
+Pre-defined environment variables
+Interpolation
+Best practices
+Build dependent images
+Use Compose Watch
+Secrets in Compose
+Networking
+Use multiple Compose files Merge
+Extend
+Include
+Enable GPU support
+Use Compose in production
+OCI artifact applications
+Use lifecycle hooks
+Use init containers New
+Use provider services
+Run jobs Experimental
+Compose Bridge Usage
+Customize
+Use Model Runner
+Compose SDK
+Trust model for Compose files
+Support and feedback
+FAQs
+Give feedback
+Release notes
+Related reference
+docker compose
+Compose file reference
+You can control the order of service startup and shutdown with the
+depends_on attribute. Compose always starts and stops
+containers in dependency order, where dependencies are determined by
+depends_on , links , volumes_from , and network_mode: "service:..." .
+For example, if your application needs to access a database and both services are started with docker compose up , there is a chance this will fail since the application service might start before the database service and won't find a database able to handle its SQL statements.
+Control startup
+On startup, Compose does not wait until a container is "ready", only until it's running. This can cause issues if, for example, you have a relational database system that needs to start its own services before being able to handle incoming connections.
+The solution for detecting the ready state of a service is to use the condition attribute with one of the following options:
+service_started
+service_healthy . This specifies that a dependency is expected to be “healthy”, which is defined with healthcheck , before starting a dependent service.
+service_completed_successfully . This specifies that a dependency is expected to run to successful completion before starting a dependent service.
+Example
+services :
+web :
+build : .
+depends_on :
+db :
+condition : service_healthy
+restart : true
+redis :
+condition : service_started
+redis :
+image : redis
+db :
+image : postgres:18
+healthcheck :
+test : [ "CMD-SHELL" , "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}" ]
+interval : 10s
+retries : 5
+start_period : 30s
+timeout : 10s
+Compose creates services in dependency order. db and redis are created before web .
+Compose waits for healthchecks to pass on dependencies marked with service_healthy . db is expected to be "healthy" (as indicated by healthcheck ) before web is created.
+restart: true ensures that if db is updated or restarted due to an explicit Compose operation, for example docker compose restart , the web service is also restarted automatically, ensuring it re-establishes connections or dependencies correctly.
+The healthcheck for the db service uses the pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB} command to check if the PostgreSQL database is ready. The service is retried every 10 seconds, up to 5 times.
+Compose also removes services in dependency order. web is removed before db and redis .
+Reference information
+depends_on
+healthcheck
+Edit this page
+Request changes
+Table of contents
+Control startup
+Example
+Reference information
+{
+if (!open && this.returnFocus) {
+const target = this.returnFocus;
+this.returnFocus = null;
+this.$nextTick(() => {
+if (!this.$store.gordon.isOpen && !document.querySelector('dialog[open]')) target.focus({ preventScroll: true });
+});
+}
+});
+}
+}" :class="{ 'ask-dock--hidden': $store.gordon.isOpen }" data-pagefind-ignore x-cloak>
+Ask a question about Docker
+Ask Docker
+Get started
+Install Docker
+Learn
+Products
+Sandboxes
+AI Governance
+Hardened Images
+Hub
+Desktop
+Offload
+Reference
+CLI reference
+Compose file
+Engine API
+Dockerfile
+All reference
+Company
+Docker.com
+Pricing
+About us
+Support
+llms.txt
+llms-full.txt
+Cookies Settings
+Terms of Use
+Status
+Legal Copyright © 2013-2026 Docker Inc. All rights reserved.
+Automated traffic detection

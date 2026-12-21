@@ -1,0 +1,23 @@
+{
+ "crossref": {
+  "doi": "10.1109/ojies.2024.3352265",
+  "title": "EV Smart Charging in Distribution Grids–Experimental Evaluation Using Hardware in the Loop Setup",
+  "authors": [
+   "Yu",
+   "De Herdt",
+   "Shekhar",
+   "Mouli",
+   "Bauer"
+  ],
+  "year": 2024,
+  "venue": "IEEE Open Journal of the Industrial Electronics Society",
+  "abstract": ""
+ },
+ "via": [
+  "A074forward"
+ ],
+ "source": "https://ieeexplore.ieee.org/ielx7/8782706/8955964/10387706.pdf",
+ "resolved": "https://ieeexplore.ieee.org/ielx7/8782706/8955964/10387706.pdf",
+ "time": "2026-12-20T21:28:01.302592+01:00",
+ "sha256": "dd4df17ccfa7977d3d1bacc4a096da5c4036760af396fefad018a3791f73f5c6"
+}

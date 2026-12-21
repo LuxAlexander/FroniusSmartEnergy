@@ -1,0 +1,23 @@
+{
+ "crossref": {
+  "doi": "10.3390/smartcities7060156",
+  "title": "Power Management Approach of Hybrid Energy Storage System for Electric Vehicle Charging Stations",
+  "authors": [
+   "Fekih Hassen",
+   "Schoppik",
+   "Schiegg",
+   "Gerl"
+  ],
+  "year": 2024,
+  "venue": "Smart Cities",
+  "abstract": "The applicability of Hybrid Energy Storage Systems (HESSs) has been shown in multiple application fields, such as Charging Stations (CSs), grid services, and microgrids. HESSs consist of an integration of two or more single Energy Storage Systems (ESSs) to combine the benefits of each ESS and improve the overall system performance. In this work, we propose a novel power management controller called the Hybrid Controller for the efficient HESS’s charging and discharging, considering the State of Charge (SoC) of the HESS and the dynamic supply and load. The Hybrid Controller optimises the use of the HESS, i.e., minimises the amount of energy drawn from and discharged to the grid, thus utilising and prioritising the provided Photovoltaic (PV) power. The performance of our proposal was assessed via simulation using various evaluation metrics, i.e., Autarky, charge/discharge cycle, and Self-Consumption (SC), where we defined 24 scenarios in different locations in Germany."
+ },
+ "via": [
+  "EMS0",
+  "prior"
+ ],
+ "source": "https://www.mdpi.com/2624-6511/7/6/156/pdf?version=1734952640",
+ "resolved": "https://mdpi-res.com/d_attachment/smartcities/smartcities-07-00156/article_deploy/smartcities-07-00156.pdf",
+ "time": "2026-12-20T21:28:06.487056+01:00",
+ "sha256": "cd93753c3b80e7849be5b2a23b2fb3f6c84990004f1d2892884b9d537dc03d34"
+}

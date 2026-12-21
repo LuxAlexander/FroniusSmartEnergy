@@ -1,0 +1,285 @@
+OCPP Server :: Open Energy Management System
+Open Energy Management System
+Open Energy Management System
+Introduction
+Getting Started
+Core concepts & terminology
+OpenEMS Edge
+Architecture
+Configuration
+Nature
+Battery API
+Battery-Inverter API
+Controller API
+Electric Vehicle Supply Equipment (EVSE) Api
+ESS (Energy Storage System)
+EVCS (Electric Vehicle Charging Station)
+I/O (Digital or Analog Input/Output)
+Meter API
+OpenEMS Edge Heat Api
+OpenEMS Energy API
+Predictor
+Scheduler
+Thermometer
+Time-Of-Use Tariff API
+Timedata
+Weather API
+Scheduler
+All-Alphabetically
+Daily
+Fixed Order
+JSCalendar
+Controller
+Asymmetric Balancing Cos-Phi
+Asymmetric Fix Reactive Power
+Asymmetric Peak-Shaving
+Asymmetric Phase Rectification
+Channel-Threshold
+CHP control via State-of-Charge (SoC)
+Clever-PV
+Controller Ess Step SoC
+Cycle Controller
+Debug Log
+Detailed Debug Log
+ESS (Energy Storage System) Single Controller
+ESS AC-Island
+ESS Active Power Voltage Characteristic
+ESS Balancing
+ESS Delay Charge
+ESS Delayed Sell-To-Grid
+ESS Emergency Capacity Reserve
+ESS Fast Frequency Reserve
+ESS Fix State Of Charge
+ESS Grid Optimized Charge
+ESS Limit Total Discharge
+ESS Linear Power Band
+ESS Minimum Discharge Period
+ESS Reactive Power Voltage Characteristic
+ESS Sell-To-Grid Limit
+ESS SoH Cycle Controller
+ESS Standby
+ESS Time-of-Use Tariff
+ESS §14a EnWG Controller
+EVCS
+EVCS Fix Active Power
+EVSE Controllers
+Generic JsonLogic
+High-Load Timeslot
+Hybrid-Ess Surplus-Feed-To-Grid Controller
+IO Alarm
+IO Analog Controller
+IO Channel-Single-Threshold
+IO Fix Digital Output
+IO Heating Element
+IO Heating Room
+IO SG-Ready Heat Pump
+Ortsnetz-Auslastung
+PV-Inverter Fix Power Limit
+PV-Inverter Sell-To-Grid limit
+Symmetric Balancing Schedule
+Symmetric Fix Active Power
+Symmetric Fix Reactive Power
+Symmetric Limit Active Power
+Symmetric Peak-Shaving
+Symmetric Random-Power
+Symmetric Timeslot Peak-Shaving
+Bridge
+HTTP Bridge
+M-Bus Bridge
+Modbus Bridge
+MQTT Bridge
+OneWire Bridge
+Device & Service
+ABB B23 M-Bus Meter
+ABL eM4 charging station
+ABL OCPP Charging Station
+Abstract Bender Charge Point
+ADS-TEC StoraXe Energy Storage System
+Aircooling Seifert
+Alpitronic Hypercharger
+Ambibox ambiCHARGE Home
+Artemes AM-2 Meter
+Askoma Heating Element
+B-Control / TQ-Systems EM300 Meter
+BGE-TECH DRT428M-2 Meter
+Blue E Plus Cooling Unit
+BMW Battery
+Bosch BPT-S 5 Hybrid
+Braiins OS Bitcoin Miner
+BYD Battery-Box Commercial C130
+Camille Bauer APLUS Meter
+Carlo Gavazzi Electricity Meters
+Chint Energy Meters
+Discovergy Smart Meter
+Eastron / Microcare SDM Meters
+Edge-2-Edge
+ESS Power - Power Distribution
+EVSE Charge-Point Alfen
+EVSE Electric-Vehicle Generic
+FENECON Commercial 40 AC/DC/Hybrid
+FENECON Commercial Battery
+FENECON DESS
+FENECON Home Battery
+FENECON Mini 3-3 | 3-6
+FENECON Pro 9-12
+Filipowski (F&F) Analog Output MR-AO-1
+Fronius
+Go-e Charger Home Charging Station
+Go-e Gemini Charging Station
+GoodWe ET and BT-Series Hybrid Inverters
+GPIO (General Purpose Input/Output)
+Hager ECR380D Meter
+Hardy Barth Charging Stations
+Heidelberg Connect Charging Station
+Heidelberg Wallbox Energy Control Charging Station
+Hekatron Fire Alarm System
+Huawei
+Hydac Fluid Cooling
+IES KeyWatt Charging Station
+Janitza Energy Meters
+Jumo HydroTrans S20
+KACO blueplanet gridsave
+KACO blueplanet hybrid 10.0 TL3
+KACO blueplanet PV inverter
+Katek EDCOM Library
+KDK 420506PRO20-U (2PU CT) Professional Meter
+KEBA KeContact Charging Station
+KMtronic Modbus Relay Board
+KOSTAL Inverters
+KOSTAL Solar Electric
+Mennekes Charging Station
+my-PV Heating element
+Off-Grid Switch (Emergency Power Switch)
+OneWire Thermometer
+OpenDTU Meter
+OpenWB Series2 Charging Station
+Phoenix Contact EEM-MB370-24DC Meter
+Phoenix Contact PLCnext
+Plexlog Datalogger
+PQ-Plus UMD96 / UMD97 Power Meters
+Protection Relay Tele Haase
+Pylontech Powercube M2 Battery
+REFU Battery Inverter
+RevolutionPi DigitalIO Module
+Samsung ESS
+SAX Power ESS
+Schneider Acti9 Smartlink Meter
+Shelly WiFi Relay Switch
+Siemens Energy Meters
+Siemens LOGO! Programmable Logic Controller
+Sinexcel Battery Inverter
+SMA
+Socomec Energy Meters
+Solar-Log
+SolarEdge PV Inverter + Grid-Meter + Hybrid Inverters
+Soltaro Battery Rack
+Spelsberg SMART PRO charging station (BETA)
+Sungrow Energy Storage System and PV-Inverter
+System FENECON
+Tesla Powerwall 2
+Victron Battery Inverter
+Vigilex VIGI-DT1 Multi-Gas & Environmental Sensor
+Virtual Meters
+Voltie Charging Station
+WAGO Fieldbus Coupler 750-352
+Weather Open-Meteo
+Webasto Next Charging Station (BETA)
+Webasto Unite Charging Station (BETA)
+Weidmueller 525 Meter
+Weidmüller Fieldbus Coupler UR20
+Ziehl EFR4001IP Meter
+Predictors
+Long Short-Term Memory (LSTM)
+Persistence-Model
+Profile Clustering
+Regression Model Production
+Similarday-Model
+Time-of-Use-Tariffs
+Ancillary Costs
+Awattar
+Common Tariff API
+Corrently by STROMDAO
+EPEX SPOT
+EPEX SPOT / ENTSO-E
+EPEX SPOT / SMARD
+EWS Schönau
+Groupe-E
+LUOX Energy
+Manually Configurable
+rabot.charge
+Stadtwerk Hassfurt
+Swisspower
+Tibber
+Timedata
+InfluxDB
+RRD4J
+Core Services
+Electric Vehicle Charging Station OCPP Common
+ESS Cluster
+EVCS Cluster
+EVCS Core
+Generic Energy Storage System
+OCPP Server
+OpenEMS Energy
+PV-Inverter Cluster
+Simulated OpenEMS Components
+User Event Manager
+Implementing a Device
+Build OpenEMS Edge
+Deploy
+Deploy on Debian/Ubuntu
+Deploy to Docker
+OpenEMS UI
+Setup IDE
+Architecture
+Build OpenEMS UI
+Implementing a UI Widget
+Flat-Widget
+Modal-Widget
+Chart
+Deploy
+Deploy UI to Docker
+Set up the nginx web server for OpenEMS UI
+OpenEMS Backend
+Architecture
+Backend-to-Backend
+Metadata
+Timedata
+Service
+Metadata File
+Metadata Odoo
+Timedata Aggregated InfluxDB
+Timedata Dummy
+Timedata InfluxDB
+Deploy
+Deploy on Debian/Ubuntu
+Deploy to Docker
+Component Communication
+Simulation
+Live-Demo on Gitpod
+Real-Time Simulation
+UI History Simulation
+Developer Guide
+Overview
+IDE Setup
+Eclipse
+IntelliJ
+Coding Guidelines
+Documentation
+Javadoc
+Open Energy Management System
+latest
+Open Energy Management System
+latest
+Open Energy Management System
+OpenEMS Edge
+Core Services
+OCPP Server
+Edit this Page
+OCPP Server
+The OCPP Server is implementing a central management system.
+The server maintains connections to the EVCS’s, i.e.
+connects to the charging stations
+distributes their information to each EVCS component
+send commands to the charging stations
+Source Code

@@ -1,0 +1,38 @@
+﻿ID;Thema;Titel;DOI;Volltext;Datei;Zweitfassung
+A001;OCPP;OCPP Interoperability: A Unified Future of Charging;https://doi.org/10.3390/wevj15050191;lokal;../2026-12-20-A/OCPP/A001.pdf;
+A004;OCPP;OCPP in the spotlight: threats and countermeasures for electric vehicle charging infrastructures 4.0;https://doi.org/10.1007/s10207-023-00698-8;lokal;../2026-12-20-A/OCPP/A004.pdf;
+A005;OCPP;Implementation of OCCP Protocol for Electric Vehicle Charging Infrastructure;https://doi.org/10.51976/ijari.1012210;lokal;OCPP/A005.pdf;
+A010;PV;EV Smart-Charging Strategy for Power Management in Distribution Grid with High Penetration of Distributed Generation;https://doi.org/10.3390/en17215394;lokal;../2026-12-20-A/PV/A010.pdf;
+A011;OCPP;The simulation of interconnection of the vehicle model and the charging station on the basis of realization open charge point protocol;https://doi.org/10.32703/2617-9040-2020-35-14;lokal;OCPP/A011.pdf;
+A018;OCPP;Enabling EV Roaming Through Cascading WebSockets in OCPP 1.6;https://doi.org/10.18280/jesa.560311;lokal;OCPP/A018.pdf;
+A020;OCPP;From the cloud to your basement: Can New Communication Protocols Solve the Interoperability Roadblocks in Residential Demand Flexibility?;https://doi.org/10.20357/b74s51;lokal;../2026-12-20-A/OCPP/A020.pdf;
+A024;OCPP;Automatic Generation of Charging Point's Digital Twin for Virtual Commissioning of Their Automation Systems;https://doi.org/10.1109/ojies.2022.3230214;lokal;../2026-12-20-A/OCPP/A024.pdf;
+A040;EMS-Vergleich;An adapter-based architecture for evaluating candidate solutions in energy system scheduling;https://doi.org/10.1186/s42162-022-00246-z;lokal;../2026-12-20-A/EMS-Vergleich/A040.pdf;
+A042;EMS-Vergleich;The Role of Open-Source Software in the Energy Sector;https://doi.org/10.3390/en16165855;lokal;../2026-12-20-A/EMS-Vergleich/A042.pdf;
+A044;EMS-Vergleich;Systematic Review of Software and Algorithms for the Implementation of Renewable Energy Communities (RECs);https://doi.org/10.3390/en19163718;lokal;../2026-12-20-A/EMS-Vergleich/A044.pdf;
+A045;EMS-Vergleich;An ICT architecture for enabling ancillary services in Distributed Renewable Energy Sources based on the SGAM framework;https://doi.org/10.1186/s42162-022-00189-5;lokal;../2026-12-20-A/EMS-Vergleich/A045.pdf;
+A050;PV;Electric Vehicles Charging Using Photovoltaic Energy Surplus: A Framework Based on Blockchain;https://doi.org/10.3390/en16062694;lokal;../2026-12-20-A/PV/A050.pdf;
+A051;PV;Performance of a campus photovoltaic electric vehicle charging station in a temperate climate;https://doi.org/10.1016/j.solener.2018.12.005;lokal;FH/PV/A051.pdf;
+A052;PV;Deep reinforcement learning control of electric vehicle charging in the presence of photovoltaic generation;https://doi.org/10.1016/j.apenergy.2021.117504;lokal;FH/PV/A052.pdf;
+A058;PV;Modeling of a Photovoltaic-Powered Electric Vehicle Charging Station with Vehicle-to-Grid Implementation;https://doi.org/10.3390/en10010004;lokal;../2026-12-20-A/PV/A058.pdf;
+A068;PV;Optimal PV-EV sizing at solar powered workplace charging stations with smart charging schemes considering self-consumption and self-sufficiency balance;https://doi.org/10.1016/j.apenergy.2021.118139;lokal;PV/A068.pdf;
+A069;PV;Charging Electric Vehicles from Photovoltaic Systems—Statistical Analyses of the Small Photovoltaic Farm Operation;https://doi.org/10.3390/en15062137;lokal;../2026-12-20-A/PV/A069.pdf;
+A073;Regelung-Test;Adaptive Charging Networks: A Framework for Smart Electric Vehicle Charging;https://doi.org/10.1109/tsg.2021.3074437;lokal;../2026-12-20-A/Regelung-Test/A073.pdf;
+A074;Regelung-Test;Large Scale Smart Charging of Electric Vehicles in Practice;https://doi.org/10.3390/en13020298;lokal;../2026-12-20-A/Regelung-Test/A074.pdf;
+A076;Regelung-Test;Development of a Hardware-in-The-Loop Testbed for a Decentralized, Data-Driven Electric Vehicle Charging Control Algorithm;https://doi.org/10.1109/tia.2024.3384480;lokal;FH/Regelung-Test/A076.pdf;Regelung-Test/A076.pdf
+A079;PV;Evaluation of smart charging for electric vehicle-to-building integration: A case study;https://doi.org/10.1016/j.apenergy.2020.114803;lokal;../2026-12-20-A/PV/A079.pdf;
+A080;Regelung-Test;Development and Implementation of a Smart Charging System for Electric Vehicles Based on the ISO 15118 Standard;https://doi.org/10.3390/en17123045;lokal;../2026-12-20-A/Regelung-Test/A080.pdf;
+A084;Regelung-Test;A Real-Time Cosimulation Testbed for Electric Vehicle Charging and Smart Grid Security;https://doi.org/10.1109/msec.2023.3247374;lokal;FH/Regelung-Test/A084.pdf;
+A093;Regelung-Test;Real-world study for the optimal charging of electric vehicles;https://doi.org/10.1016/j.egyr.2019.12.008;lokal;FH/Regelung-Test/A093.pdf;
+A100;Regelung-Test;Data-driven smart charging for heterogeneous electric vehicle fleets;https://doi.org/10.1016/j.egyai.2020.100007;lokal;FH/Regelung-Test/A100.pdf;
+A108;Nutzer;Do incentives make a difference? Understanding smart charging program adoption for electric vehicles;https://doi.org/10.1016/j.trc.2023.104123;lokal;../2026-12-20-A/Nutzer/A108.pdf;
+A116;Regelung-Test;Electric Vehicles’ User Charging Behaviour Simulator for a Smart City;https://doi.org/10.3390/en12081470;lokal;../2026-12-20-A/Regelung-Test/A116.pdf;
+A123;Nutzer;How to integrate users into smart charging – A critical and systematic review;https://doi.org/10.1016/j.erss.2023.103113;lokal;FH/Nutzer/A123.pdf;
+A126;Nutzer;Smart home charging of electric vehicles using a digital platform;https://doi.org/10.1016/j.segy.2023.100118;lokal;FH/Nutzer/A126.pdf;
+A129;Docker;An introduction to Docker for reproducible research;https://doi.org/10.1145/2723872.2723882;lokal;../2026-12-20-A/Docker/A129.pdf;
+A136;Docker;A Framework for the Preservation of a Docker Container;https://doi.org/10.2218/ijdc.v12i2.509;lokal;../2026-12-20-A/Docker/A136.pdf;
+A153;OCPP;Evaluation of Various Home Charging Systems for Electrical Protection and Data Communications;https://doi.org/10.5109/7236892;lokal;FH/OCPP/A153.pdf;
+A157;Regelung-Test;Electric Vehicle Charging Sessions Generator Based on Clustered Driver Behaviors;https://doi.org/10.3390/wevj14020037;lokal;../2026-12-20-A/Regelung-Test/A157.pdf;
+A164;Regelung-Test;A System for the Efficient Charging of EV Fleets;https://doi.org/10.3390/wevj14120335;lokal;../2026-12-20-A/Regelung-Test/A164.pdf;
+A167;EMS-Vergleich;Semantic middleware for demand response systems: Enhancing data interoperability in green electricity management for manufacturing;https://doi.org/10.1016/j.compind.2025.104354;lokal;FH/EMS-Vergleich/A167.pdf;
+A168;EMS-Vergleich;Open innovation in industrial demand response: A computing continuum approach to overcoming technological barriers;https://doi.org/10.1016/j.joitmc.2025.100678;lokal;FH/EMS-Vergleich/A168.pdf;

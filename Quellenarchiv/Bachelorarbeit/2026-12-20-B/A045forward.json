@@ -1,0 +1,142 @@
+{
+ "url": "https://api.openalex.org/works?per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cbest_oa_location&filter=cites%3AW4280613471",
+ "time": "2026-12-20T21:26:34.800374+01:00",
+ "count": 7,
+ "results": [
+  {
+   "id": "https://openalex.org/W7167711140",
+   "doi": "https://doi.org/10.1016/j.ref.2026.100898",
+   "title": "Advancing Grid Integration: A Comprehensive Review of Key Research Areas in TSO-DSO Coordination",
+   "publication_year": 2026,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4414650773",
+   "doi": "https://doi.org/10.3390/su17198805",
+   "title": "Drivers and Barriers for Sustainable Design Adoption in Creative Economy Enterprises: A Corporate Strategy Perspective",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.3390/su17198805",
+    "doi": "https://doi.org/10.3390/su17198805",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/su17198805",
+    "pdf_url": "https://www.mdpi.com/2071-1050/17/19/8805/pdf?version=1759248050",
+    "source": {
+     "id": "https://openalex.org/S10134376",
+     "display_name": "Sustainability",
+     "issn_l": "2071-1050",
+     "issn": [
+      "2071-1050"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sustainability",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4323314062",
+   "doi": "https://doi.org/10.3390/en16052489",
+   "title": "SGAM-Based Analysis for the Capacity Optimization of Smart Grids Utilizing e-Mobility: The Use Case of Booking a Charge Session",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "doi:10.3390/en16052489",
+    "doi": "https://doi.org/10.3390/en16052489",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en16052489",
+    "pdf_url": "https://www.mdpi.com/1996-1073/16/5/2489/pdf?version=1678092282",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4377693070",
+   "doi": "https://doi.org/10.1007/s41870-023-01280-0",
+   "title": "An ICT architecture for Smart Local Councils: a Mauritian case study",
+   "publication_year": 2023,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4317826763",
+   "doi": "https://doi.org/10.1109/rest54687.2022.10022459",
+   "title": "Formal modelling of the electricity balancing responsibility",
+   "publication_year": 2022,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4386710998",
+   "doi": "https://doi.org/10.4018/978-1-7998-8638-9.ch008",
+   "title": "ICT and Renewable Energy: A Way Forward to Secure New Generation",
+   "publication_year": 2023,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4410897883",
+   "doi": "https://doi.org/10.1007/978-3-031-88294-4_41",
+   "title": "The Application of Big Data Analysis in Optimization and Performance Improvement of Elevator DCS Control System",
+   "publication_year": 2025,
+   "best_oa_location": null
+  }
+ ]
+}

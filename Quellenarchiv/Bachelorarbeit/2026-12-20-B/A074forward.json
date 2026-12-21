@@ -1,0 +1,1928 @@
+{
+ "url": "https://api.openalex.org/works?per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cbest_oa_location&filter=cites%3AW2999194852",
+ "time": "2026-12-20T21:26:34.008733+01:00",
+ "count": 48,
+ "results": [
+  {
+   "id": "https://openalex.org/W3186956070",
+   "doi": "https://doi.org/10.1016/j.est.2021.102940",
+   "title": "Review of electric vehicle energy storage and management system: Standards, issues, and challenges",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "pmh:oai:generic.eprints.org:91008",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://irep.iium.edu.my/91008/1/91008_Review%20of%20electric%20vehicle%20energy%20storage.pdf",
+    "pdf_url": "http://irep.iium.edu.my/91008/2/91008_Review%20of%20electric%20vehicle%20energy%20storage_SCOPUS.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400713",
+     "display_name": "The International Islamic University Malaysia Repository (The International Islamic University Malaysia)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4164984",
+     "host_organization_name": "International Islamic University Malaysia",
+     "host_organization_lineage": [
+      "https://openalex.org/I4164984"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3155917939",
+   "doi": "https://doi.org/10.1016/j.rser.2021.111060",
+   "title": "Active integration of electric vehicles into distribution grids: Barriers and frameworks for flexibility services",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.rser.2021.111060",
+    "doi": "https://doi.org/10.1016/j.rser.2021.111060",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.rser.2021.111060",
+    "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S1364032121003488",
+    "source": {
+     "id": "https://openalex.org/S68497187",
+     "display_name": "Renewable and Sustainable Energy Reviews",
+     "issn_l": "1364-0321",
+     "issn": [
+      "1364-0321",
+      "1879-0690"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": "Renewable and Sustainable Energy Reviews",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3049309800",
+   "doi": "https://doi.org/10.3390/en13164231",
+   "title": "Data-Driven Charging Demand Prediction at Public Charging Stations Using Supervised Machine Learning Regression Methods",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.3390/en13164231",
+    "doi": "https://doi.org/10.3390/en13164231",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en13164231",
+    "pdf_url": "https://www.mdpi.com/1996-1073/13/16/4231/pdf?version=1597565202",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3025488208",
+   "doi": "https://doi.org/10.1016/j.scs.2020.102238",
+   "title": "Different charging infrastructures along with smart charging strategies for electric vehicles",
+   "publication_year": 2020,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W3114707570",
+   "doi": "https://doi.org/10.1049/pel2.12013",
+   "title": "A review: Energy storage system and balancing circuits for electric vehicle application",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.1049/pel2.12013",
+    "doi": "https://doi.org/10.1049/pel2.12013",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1049/pel2.12013",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/pel2.12013",
+    "source": {
+     "id": "https://openalex.org/S28122330",
+     "display_name": "IET Power Electronics",
+     "issn_l": "1755-4535",
+     "issn": [
+      "1755-4535",
+      "1755-4543"
+     ],
+     "is_oa": false,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-2",
+      "norway-1",
+      "oarl",
+      "poland-70",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310311714",
+     "host_organization_name": "Institution of Engineering and Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311714"
+     ],
+     "host_organization_lineage_names": [
+      "Institution of Engineering and Technology"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IET Power Electronics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3170539225",
+   "doi": "https://doi.org/10.1016/j.rser.2021.111290",
+   "title": "Towards data-driven energy communities: A review of open-source datasets, models and tools",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "pmh:oai:lirias2repo.kuleuven.be:123456789/676301",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://lirias.kuleuven.be/handle/123456789/676301",
+    "pdf_url": "https://lirias.kuleuven.be/retrieve/89085332-910d-44be-a536-84f6598c2ad6",
+    "source": {
+     "id": "https://openalex.org/S4306401954",
+     "display_name": "Lirias (KU Leuven)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I99464096",
+     "host_organization_name": "KU Leuven",
+     "host_organization_lineage": [
+      "https://openalex.org/I99464096"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Renewable and Sustainable Energy Reviews, vol. 148, Art.No. 111290",
+    "raw_type": "info:eu-repo/semantics/article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3031136007",
+   "doi": "https://doi.org/10.1186/s42162-020-0103-1",
+   "title": "Mind the gap- open communication protocols for vehicle grid integration",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.1186/s42162-020-0103-1",
+    "doi": "https://doi.org/10.1186/s42162-020-0103-1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1186/s42162-020-0103-1",
+    "pdf_url": "https://energyinformatics.springeropen.com/track/pdf/10.1186/s42162-020-0103-1",
+    "source": {
+     "id": "https://openalex.org/S3035173479",
+     "display_name": "Energy Informatics",
+     "issn_l": "2520-8942",
+     "issn": [
+      "2520-8942"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energy Informatics",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7118337711",
+   "doi": "https://doi.org/10.1002/cey2.70163",
+   "title": "Dry‐Processed Graphite Electrodes Enabling Ultra‐High Areal Capacity and Stable Fast‐Charging Performance",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.1002/cey2.70163",
+    "doi": "https://doi.org/10.1002/cey2.70163",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/cey2.70163",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cey2.70163",
+    "source": {
+     "id": "https://openalex.org/S4210201120",
+     "display_name": "Carbon Energy",
+     "issn_l": "2637-9368",
+     "issn": [
+      "2637-9368",
+      "2096-9570"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "oarl",
+      "poland-20",
+      "russia-white-list-1",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Carbon Energy",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4407423389",
+   "doi": "https://doi.org/10.3390/en18040854",
+   "title": "Electric Vehicles and Energy Communities: Vehicle-to-Grid Opportunities and a Sustainable Future",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.3390/en18040854",
+    "doi": "https://doi.org/10.3390/en18040854",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en18040854",
+    "pdf_url": "https://www.mdpi.com/1996-1073/18/4/854/pdf?version=1739340742",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4390692076",
+   "doi": "https://doi.org/10.1109/ojies.2024.3352265",
+   "title": "EV Smart Charging in Distribution Grids–Experimental Evaluation Using Hardware in the Loop Setup",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.1109/ojies.2024.3352265",
+    "doi": "https://doi.org/10.1109/ojies.2024.3352265",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1109/ojies.2024.3352265",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/8782706/8955964/10387706.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210227635",
+     "display_name": "IEEE Open Journal of the Industrial Electronics Society",
+     "issn_l": "2644-1284",
+     "issn": [
+      "2644-1284"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "oarl",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Open Journal of the Industrial Electronics Society",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3142884085",
+   "doi": "https://doi.org/10.3390/su13074003",
+   "title": "Machine Learning Based Vehicle to Grid Strategy for Improving the Energy Performance of Public Buildings",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/su13074003",
+    "doi": "https://doi.org/10.3390/su13074003",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/su13074003",
+    "pdf_url": "https://www.mdpi.com/2071-1050/13/7/4003/pdf?version=1617940130",
+    "source": {
+     "id": "https://openalex.org/S10134376",
+     "display_name": "Sustainability",
+     "issn_l": "2071-1050",
+     "issn": [
+      "2071-1050"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sustainability",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4416703728",
+   "doi": "https://doi.org/10.1016/j.rser.2025.116427",
+   "title": "Conditional connection agreements for electric vehicle charging: Review, design, and implementation of solutions for the low-voltage power distribution grid",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.rser.2025.116427",
+    "doi": "https://doi.org/10.1016/j.rser.2025.116427",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.rser.2025.116427",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S68497187",
+     "display_name": "Renewable and Sustainable Energy Reviews",
+     "issn_l": "1364-0321",
+     "issn": [
+      "1364-0321",
+      "1879-0690"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Renewable and Sustainable Energy Reviews",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4406692630",
+   "doi": "https://doi.org/10.1016/j.segan.2025.101626",
+   "title": "Increasing hosting capacity of low-voltage distribution network using smart charging based on local and dynamic capacity limits",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.segan.2025.101626",
+    "doi": "https://doi.org/10.1016/j.segan.2025.101626",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.segan.2025.101626",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2493549543",
+     "display_name": "Sustainable Energy Grids and Networks",
+     "issn_l": "2352-4677",
+     "issn": [
+      "2352-4677"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sustainable Energy, Grids and Networks",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7222414240",
+   "doi": "https://doi.org/10.22266/ijies2026.1130.51",
+   "title": "Enhanced Multi-criteria Decision-making Framework for Hybrid Super-capacitor Selection in Electric Vehicles using FWZIC and Fuzzy MULTIMOORA",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "doi:10.22266/ijies2026.1130.51",
+    "doi": "https://doi.org/10.22266/ijies2026.1130.51",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.22266/ijies2026.1130.51",
+    "pdf_url": "https://doi.org/10.22266/ijies2026.1130.51",
+    "source": {
+     "id": "https://openalex.org/S2764379787",
+     "display_name": "International journal of intelligent engineering and systems",
+     "issn_l": "1882-708X",
+     "issn": [
+      "1882-708X",
+      "2185-310X",
+      "2185-3118"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "poland-40",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4365922016",
+     "host_organization_name": "Intelligent Networks and Systems Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4365922016"
+     ],
+     "host_organization_lineage_names": [
+      "Intelligent Networks and Systems Society"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Intelligent Engineering and Systems",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4409095043",
+   "doi": "https://doi.org/10.1016/j.ijepes.2025.110604",
+   "title": "Enabling charging point operators for participation in congestion markets",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.ijepes.2025.110604",
+    "doi": "https://doi.org/10.1016/j.ijepes.2025.110604",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.ijepes.2025.110604",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S168377509",
+     "display_name": "International Journal of Electrical Power & Energy Systems",
+     "issn_l": "0142-0615",
+     "issn": [
+      "0142-0615",
+      "1879-3517"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-2",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Electrical Power &amp; Energy Systems",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4398630669",
+   "doi": "https://doi.org/10.1016/j.renene.2024.120703",
+   "title": "Maximizing self-sufficiency and minimizing grid interaction: Combining electric and molecular energy storage for decentralized balancing of variable renewable energy in local energy systems",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "doi:10.1016/j.renene.2024.120703",
+    "doi": "https://doi.org/10.1016/j.renene.2024.120703",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.renene.2024.120703",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S815301",
+     "display_name": "Renewable Energy",
+     "issn_l": "0960-1481",
+     "issn": [
+      "0960-1481",
+      "1879-0682"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Renewable Energy",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4408941321",
+   "doi": "https://doi.org/10.1109/access.2025.3555737",
+   "title": "Ultra Short-Term Charging Load Forecasting Based on Improved Data Decomposition and Hybrid Neural Network",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.1109/access.2025.3555737",
+    "doi": "https://doi.org/10.1109/access.2025.3555737",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1109/access.2025.3555737",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2485537415",
+     "display_name": "IEEE Access",
+     "issn_l": "2169-3536",
+     "issn": [
+      "2169-3536"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Access",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3037724025",
+   "doi": "https://doi.org/10.3390/en13123263",
+   "title": "EV Smart Charging with Advance Reservation Extension to the OCPP Standard",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.3390/en13123263",
+    "doi": "https://doi.org/10.3390/en13123263",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en13123263",
+    "pdf_url": "https://www.mdpi.com/1996-1073/13/12/3263/pdf?version=1592988935",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3009140054",
+   "doi": "https://doi.org/10.3390/wevj11010021",
+   "title": "Impact of Smart Charging for Consumers in a Real World Pilot",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.3390/wevj11010021",
+    "doi": "https://doi.org/10.3390/wevj11010021",
+    "is_oa": true,
+    "landing_page_url": "http://dx.doi.org/10.3390/wevj11010021",
+    "pdf_url": "https://www.mdpi.com/2032-6653/11/1/21/pdf?version=1585204459",
+    "source": {
+     "id": "https://openalex.org/S2913398011",
+     "display_name": "World Electric Vehicle Journal",
+     "issn_l": "2032-6653",
+     "issn": [
+      "2032-6653"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "World Electric Vehicle Journal",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4310717050",
+   "doi": "https://doi.org/10.1109/smartgridcomm52983.2022.9961027",
+   "title": "Security Threats in Electric Vehicle Charging",
+   "publication_year": 2022,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W3207114043",
+   "doi": "https://doi.org/10.1007/s42835-021-00927-x",
+   "title": "Integration Analysis of Electric Vehicle Charging Station Equipped with Solar Power Plant to Distribution Network and Protection System Design",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.1007/s42835-021-00927-x",
+    "doi": "https://doi.org/10.1007/s42835-021-00927-x",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/s42835-021-00927-x",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42835-021-00927-x.pdf",
+    "source": {
+     "id": "https://openalex.org/S50555290",
+     "display_name": "Journal of Electrical Engineering and Technology",
+     "issn_l": "1975-0102",
+     "issn": [
+      "1975-0102",
+      "2093-7423"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "kci-registered",
+      "poland-40",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Electrical Engineering &amp; Technology",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4405583096",
+   "doi": "https://doi.org/10.1016/j.jairtraman.2024.102733",
+   "title": "Charge-discharge coupling strategy for dispatching problems with electric tractors at airports",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2408.14746",
+    "doi": "https://doi.org/10.48550/arxiv.2408.14746",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2408.14746",
+    "pdf_url": "https://arxiv.org/pdf/2408.14746",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3135943470",
+   "doi": "https://doi.org/10.3390/smartcities4010023",
+   "title": "Communication Vulnerabilities in Electric Mobility HCP Systems: A Semi-Quantitative Analysis",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/smartcities4010023",
+    "doi": "https://doi.org/10.3390/smartcities4010023",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/smartcities4010023",
+    "pdf_url": "https://www.mdpi.com/2624-6511/4/1/23/pdf?version=1616569036",
+    "source": {
+     "id": "https://openalex.org/S4210184358",
+     "display_name": "Smart Cities",
+     "issn_l": "2624-6511",
+     "issn": [
+      "2624-6511"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Smart Cities",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3172942434",
+   "doi": "https://doi.org/10.3390/wevj12020082",
+   "title": "Flexible Charging of Electric Vehicles: Results of a Large-Scale Smart Charging Demonstration",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/wevj12020082",
+    "doi": "https://doi.org/10.3390/wevj12020082",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/wevj12020082",
+    "pdf_url": "https://www.mdpi.com/2032-6653/12/2/82/pdf?version=1622273492",
+    "source": {
+     "id": "https://openalex.org/S2913398011",
+     "display_name": "World Electric Vehicle Journal",
+     "issn_l": "2032-6653",
+     "issn": [
+      "2032-6653"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "World Electric Vehicle Journal",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3195278972",
+   "doi": "https://doi.org/10.3390/en14165027",
+   "title": "Analysis of Scenarios for the Insertion of Electric Vehicles in Conjunction with a Solar Carport in the City of Curitiba, Paraná—Brazil",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/en14165027",
+    "doi": "https://doi.org/10.3390/en14165027",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en14165027",
+    "pdf_url": "https://www.mdpi.com/1996-1073/14/16/5027/pdf?version=1629117262",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7151026773",
+   "doi": "https://doi.org/10.70675/1195c5bez61b0z4e7az963cz47683a7f9311",
+   "title": "Electric vehicle integration into distribution systems : Considerations of user behavior and frameworks for flexibility implementation",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "pmh:oai:HAL:tel-03338497v1",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hal.science/tel-03338497v1",
+    "pdf_url": "https://theses.hal.science/tel-03338497/file/2021UPAST055_GONZALEZ_VENEGAS_archivage.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405252976",
+     "host_organization_name": "Centre pour la Communication Scientifique Directe",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405252976"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Electric power. Université Paris-Saclay, 2021. English. &#x27E8;NNT : 2021UPAST055&#x27E9;",
+    "raw_type": "info:eu-repo/semantics/doctoralThesis"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4408402320",
+   "doi": "https://doi.org/10.1109/silcon63976.2024.10910648",
+   "title": "Parameter Sizing in Bi-Directional Charging for Compact EVs",
+   "publication_year": 2024,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W3199464486",
+   "doi": "https://doi.org/10.3390/en14185786",
+   "title": "Energy Monitoring in the Wild: Platform Development and Lessons Learned from a Real-World Demonstrator",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/en14185786",
+    "doi": "https://doi.org/10.3390/en14185786",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en14185786",
+    "pdf_url": "https://www.mdpi.com/1996-1073/14/18/5786/pdf?version=1631615769",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3203767443",
+   "doi": "https://doi.org/10.3390/wevj12040168",
+   "title": "Smart Charging Needs, Wants and Demands, Charging Experiences and Opinions of EV Drivers",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/wevj12040168",
+    "doi": "https://doi.org/10.3390/wevj12040168",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/wevj12040168",
+    "pdf_url": "https://www.mdpi.com/2032-6653/12/4/168/pdf?version=1635905301",
+    "source": {
+     "id": "https://openalex.org/S2913398011",
+     "display_name": "World Electric Vehicle Journal",
+     "issn_l": "2032-6653",
+     "issn": [
+      "2032-6653"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "World Electric Vehicle Journal",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4402041133",
+   "doi": "https://doi.org/10.1109/rest59987.2024.10645481",
+   "title": "Technical Demonstration of Conditional Connection Agreements for Urban EV Charging Clusters",
+   "publication_year": 2024,
+   "best_oa_location": {
+    "id": "pmh:oai:pure.atira.dk:publications/8d34960d-7103-456d-b0f8-7ea0688fe0f7",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://orbit.dtu.dk/en/publications/8d34960d-7103-456d-b0f8-7ea0688fe0f7",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400705",
+     "display_name": "Technical University of Denmark, DTU Orbit (Technical University of Denmark, DTU)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I96673099",
+     "host_organization_name": "Technical University of Denmark",
+     "host_organization_lineage": [
+      "https://openalex.org/I96673099"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Unterluggauer , T , Sevdari , K &amp; Marinelli , M 2024 , Technical demonstration of conditional connection agreements for urban EV charging clusters . in Proceedings of 2024 International Conference on Renewable Energies and Smart Technologies (REST) . IEEE , 2024 International Conference on Renewable Energies and Smart Technologies , Prishtina, Kosova , 27/06/2024 . https://doi.org/10.1109/REST59987.2024.10645481",
+    "raw_type": "contributionToPeriodical"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4409097391",
+   "doi": "https://doi.org/10.1109/sceecs64059.2025.10940406",
+   "title": "Real-Time Performance Assessment of Electric Vehicle Charging Stations with RTDS",
+   "publication_year": 2025,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4206327409",
+   "doi": "https://doi.org/10.3390/app12020904",
+   "title": "Toward Efficient Mobile Electric Vehicle Charging under Heterogeneous Battery Switching Technology",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "doi:10.3390/app12020904",
+    "doi": "https://doi.org/10.3390/app12020904",
+    "is_oa": true,
+    "landing_page_url": "https://dx.doi.org/10.3390/app12020904",
+    "pdf_url": "https://www.mdpi.com/2076-3417/12/2/904/pdf?version=1642587699",
+    "source": {
+     "id": "https://openalex.org/S4210205812",
+     "display_name": "Applied Sciences",
+     "issn_l": "2076-3417",
+     "issn": [
+      "2076-3417"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Applied Sciences",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4288420480",
+   "doi": "https://doi.org/10.1016/j.ijepes.2022.108486",
+   "title": "The role of asymmetric prediction losses in smart charging of electric vehicles",
+   "publication_year": 2022,
+   "best_oa_location": {
+    "id": "pmh:oai:bird.bcamath.org:20.500.11824/1514",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://hdl.handle.net/20.500.11824/1514",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401608",
+     "display_name": "BIRD (Basque Center for Applied Mathematics)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I2802176441",
+     "host_organization_name": "Basque Center for Applied Mathematics",
+     "host_organization_lineage": [
+      "https://openalex.org/I2802176441"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "info:eu-repo/semantics/article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4417070687",
+   "doi": "https://doi.org/10.14445/23488379/ijeee-v12i11p106",
+   "title": "Advancements in DC Fast Charging for Electric Vehicles: A Review of Architectures, Smart Charging Strategies, and Standards",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.14445/23488379/ijeee-v12i11p106",
+    "doi": "https://doi.org/10.14445/23488379/ijeee-v12i11p106",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.14445/23488379/ijeee-v12i11p106",
+    "pdf_url": "https://www.internationaljournalssrg.org/../IJEEE/2025/Volume12-Issue11/IJEEE-V12I11P106.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210198988",
+     "display_name": "International Journal of Electrical and Electronics Engineering",
+     "issn_l": "2348-8379",
+     "issn": [
+      "2348-8379",
+      "2349-9176"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4323288697",
+     "host_organization_name": "Seventh Sense Research Group",
+     "host_organization_lineage": [
+      "https://openalex.org/P4323288697"
+     ],
+     "host_organization_lineage_names": [
+      "Seventh Sense Research Group"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Electrical and Electronics Engineering",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3010564215",
+   "doi": "https://doi.org/10.3390/en13051240",
+   "title": "Plug-in Electric Vehicles for Grid Services Provision: Proposing an Operational Characterization Procedure for V2G Systems",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "doi:10.3390/en13051240",
+    "doi": "https://doi.org/10.3390/en13051240",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en13051240",
+    "pdf_url": "https://www.mdpi.com/1996-1073/13/5/1240/pdf?version=1584088267",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3216511461",
+   "doi": "https://doi.org/10.3390/app112210962",
+   "title": "Smart Electric Vehicle Charging via Adjustable Real-Time Charging Rates",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/app112210962",
+    "doi": "https://doi.org/10.3390/app112210962",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/app112210962",
+    "pdf_url": "https://www.mdpi.com/2076-3417/11/22/10962/pdf?version=1637664084",
+    "source": {
+     "id": "https://openalex.org/S4210205812",
+     "display_name": "Applied Sciences",
+     "issn_l": "2076-3417",
+     "issn": [
+      "2076-3417"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Applied Sciences",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3106621036",
+   "doi": "https://doi.org/10.1145/3408308.3427619",
+   "title": "Who's in Charge Here? Scheduling EV Charging on Dynamic Grids via Online Auctions with Soft Deadlines",
+   "publication_year": 2020,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W7110693424",
+   "doi": null,
+   "title": "System organization and operation in the context of local flexibility markets at distribution level",
+   "publication_year": 2023,
+   "best_oa_location": {
+    "id": "pmh:oai:orbilu.uni.lu:10993/60001",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://orbilu.uni.lu/handle/10993/60001",
+    "pdf_url": "https://orbilu.uni.lu/bitstream/10993/60001/1/PhD_Thesis_SPM_orbilu.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306401815",
+     "display_name": "Open Repository and Bibliography (University of Luxembourg)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I186903577",
+     "host_organization_name": "University of Luxembourg",
+     "host_organization_lineage": [
+      "https://openalex.org/I186903577"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "http://purl.org/coar/resource_type/c_db06"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4288061822",
+   "doi": "https://doi.org/10.1049/icp.2022.0744",
+   "title": "Potential benefits of scheduling electric vehicle sessions over limiting charging power",
+   "publication_year": 2022,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4239814507",
+   "doi": "https://doi.org/10.3390/books978-3-0365-1531-1",
+   "title": "Driving Sustainability through Engineering Management and Systems Engineering",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/books978-3-0365-1531-1",
+    "doi": "https://doi.org/10.3390/books978-3-0365-1531-1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/books978-3-0365-1531-1",
+    "pdf_url": "https://doi.org/10.3390/books978-3-0365-1531-1",
+    "source": {
+     "id": "https://openalex.org/S4306463611",
+     "display_name": "MDPI eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "ebook platform"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "edited-book"
+   }
+  },
+  {
+   "id": "https://openalex.org/W3196900769",
+   "doi": "https://doi.org/10.3390/en14175386",
+   "title": "Charging for Collaboration: Exploring the Dynamics of Temporal Fit in Interdependent Constellations for Innovation",
+   "publication_year": 2021,
+   "best_oa_location": {
+    "id": "doi:10.3390/en14175386",
+    "doi": "https://doi.org/10.3390/en14175386",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/en14175386",
+    "pdf_url": "https://www.mdpi.com/1996-1073/14/17/5386/pdf?version=1630320119",
+    "source": {
+     "id": "https://openalex.org/S198098182",
+     "display_name": "Energies",
+     "issn_l": "1996-1073",
+     "issn": [
+      "1996-1073"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Energies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W4409775363",
+   "doi": "https://doi.org/10.1007/978-3-031-78440-8_32",
+   "title": "Smart Vehicle Charging with Variable Step Crow Search",
+   "publication_year": 2025,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4411725798",
+   "doi": "https://doi.org/10.1109/acpee64358.2025.11041554",
+   "title": "Assessment of the Impact of Electric Vehicles' Smart Charging and V2G Strategies in the Portuguese Electricity Demand",
+   "publication_year": 2025,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4412082579",
+   "doi": "https://doi.org/10.1109/eem64765.2025.11050141",
+   "title": "Study on the Impact of Electric Vehicles' Charging in the National Load Profile: An Analysis on Portuguese Power System",
+   "publication_year": 2025,
+   "best_oa_location": null
+  },
+  {
+   "id": "https://openalex.org/W4413090619",
+   "doi": "https://doi.org/10.53894/ijirss.v8i5.8576",
+   "title": "E-maintenance innovations in electric vehicle supply equipment: Enhancing reliability and efficiency through industry 4.0",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.53894/ijirss.v8i5.8576",
+    "doi": "https://doi.org/10.53894/ijirss.v8i5.8576",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.53894/ijirss.v8i5.8576",
+    "pdf_url": "https://www.ijirss.com/index.php/ijirss/article/download/8576/1937",
+    "source": {
+     "id": "https://openalex.org/S4210240683",
+     "display_name": "International Journal of Innovative Research and Scientific Studies",
+     "issn_l": "2617-6548",
+     "issn": [
+      "2617-6548",
+      "2790-7600"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "poland-20",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4404683282",
+     "host_organization_name": "Innovative Research Publishing",
+     "host_organization_lineage": [
+      "https://openalex.org/P4404683282"
+     ],
+     "host_organization_lineage_names": [
+      "Innovative Research Publishing"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc",
+    "license_id": "https://openalex.org/licenses/cc-by-nc",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Innovative Research and Scientific Studies",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7117565931",
+   "doi": "https://doi.org/10.48047/jocaaa.2024.33.05.56",
+   "title": "A COMPREHENSIVE STUDY ON HYBRID ENERGY STORAGE SYSTEMS FOR SUSTAINABLE HYBRID ELECTRIC VEHICLES",
+   "publication_year": 2025,
+   "best_oa_location": {
+    "id": "doi:10.48047/jocaaa.2024.33.05.56",
+    "doi": "https://doi.org/10.48047/jocaaa.2024.33.05.56",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.48047/jocaaa.2024.33.05.56",
+    "pdf_url": "https://eudoxuspress.com/index.php/pub/article/download/4558/3380",
+    "source": {
+     "id": "https://openalex.org/S23262349",
+     "display_name": "Journal of Computational Analysis and Applications",
+     "issn_l": "1521-1398",
+     "issn": [
+      "1521-1398",
+      "1572-9206"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-4"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Computational Analysis and Applications",
+    "raw_type": "journal-article"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7225180677",
+   "doi": "https://doi.org/10.5821/dissertation-2117-479852",
+   "title": "Data-driven methodologies to reduce energy consumption and increase flexibility in electric scenarios",
+   "publication_year": 2026,
+   "best_oa_location": {
+    "id": "pmh:oai:www.tdx.cat:10803/698715",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hdl.handle.net/10803/698715",
+    "pdf_url": "https://www.tdx.cat/bitstream/10803/698715/1/TJMR1de1.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306401111",
+     "display_name": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4210090028",
+     "host_organization_name": "Consorci de Serveis Universitaris de Catalunya",
+     "host_organization_lineage": [
+      "https://openalex.org/I4210090028"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "TDX (Tesis Doctorals en Xarxa)",
+    "raw_type": "info:eu-repo/semantics/doctoralThesis"
+   }
+  },
+  {
+   "id": "https://openalex.org/W7239959264",
+   "doi": null,
+   "title": "Akıllı şebeke altyapısı ile yenilenebilir enerji santrallerinin şebeke entegrasyonu ve koruma sistemi dizaynı",
+   "publication_year": 2020,
+   "best_oa_location": {
+    "id": "pmh:c00f8aa0-7555-4da2-8565-3c2a8adda7ce",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://avesis.yildiz.edu.tr/advisingTheses/details/c00f8aa0-7555-4da2-8565-3c2a8adda7ce/oai",
+    "pdf_url": "https://avesis.yildiz.edu.tr/file?id=1d51829d-5d81-4754-8d62-a50362674854",
+    "source": {
+     "id": "https://openalex.org/S7407055331",
+     "display_name": "Yildiz Technical University - AVESIS",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4101805",
+     "host_organization_name": "Yıldız Technical University",
+     "host_organization_lineage": [
+      "https://openalex.org/I4101805"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "info:eu-repo/semantics/doctoralThesis"
+   }
+  }
+ ]
+}

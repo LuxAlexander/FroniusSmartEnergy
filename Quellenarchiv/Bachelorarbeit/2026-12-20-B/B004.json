@@ -1,0 +1,23 @@
+{
+ "crossref": {
+  "doi": "10.3390/wevj12020082",
+  "title": "Flexible Charging of Electric Vehicles: Results of a Large-Scale Smart Charging Demonstration",
+  "authors": [
+   "Bons",
+   "Buatois",
+   "Schuring",
+   "Geerts",
+   "van den Hoed"
+  ],
+  "year": 2021,
+  "venue": "World Electric Vehicle Journal",
+  "abstract": "Flexible charging can be applied to avoid peak loads on the electricity grid by curbing demand of electric vehicle chargers as well as matching charging power with availability of sustainable energy. This paper presents results of a large-scale demonstration project “Flexpower” where time-dependent charging profiles are applied to 432 public charging stations in the city of Amsterdam between November 2019 and March 2020. The charging current on Flexpower stations is reduced during household peak consumption hours (18:00–21:00), increased during the night-time, and dynamically linked to solar intensity levels during the day. The results show that the EV contribution to the grid peak load can be reduced by 1.2 kW per charging station with very limited user impact. The increased charging current during sunny conditions does not lead to a significantly higher energy transfer during the day because of lack of demand and technical limitations in the vehicles. A simulation model is presented based on empirical power measurements over a wide range of conditions combining the flexibility provided by simulations with the power of real-world data. The model was validated by comparing aggregated results to actual measurements and was used to evaluate the impact of different smart charging profiles in the Amsterdam context."
+ },
+ "via": [
+  "A074forward"
+ ],
+ "source": "https://www.mdpi.com/2032-6653/12/2/82/pdf?version=1622273492",
+ "resolved": "https://mdpi-res.com/d_attachment/wevj/wevj-12-00082/article_deploy/wevj-12-00082.pdf",
+ "time": "2026-12-20T21:28:02.997144+01:00",
+ "sha256": "f2e5c61b21e5a6b548e8474bdc8617eab50cf03946c4d8c06c016ff84148dd74"
+}
