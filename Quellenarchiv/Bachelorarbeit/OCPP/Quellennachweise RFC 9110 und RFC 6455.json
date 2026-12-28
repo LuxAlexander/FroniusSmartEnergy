@@ -1,0 +1,284 @@
+[
+  {
+    "QuellenID": "RFC9110",
+    "title": "HTTP Semantics",
+    "requested": "https://www.rfc-editor.org/rfc/rfc9110.pdf",
+    "final": "https://www.rfc-editor.org/rfc/rfc9110.pdf",
+    "filename": "HTTP Semantics.pdf",
+    "original": "rfc9110.pdf",
+    "time": "2026-12-27T13:59:03.751786+01:00",
+    "access": "public",
+    "version": "published RFC",
+    "sha256": "60b30efa1048900833d1758440247fe8ac85a3134f2327388dcb24e07d814c89",
+    "selection": "Direktangabe zur Abgrenzung von HTTP-Polling und WebSocket in OCPP-J",
+    "registry": "https://api.crossref.org/works/10.17487/RFC9110",
+    "crossref": {
+      "status": "ok",
+      "message-type": "work",
+      "message-version": "1.0.0",
+      "message": {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              27
+            ]
+          ],
+          "date-time": "2026-12-27T02:03:08Z",
+          "timestamp": 1798336988764,
+          "version": "4.11.3"
+        },
+        "reference-count": 0,
+        "publisher": "RFC Editor",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [],
+        "DOI": "10.17487/rfc9110",
+        "type": "report",
+        "created": {
+          "date-parts": [
+            [
+              2022,
+              6,
+              6
+            ]
+          ],
+          "date-time": "2022-06-06T15:52:09Z",
+          "timestamp": 1654530729000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 102,
+        "title": [
+          "HTTP Semantics"
+        ],
+        "prefix": "10.17487",
+        "member": "7045",
+        "published-online": {
+          "date-parts": [
+            [
+              2022,
+              6
+            ]
+          ]
+        },
+        "container-title": [],
+        "original-title": [],
+        "deposited": {
+          "date-parts": [
+            [
+              2022,
+              6,
+              6
+            ]
+          ],
+          "date-time": "2022-06-06T15:52:11Z",
+          "timestamp": 1654530731000
+        },
+        "score": 1,
+        "resource": {
+          "primary": {
+            "URL": "https://www.rfc-editor.org/info/rfc9110"
+          }
+        },
+        "subtitle": [],
+        "editor": [
+          {
+            "given": "R.",
+            "family": "Fielding",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          },
+          {
+            "given": "M.",
+            "family": "Nottingham",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          },
+          {
+            "given": "J.",
+            "family": "Reschke",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "short-title": [],
+        "issued": {
+          "date-parts": [
+            [
+              2022,
+              6
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.17487/rfc9110",
+        "relation": {},
+        "subject": [],
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              6
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "QuellenID": "RFC6455",
+    "title": "The WebSocket Protocol",
+    "requested": "https://www.rfc-editor.org/rfc/rfc6455.txt",
+    "final": "https://www.rfc-editor.org/rfc/rfc6455.txt",
+    "filename": "The WebSocket Protocol.txt",
+    "original": "rfc6455.txt",
+    "time": "2026-12-27T13:59:14.304786+01:00",
+    "access": "public",
+    "version": "published RFC",
+    "sha256": "765775326aee0ecca9b04bde3fd1f52932d498e33e34e428bd61b8a24da0fa3b",
+    "selection": "Direktangabe zur Abgrenzung von HTTP-Polling und WebSocket in OCPP-J",
+    "registry": "https://api.crossref.org/works/10.17487/RFC6455",
+    "crossref": {
+      "status": "ok",
+      "message-type": "work",
+      "message-version": "1.0.0",
+      "message": {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              26
+            ]
+          ],
+          "date-time": "2026-12-26T18:50:58Z",
+          "timestamp": 1798311058997,
+          "version": "4.11.3"
+        },
+        "reference-count": 0,
+        "publisher": "RFC Editor",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [],
+        "DOI": "10.17487/rfc6455",
+        "type": "report",
+        "created": {
+          "date-parts": [
+            [
+              2015,
+              4,
+              11
+            ]
+          ],
+          "date-time": "2015-04-11T16:10:14Z",
+          "timestamp": 1428768614000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 388,
+        "title": [
+          "The WebSocket Protocol"
+        ],
+        "prefix": "10.17487",
+        "author": [
+          {
+            "given": "I.",
+            "family": "Fette",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "A.",
+            "family": "Melnikov",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "7045",
+        "published-online": {
+          "date-parts": [
+            [
+              2011,
+              12
+            ]
+          ]
+        },
+        "container-title": [],
+        "original-title": [],
+        "deposited": {
+          "date-parts": [
+            [
+              2015,
+              4,
+              11
+            ]
+          ],
+          "date-time": "2015-04-11T16:11:46Z",
+          "timestamp": 1428768706000
+        },
+        "score": 1,
+        "resource": {
+          "primary": {
+            "URL": "https://www.rfc-editor.org/info/rfc6455"
+          }
+        },
+        "subtitle": [],
+        "short-title": [],
+        "issued": {
+          "date-parts": [
+            [
+              2011,
+              12
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.17487/rfc6455",
+        "relation": {},
+        "subject": [],
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              12
+            ]
+          ]
+        }
+      }
+    }
+  }
+]

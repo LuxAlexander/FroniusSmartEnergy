@@ -1,0 +1,215 @@
+IEC 61851-1:2017 | IEC
+JavaScript seems to be disabled in your browser.
+For the best experience on our site, be sure to turn on Javascript in your browser.
+Skip to content
+International
+Electrotechnical
+Commission
+Log in
+Log in
+Create an account
+Cart
+Help
+Products
+Products
+Value-added products
+Value-added products
+Consolidated version (CSV)
+Redline version (RLV)
+Commented version (CMV)
+Extended version (EXV)
+Pre-release version (PRV)
+Pack versions (PAC)
+Test report form (TRF)
+Products by technical area
+Products by technical area
+Company organization
+Electrical
+Electronics
+Energy
+Health
+Information technology
+Manufacturing
+Others
+Telecommunications
+Terminology and metrology
+Testing
+Transportation
+All products
+Just Published
+Just Published
+Past month
+Past 2 weeks
+Past week
+Past day
+Bestsellers
+My cart
+Cart is empty
+Price
+Subtotal:
+Proceed to checkout
+View or edit cart
+Loading...
+Checkout using your account
+If you have a Webstore account but are using this version for the first time, please use
+Forgot password
+to choose a new password.
+Email address
+Password
+Log in
+Forgot your password?
+New customers
+Your IEC benefits:
+Favorites list
+Easy access to purchased standards and related invoice
+Track status of your standards library
+Create an account
+Products
+Value-added products
+Products by technical area
+All products
+See all
+See all
+Just Published
+Past month
+Past 2 weeks
+Past week
+Past day
+See all
+See all
+Bestsellers
+Search
+Suggestions
+Search
+​
+Road
+Share by email
+Main image
+Click to view image in fullscreen
+IEC 61851-1
+IEC 61851-1:2017
+Electric vehicle conductive charging system - Part 1: General requirements
+IEC 61851-1:2017 applies to EV supply equipment for charging electric road vehicles, with a rated supply voltage up to 1 000 V AC or up to 1 500 V DC and a rated output voltage up to 1 000 V AC or up to 1 500 V DC. Electric road vehicles (EV) cover all road vehicles, including plug-in hybrid road vehicles (PHEV), that derive all or part of their energy from on-board rechargeable energy storage systems (RESS). The aspects covered in this standard include:
+- the characteristics and operating conditions of the EV supply equipment;
+- the specification of the connection between the EV supply equipment and the EV;
+- the requirements for electrical safety for the EV supply equipment.
+This third edition cancels and replaces the second edition published in 2010. It constitutes a technical revision.
+This edition includes the following significant technical changes with respect to the previous edition:
+a) The contents of IEC 61851-1:2010 have been re-ordered. Numbering of clauses has changed as new clauses were introduced and some contents moved for easy reading. The following lines give an insight to the new ordering in addition to the main technical changes.
+b) All requirements from IEC 61851-22 have been moved to this standard, as work on IEC 61851-22 has ceased.
+c) Any requirements that concern EMC have been removed from the text and are expected to be part of the future version of 61851-21-2.
+d) Clause 4 contains the original text from IEC 61851-1:2010 and all general requirements from Clause 6 of IEC 61851-1:2010.
+e) Clause 5 has been introduced to provide classifications for EV supply equipment.
+f) Previous general requirements of Clause 6 have been integrated into Clause 4. Clause 6 contains all Mode descriptions and control requirements. Specific requirements for the combined use of AC and DC on the same contacts are included.
+g) Clause 9 is derived from previous Clause 8. Adaptation of the description of DC accessories to allow for the DC charging modes that have only recently been proposed by industry and based on the standards IEC 61851-23, IEC 61851-24 as well as IEC 62196-1, IEC 62196-2 and IEC 62196-3. Information and tables contained in the IEC 62196 series standards have been removed from this standard.
+h) Clause 10 specifically concerns the requirements for adaptors, initially in Clause 6.
+i) Clause 11 includes new requirements for the protection of the cable.
+j) Specific requirements for equipment that is not covered in the IEC 62752 remain in the present document.
+k) Previous Clause 11 is now treated in Clauses 12 to 13. The requirements in 61851-1 cover the EV supply equipment of both mode 2 and mode 3 types, with the exception in-cable control and protection devices for mode 2 charging of electric road vehicles (IC-CPD) which are covered by IEC 62752.
+l) Clause 14 gives requirements on automatic reclosing of protection equipment.
+m) Clause 16 gives requirements for the marking of equipment and the contents of the installation and user manual. This makes specific mention of the need to maintain coherence with the standards for the fixed installation. It also contains an important text on the markings for temperature ratings.
+n) Annex A has been reviewed to introduce complete sequences and tests and to make the exact cycles explicit. Annex A in this edition supersedes IEC TS 62763 (Edition 1).
+o) Annex B is normative and has requirements for proximity circuits with and without current coding.
+p) Previous Annex C has been removed and informative descriptions of pilot function and proximity function implementations initially in Annex B are moved to Annex C.
+q) New informative Annex D describing an alternative pilot function system has been introduced.
+r) Dimensional requirements for free space to be left around socket-outlets used for EV energy supply are given in the informative Annex E.
+s) The inclusion of protection devices within the EV supply equipment could, in some cases, contribute to the protection against electric shock as required by the installation. This is covered by the information required for the installation of EV supply equipment in Clause 16 (Marking).
+The contents of the corrigendum of November 2023 have been included in this copy.
+Show more
+Show less
+BASE PUBLICATION
+Language
+-- Please select --
+English/French
+Spanish
+Format
+-- Please select --
+Electronic
+Hardcopy
+User
+Do you need a multi-user copy?
+1
+-- Please select --
+1
+2 - 3
+4 - 5
+6 - 10
+11 - 15
+16 - 20
+CHF 430.-
+Add to cart
+Share by email
+Product detail
+Lifecycle
+Normative references
+Referenced by
+Product detail
+Lifecycle
+Normative references
+Referenced by
+Technical committee
+TC 69 Electrical power/energy transfer systems for electrically propelled road vehicles and industrial trucks
+Category
+Safety
+Publication type
+International Standard
+Publication date
+2017-02-07
+Edition
+3.0
+ICS
+43.120
+Stability date
+2027
+ISBN number
+9782832237663
+Pages
+287
+File size
+4.78 MB
+Under development
+Draft circulated as FDIS
+History
+Edition
+Date
+Publication
+Edition
+Status
+Related publications
+Show all publications
+Show less
+Related test report forms
+Secured payment
+Several payment methods
+Multilingual customer service support
+Newsletter
+Stay up to date with the free IEC Just Published newsletter. This email will be sent on the 1st each month and will contain all publications issued the previous month.
+Newsletter
+Email address
+Subscribe
+Follow us
+International
+Electrotechnical
+Commission
+Founded in 1906, the IEC (International Electrotechnical Commission) is the world’s leading organization for the preparation and publication of international standards for all electrical, electronic and related technologies.
+International Standards facilitate technical innovation, efficient and sustainable energy access, smart urbanization and transportation systems, climate change mitigation, and increases the safety of people and the environment.
+Associated sites
+IEC website
+IEC e-tech magazine
+IEC mapping platform
+IEC products and services portal
+Information
+FAQ
+Terms & conditions
+Privacy policy
+Cookie policy
+Customer service
+3 rue de Varembé
+PO Box 131
+CH-1211 Geneva 20
+Switzerland
+Contact us
+Copyright
+©
+IEC
+2026. All rights reserved

@@ -1,16 +1,23 @@
 # Bachelor Thesis | FroniusSmartEnergy
 
+## Kapitelwerkstatt
+[[Schreibplan Alex]] · [[Open Charge Point Protocol]] · [[Technologie- und Versionsübersicht]]
+
 ## Literatur und Schreibstart
-[[Phase B2 - Argumentationsmatrix]] · Kapitel 2.1–6.4, aktuelle PDF-Fassungen und Messplan; für B003 und A136 diese Fassung verwenden
-[[Phase B - Belege und Lesereihenfolge]] · Einstiegsstellen, Aussagegrenzen und Metadatenkorrekturen
-[[Phase A - Quellenarchiv 2026-12-20]] · Vorauswahl, lokale PDF- und Webkopien, offene Volltexte
-[[Lesepfad OCPP und OpenEMS]] · [[Suchprotokoll und FH-Leseliste]] · [[Quellenmatrix und Arbeitsplan]]
+[[Literaturübersicht]] · [[OCPP - Literaturübersicht|OCPP nach Fragestellung]]
+
+> [!info]- Recherche und weitere Themen
+> [[Rechercheverlauf]]
+> [[Argumentationsmatrix]] · Kapitel 2.1–6.4, aktuelle PDF-Fassungen und Messplan; für B003 und A136 diese Fassung verwenden
+> [[Lesereihenfolge und Belegprüfung]] · Einstiegsstellen, Aussagegrenzen und Metadatenkorrekturen
+> [[Quellenauswahl]] · Vorauswahl, lokale PDF- und Webkopien, offene Volltexte
+> [[Lesepfad OCPP und OpenEMS]] · [[Suchprotokoll und FH-Leseliste]] · [[Quellenmatrix und Arbeitsplan]]
 
 ## Umsetzung und Dokumentation
 [[Roadmap und Änderungsprotokoll]] · [[KI-Nutzungsprotokoll (Kapitel 8)]]
 
 ### Trial73189 · 19.12.2026 — Prüfauftrag, keine zitierfähigen Belege
-[Leseliste mit DOI und Abstract-Auszügen](file:///C:/AI_Workspace/Workflows/Model%20Trials/73189/Bachelor-Thesis-Screening.md) · [Aussagenprüfung](file:///C:/AI_Workspace/Workflows/Model%20Trials/73189/Claim-check.md). Acht gezielt ausgewählte Abstracts: fünf Kerntreffer, ein Methodentext, zwei Negativkontrollen. Keine neuen Volltextbelege. Suchanfragen, Kriterien und Rohantworten: `C:/AI_Workspace/Workflows/Thesis Research/model-trial-73189.screen/`.
+Leseliste mit DOI und Abstract-Auszügen (nur lokal: `Bachelor-Thesis-Screening.md`) · Aussagenprüfung (nur lokal: `Claim-check.md`). Acht gezielt ausgewählte Abstracts: fünf Kerntreffer, ein Methodentext, zwei Negativkontrollen. Keine neuen Volltextbelege. Suchanfragen, Kriterien und Rohantworten: `lokal: model-trial-73189.screen/`.
 
 Zuerst R6/R7 im Volltext auf OCPP-Version, Nachrichten und Messwerte prüfen. R3 separat für die OpenEMS-Architektur lesen. Bei R5 eine vorgeschlagene Erweiterung nicht als Pflichtfunktion auslegen. Aus diesen Abstracts keine Aussage über eine getestete OpenEMS-Anbindung per OCPP 1.6 SetChargingProfile ableiten. Vor Übernahme DOI, Publikationsdaten und konkrete Fundstelle prüfen. Manuskript unverändert.
 

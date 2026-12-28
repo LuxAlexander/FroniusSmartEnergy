@@ -1,0 +1,156 @@
+{
+  "QuellenID": "RFC6202",
+  "title": "Known Issues and Best Practices for the Use of Long Polling and Streaming in Bidirectional HTTP",
+  "topic": "OCPP",
+  "doi": "10.17487/RFC6202",
+  "requested": "https://www.rfc-editor.org/rfc/rfc6202.txt",
+  "final": "https://www.rfc-editor.org/rfc/rfc6202.txt",
+  "originalName": "rfc6202.txt",
+  "time": "2026-12-27T14:18:12.378305+01:00",
+  "access": "RFC-Volltext",
+  "version": "RFC 6202, Informational",
+  "selection": "Freigegebene Direktaufnahme: Loreto (2011) - Polling zwischen Wartezeit und Kommunikationsaufwand",
+  "files": {
+    "Known Issues and Best Practices for the Use of Long Polling and Streaming in Bidirectional HTTP.txt": "281ae32d4746253837fd7baf3b5e930ca99e347efccd451b18c8c56b38d5b405"
+  },
+  "registry": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "date-time": "2026-11-27T14:23:47Z",
+      "timestamp": 1795789427885,
+      "version": "4.11.3"
+    },
+    "reference-count": 0,
+    "publisher": "RFC Editor",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "DOI": "10.17487/rfc6202",
+    "type": "report",
+    "created": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          11
+        ]
+      ],
+      "date-time": "2015-04-11T16:10:14Z",
+      "timestamp": 1428768614000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 27,
+    "title": [
+      "Known Issues and Best Practices for the Use of Long Polling and Streaming in Bidirectional HTTP"
+    ],
+    "prefix": "10.17487",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Loreto",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P.",
+        "family": "Saint-Andre",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "S.",
+        "family": "Salsano",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "G.",
+        "family": "Wilkins",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "7045",
+    "published-online": {
+      "date-parts": [
+        [
+          2011,
+          4
+        ]
+      ]
+    },
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          11
+        ]
+      ],
+      "date-time": "2015-04-11T16:10:20Z",
+      "timestamp": 1428768620000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.rfc-editor.org/info/rfc6202"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          4
+        ]
+      ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.17487/rfc6202",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2011,
+          4
+        ]
+      ]
+    }
+  }
+}
